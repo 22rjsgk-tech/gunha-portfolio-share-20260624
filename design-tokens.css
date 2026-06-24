@@ -1,0 +1,88 @@
+:root {
+  --color-bg: #0a0a0a;
+  --color-surface: #111111;
+  --color-surface-deep: #050505;
+  --color-border: #1e1e1e;
+  --color-border-subtle: #131313;
+  --color-text: #ffffff;
+  --color-text-soft: #c8c8c8;
+  --color-text-muted: #777777;
+  --color-text-faint: #3a3a3a;
+  --color-accent: #c8522a;
+  --color-accent-warm: #c8922a;
+
+  --font-ui: 'IBM Plex Mono', 'Courier New', monospace;
+  --font-display: 'Boogaloo', sans-serif;
+
+  --type-micro: 8px;
+  --type-label: 9px;
+  --type-caption: 10px;
+  --type-small: 11px;
+  --type-body: 13px;
+  --type-body-lg: 15px;
+  --type-summary: clamp(20px, 3vw, 34px);
+  --type-title: clamp(28px, 4vw, 52px);
+
+  --leading-tight: 1.15;
+  --leading-body: 1.85;
+  --leading-long: 1.9;
+
+  /* ── Typography roles (기준: 회사 프로젝트 폼) ──
+     적용 대상: 회사·학생 상세 + 그래스호퍼 상세 (애드인 BF/KICKA 제외) */
+  /* 1. 페이지 제목 */
+  --role-page-title-size: var(--type-title);
+  --role-page-title-weight: 500;
+  --role-page-title-letter: -0.005em;
+  --role-page-title-leading: var(--leading-tight);
+  --role-page-title-color: var(--color-text);
+  /* 2. 섹션 제목 */
+  --role-section-title-size: var(--type-body-lg);
+  --role-section-title-leading: 1.5;
+  --role-section-title-color: var(--color-text-soft);
+  /* 3. 섹션 라벨 (eyebrow) */
+  --role-section-label-size: var(--type-label);
+  --role-section-label-letter: 0.28em;
+  --role-section-label-color: var(--color-accent);
+  /* 4. 본문 */
+  --role-body-size: var(--type-body);
+  --role-body-letter: 0.01em;
+  --role-body-leading: var(--leading-long);
+  --role-body-color: var(--color-text-muted);
+  --role-body-strong-color: var(--color-text-soft);
+  /* 5. 캡션 */
+  --role-caption-size: var(--type-caption);
+  --role-caption-letter: 0.1em;
+  --role-caption-color: var(--color-text-soft);
+
+  --space-1: 6px;
+  --space-2: 10px;
+  --space-3: 14px;
+  --space-4: 18px;
+  --space-5: 22px;
+  --space-6: 28px;
+  --space-7: 32px;
+  --space-8: 38px;
+  --space-9: 44px;
+  --space-10: 52px;
+  --space-11: 56px;
+  --space-12: 72px;
+  --space-13: 96px;
+
+  --layout-detail-max: 960px;
+  --layout-text-max: 680px;
+  --layout-grid-columns: 12;
+  --layout-grid-gap: 22px;
+  --layout-section-sidebar: 220px;
+
+  --image-height-sm: 360px;
+  --image-height-md: 460px;
+  --image-height-lg: 560px;
+  --image-height-xl: 680px;
+  --image-height-plan: 720px;
+  --image-fit: contain;
+
+  --radius-sm: 8px;
+  --nav-height: 52px;
+  --motion-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --motion-in: cubic-bezier(0.7, 0, 0.84, 0);
+}

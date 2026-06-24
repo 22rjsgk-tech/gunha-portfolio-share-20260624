@@ -1,0 +1,2735 @@
+﻿<!DOCTYPE html>
+<!-- saved from url=(0110)file:///D:/%EB%B3%91%EC%95%84%EB%A6%AC/%ED%8F%AC%ED%8F%B4_%EC%9D%B4%EB%AF%B8%EC%A7%80/Portfolio_Gunha_v11.html -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta name="googlebot" content="noindex, nofollow, noarchive">
+<meta name="referrer" content="no-referrer">
+<title>Portfolio — Gunha Lee · v12</title>
+<link href="https://fonts.googleapis.com/css2?family=Boogaloo&family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&family=Nanum+Gothic+Coding:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="./design-tokens.css">
+<link rel="stylesheet" href="./addin2.css?v=20260610-image-frame-fix">
+<style>
+/* ??? RESET ??? */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+:root {
+  --bg: var(--color-bg);
+  --surface: var(--color-surface);
+  --border: var(--color-border);
+  --text: var(--color-text);
+  --muted: var(--color-text-muted);
+  --accent: var(--color-accent);
+  --accent-gold: var(--color-accent-warm);
+  --gap: var(--space-1);
+  --radius: var(--radius-sm);
+  --nav-h: var(--nav-height);
+  --ease-out-expo: var(--motion-out);
+  --ease-in-expo: var(--motion-in);
+}
+html { scroll-behavior: smooth; }
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: 'IBM Plex Mono', 'Courier New', monospace;
+  font-weight: 300;
+  letter-spacing: 0.005em;
+  overflow-x: hidden;
+  transition: filter 0.5s var(--ease-out-expo), transform 0.5s var(--ease-out-expo);
+}
+body.detail-open {
+  overflow: hidden;
+}
+
+/* ??? HERO ??? */
+.hero {
+  display: flex; justify-content: center; align-items: center;
+  padding: 56px 24px 48px;
+  border-bottom: 1px solid var(--border);
+}
+.poster { width: min(460px, 100%); display: flex; flex-direction: column; align-items: center; }
+.title {
+  font-family: 'Boogaloo', sans-serif;
+  font-size: clamp(52px, 12vw, 88px);
+  line-height: 0.95; text-align: center; color: var(--text);
+  margin-bottom: 22px; user-select: none; width: 100%;
+}
+.title .line { display: block; }
+.char-filled { color: #fff; }
+.char-outline { -webkit-text-stroke: 2.5px #fff; color: transparent; }
+.colorbars { width: 100%; height: 110px; display: flex; }
+.bar { flex: 1; }
+.bar-1{background:#F5A0B5}.bar-2{background:#E8202A}.bar-3{background:#8DCFDF}
+.bar-4{background:#A8A8A8}.bar-5{background:#6BB8D4}.bar-6{background:#1A5CB0}.bar-7{background:#1AAD52}
+.noise-wrap { width: 100%; position: relative; background: #000; overflow: hidden; }
+canvas#noise { display: block; width: 100%; height: 100%; }
+.vignette {
+  position: absolute; inset: 0;
+  background:
+    linear-gradient(to right, rgba(0,0,0,0.95) 0%, rgba(0,0,0,0.3) 12%, transparent 22%, transparent 78%, rgba(0,0,0,0.3) 88%, rgba(0,0,0,0.95) 100%),
+    linear-gradient(to bottom, rgba(0,0,0,0.95) 0%, rgba(0,0,0,0.3) 10%, transparent 20%, transparent 80%, rgba(0,0,0,0.3) 90%, rgba(0,0,0,0.95) 100%);
+  pointer-events: none;
+}
+.footer-text {
+  font-family: 'Boogaloo', sans-serif;
+  font-size: clamp(15px, 3.8vw, 22px);
+  color: var(--text); text-align: center; margin-top: 18px; user-select: none;
+}
+.noise-caption {
+  position: absolute; inset: 0; z-index: 3;
+  display: flex; flex-direction: column; justify-content: center; align-items: center;
+  text-align: center; padding: 0 30px; pointer-events: none;
+  background: radial-gradient(ellipse at center, rgba(0,0,0,0.58) 0%, rgba(0,0,0,0.28) 42%, transparent 70%);
+}
+.nc-kicker {
+  font-family: 'IBM Plex Mono', monospace; font-size: 9px; letter-spacing: 0.3em;
+  color: #fff; opacity: 0.82; margin-bottom: 12px; text-shadow: 0 1px 6px rgba(0,0,0,0.9);
+}
+.nc-line {
+  font-family: 'Nanum Gothic Coding', monospace; font-weight: 700;
+  font-size: clamp(15px, 3.6vw, 21px);
+  line-height: 1.5; letter-spacing: 0.005em; color: #fff; margin: 0;
+  text-shadow: 0 2px 12px rgba(0,0,0,0.92), 0 0 3px rgba(0,0,0,0.9);
+}
+.hero-desc {
+  font-family: 'IBM Plex Mono', monospace; font-size: 12px; line-height: 1.85;
+  color: var(--color-text-soft, #c8c8c8); text-align: center; margin-top: 14px;
+  max-width: 430px;
+}
+
+/* ??? NAV ??? */
+.site-nav {
+  position: sticky; top: 0; z-index: 200;
+  background: var(--bg);
+  padding: 0 32px;
+  display: flex; justify-content: space-between; align-items: center;
+  height: var(--nav-h);
+  border-bottom: 1px solid var(--border);
+}
+.nav-name {
+  font-family: 'Boogaloo', sans-serif; font-size: 20px;
+  color: var(--text); letter-spacing: 0.05em; text-decoration: none;
+}
+.nav-right { display: flex; align-items: center; gap: 24px; }
+.nav-count { font-size: 10px; letter-spacing: 0.12em; color: var(--muted); }
+.nav-menu {
+  font-size: 11px; color: var(--text); letter-spacing: 0.18em;
+  cursor: pointer; opacity: 0.55; text-transform: uppercase;
+  transition: opacity 0.2s;
+}
+.nav-menu:hover { opacity: 1; }
+
+/* ??? MENU OVERLAY ??? */
+.menu-overlay {
+  position: fixed; inset: 0; z-index: 300;
+  background: rgba(10,10,10,0.97);
+  display: flex; flex-direction: column;
+  justify-content: center; align-items: center;
+  opacity: 0; pointer-events: none;
+  transition: opacity 0.35s ease;
+}
+.menu-overlay.open { opacity: 1; pointer-events: all; }
+.menu-close {
+  position: absolute; top: 18px; right: 32px;
+  font-size: 11px; letter-spacing: 0.22em; color: var(--muted);
+  cursor: pointer; text-transform: uppercase;
+  transition: color 0.2s; background: none; border: none;
+}
+.menu-close:hover { color: #fff; }
+.menu-inner { display: flex; flex-direction: column; align-items: center; gap: 0; }
+.menu-link {
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: clamp(40px, 7vw, 64px); font-weight: 500;
+  color: var(--text); text-decoration: none; letter-spacing: 0.02em;
+  line-height: 1.15; cursor: pointer;
+  transition: color 0.2s, letter-spacing 0.3s var(--ease-out-expo);
+  display: block; text-align: center;
+}
+.menu-link:hover { color: rgba(255,255,255,0.22); letter-spacing: 0.08em; }
+.menu-divider { width: 32px; height: 1px; background: #222; margin: 36px 0; }
+.menu-contact { display: flex; flex-direction: column; align-items: center; gap: 10px; }
+.menu-contact-item { display: flex; align-items: center; gap: 12px; font-size: 12px; letter-spacing: 0.08em; color: var(--muted); }
+.menu-contact-item span { font-size: 9px; letter-spacing: 0.2em; text-transform: uppercase; color: #333; min-width: 44px; text-align: right; }
+.contact-editable {
+  color: #888; outline: none; cursor: text;
+  border-bottom: 1px solid transparent; transition: border-color 0.2s;
+  background: transparent; font-size: 12px; font-family: inherit;
+  letter-spacing: 0.08em; padding: 0 2px;
+}
+.contact-editable:hover { color: #fff; }
+.contact-editable:focus { border-bottom-color: var(--accent); color: #fff; }
+
+/* ??? FILTER ??? */
+.filter-section {
+  padding: 20px 32px 18px;
+  border-bottom: 1px solid var(--border);
+  display: flex; align-items: center; justify-content: space-between; gap: 24px;
+}
+.filter-tags { display: flex; flex-wrap: wrap; gap: 6px; }
+.tag {
+  display: inline-flex; align-items: center; gap: 5px;
+  padding: 4px 14px;
+  border: 1px solid #2a2a2a; border-radius: 999px;
+  font-size: 10px; letter-spacing: 0.12em;
+  cursor: pointer; background: transparent; color: #666;
+  font-family: inherit; text-transform: uppercase;
+  transition: border-color 0.2s, color 0.2s, background 0.2s;
+}
+.tag-dot { width: 4px; height: 4px; border-radius: 50%; background: currentColor; opacity: 0; transition: opacity 0.2s; }
+.tag:hover { border-color: #666; color: #ccc; }
+.tag.active { border-color: var(--text); color: var(--text); }
+.tag.active .tag-dot { opacity: 1; }
+.filter-meta { font-size: 10px; letter-spacing: 0.1em; color: #333; white-space: nowrap; flex-shrink: 0; }
+.save-status {
+  font-size: 10px;
+  letter-spacing: 0.1em;
+  color: #4a4a4a;
+  white-space: nowrap;
+}
+.save-status[data-tone="dirty"] { color: #c8522a; }
+.save-status[data-tone="ok"] { color: #6d8f72; }
+.save-status[data-tone="warn"] { color: #b99457; }
+
+/* ??? MAD GRID ??? */
+.mad-grid {
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  grid-template-rows: 480px 340px 300px 300px 460px 300px 300px;
+  gap: var(--gap);
+  padding: var(--gap);
+  background: var(--bg);
+}
+
+.mad-grid.is-filtered {
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-rows: none;
+  grid-auto-rows: 384px;
+  padding: 6px;
+  gap: var(--gap);
+}
+
+/* ??? MAD CARD ??? */
+.mad-card {
+  position: relative;
+  overflow: hidden;
+  cursor: pointer;
+  background: #141414;
+  border-radius: var(--radius);
+
+  transition: box-shadow 0.4s ease;
+  will-change: transform;
+}
+.mad-card:hover {
+  box-shadow: 0 0 0 1px rgba(255,255,255,0.08), 0 24px 48px rgba(0,0,0,0.6);
+}
+
+.mad-card > img {
+  width: 100%; height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.65s var(--ease-out-expo);
+  will-change: transform;
+}
+.mad-card:hover > img {
+  transform: scale(1.06);
+}
+
+.mad-card-fill {
+  width: 100%; height: 100%;
+  display: flex; align-items: center; justify-content: center;
+}
+
+/* ─── 카드 오버레이 — 슬라이드업 ─── */
+.mad-overlay {
+  position: absolute;
+  bottom: 0; left: 0; right: 0;
+  background: linear-gradient(to bottom, transparent 0%, rgba(0,0,0,0.18) 30%, rgba(0,0,0,0.78) 100%);
+  padding: 48px 18px 18px;
+  display: flex; flex-direction: column; justify-content: flex-end;
+
+  opacity: 0;
+  transform: translateY(6px);
+  transition: opacity 0.38s var(--ease-out-expo), transform 0.38s var(--ease-out-expo);
+}
+.mad-card:hover .mad-overlay {
+  opacity: 1;
+  transform: translateY(0);
+}
+.mad-card[data-category="residence"]::before,
+.mad-card[data-category="competition"]::before,
+.mad-card[data-category="hotel"]::before,
+.mad-card[data-category="visualization"]::before {
+  content: "실무 프로젝트";
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  z-index: 2;
+  padding: 5px 7px 4px;
+  border: 1px solid rgba(255,255,255,0.22);
+  background: rgba(0,0,0,0.34);
+  color: rgba(255,255,255,0.72);
+  font-size: 8px;
+  letter-spacing: 0.18em;
+  line-height: 1;
+  text-transform: uppercase;
+}
+
+.mad-overlay-award {
+  font-size: 8px; letter-spacing: 0.22em;
+  color: var(--accent-gold); text-transform: uppercase; margin-bottom: 4px;
+}
+.mad-overlay-tag {
+  font-size: 9px; letter-spacing: 0.2em;
+  color: rgba(255,255,255,0.5); text-transform: uppercase; margin-bottom: 5px;
+}
+.mad-overlay-title {
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 13px; font-weight: 500;
+  color: #fff; line-height: 1.35; letter-spacing: 0.005em;
+}
+
+/* ??? BF PREVIEW WIDGET ??? */
+.bf-preview { width: 56%; max-width: 360px; padding: 20px; background: rgba(255,255,255,0.03); border: 1px solid #1e1e1e; }
+.bf-title { font-size: 9px; color: var(--accent); letter-spacing: 0.22em; margin-bottom: 14px; font-family: 'IBM Plex Mono', monospace; font-weight: 500; }
+.bf-row { display: flex; align-items: center; gap: 8px; margin-bottom: 10px; }
+.bf-dot { width: 5px; height: 5px; border-radius: 50%; flex-shrink: 0; }
+.bf-dot.pass { background: #00d97e; }
+.bf-dot.fail { background: #ff4444; animation: pulse 1.2s ease-in-out infinite; }
+@keyframes pulse { 0%,100%{opacity:1} 50%{opacity:0.2} }
+.bf-label { font-size: 10px; color: #555; flex: 1; letter-spacing: 0.04em; font-family: 'IBM Plex Mono', monospace; font-weight: 400; }
+.bf-bar { height: 1px; width: 56px; background: #1e1e1e; position: relative; }
+.bf-fill { position: absolute; left:0; top:0; bottom:0; }
+.bf-fill.pass { background: #00d97e; }
+.bf-fill.fail { background: #ff4444; }
+.bf-status { font-size: 9px; letter-spacing: 0.08em; min-width: 28px; text-align: right; font-family: 'IBM Plex Mono', monospace; font-weight: 500; }
+.bf-status.pass { color: #00d97e; }
+.bf-status.fail { color: #ff4444; }
+
+/* ??? DETAIL OVERLAY ??? */
+.overlay {
+  position: fixed; inset: 0; z-index: 1000;
+  background: #0d0d0d;
+  overflow: hidden;
+  transform: translateY(100%);
+  transition: transform 0.55s var(--ease-out-expo);
+  display: flex; flex-direction: column;
+  isolation: isolate;
+}
+.overlay.open { transform: translateY(0); }
+
+.overlay-scroll {
+  flex: 1; overflow-y: auto;
+  scrollbar-width: thin; scrollbar-color: #1e1e1e transparent;
+}
+.overlay-scroll::-webkit-scrollbar { width: 3px; }
+.overlay-scroll::-webkit-scrollbar-thumb { background: #222; border-radius: 2px; }
+
+.overlay-topbar {
+  flex-shrink: 0;
+  display: flex; justify-content: space-between; align-items: center;
+  padding: 0 56px; height: var(--nav-h);
+  background: #0d0d0d; border-bottom: 1px solid #1a1a1a;
+  position: relative; z-index: 2;
+}
+.overlay-nav-name { font-family: 'Boogaloo', sans-serif; font-size: 18px; color: #fff; opacity: 0.2; }
+.close-btn {
+  font-size: 10px; letter-spacing: 0.25em; color: #444;
+  cursor: pointer; text-transform: uppercase;
+  transition: color 0.2s; background: none; border: none;
+  display: flex; align-items: center; gap: 12px;
+}
+.close-btn::before { content: ''; display: block; width: 24px; height: 1px; background: currentColor; transition: width 0.2s; }
+.close-btn:hover { color: #ccc; }
+.close-btn:hover::before { width: 40px; }
+
+/* ─── 디테일 본문 — 단일 컬럼 센터 ─── */
+.detail-body {
+  max-width: 960px;
+  margin: 0 auto;
+  width: 100%;
+  padding: 0 56px 96px;
+}
+
+.detail-header {
+  padding: 72px 0 52px;
+  border-bottom: 1px solid #181818;
+}
+.detail-category {
+  font-size: 9px; letter-spacing: 0.3em; color: #383838;
+  text-transform: uppercase; margin-bottom: 24px;
+  display: flex; align-items: center; gap: 14px;
+}
+.detail-category::before { content: ''; display: block; width: 28px; height: 1px; background: #2a2a2a; }
+.detail-title {
+  font-family: 'IBM Plex Mono', monospace;
+  font-style: normal; font-weight: var(--role-page-title-weight);
+  font-size: var(--role-page-title-size);
+  color: var(--role-page-title-color); line-height: var(--role-page-title-leading);
+  margin-bottom: 44px; letter-spacing: var(--role-page-title-letter);
+  white-space: pre-line;
+  outline: none;
+  transition: color 0.2s, box-shadow 0.2s;
+}
+.detail-title:focus {
+  color: #fff;
+  box-shadow: inset 0 -1px 0 var(--accent);
+}
+.detail-meta-grid {
+  display: grid; grid-template-columns: repeat(4, 1fr);
+  gap: 0; border: 1px solid #181818; border-radius: 8px; overflow: hidden;
+}
+.meta-item { padding: 22px 26px; border-right: 1px solid #181818; }
+.meta-item:last-child { border-right: none; }
+.meta-label { font-size: 8px; letter-spacing: 0.24em; color: #2e2e2e; text-transform: uppercase; margin-bottom: 10px; }
+.meta-value {
+  font-size: 13px; color: #bbb; line-height: 1.5;
+  outline: none; border-bottom: 1px solid transparent;
+  transition: border-color 0.2s; display: block; width: 100%;
+  background: transparent; font-family: inherit; padding: 0;
+}
+.meta-value:focus { border-bottom-color: var(--accent); color: #fff; }
+.meta-value:empty::before { content: attr(data-placeholder); color: #252525; }
+
+.detail-process { padding: 56px 0; border-bottom: 1px solid #181818; }
+.section-label {
+  font-size: 8px; letter-spacing: 0.3em; color: #252525;
+  text-transform: uppercase; margin-bottom: 40px;
+}
+.process-steps { display: flex; flex-direction: column; }
+.process-step {
+  display: grid; grid-template-columns: 120px 1fr;
+  gap: 48px; padding: 28px 0;
+  border-bottom: 1px solid #131313;
+  opacity: 0; transform: translateY(10px);
+  transition: opacity 0.5s ease, transform 0.5s var(--ease-out-expo);
+}
+.process-step:last-child { border-bottom: none; }
+.process-step.visible { opacity: 1; transform: translateY(0); }
+.step-phase { font-size: 9px; letter-spacing: 0.2em; color: var(--accent); text-transform: uppercase; padding-top: 2px; }
+.step-content { font-family: 'IBM Plex Mono', monospace; font-size: var(--role-body-size); font-weight: 300; color: var(--role-body-color); line-height: var(--role-body-leading); letter-spacing: var(--role-body-letter); }
+.step-content strong { color: var(--role-body-strong-color); font-weight: 500; }
+
+.detail-image-section {
+  padding-top: 56px;
+}
+.detail-image-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 20px;
+}
+.image-add-btn {
+  border: 1px solid #242424;
+  background: transparent;
+  color: #777;
+  font-family: inherit;
+  font-size: 10px;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  padding: 9px 14px;
+  cursor: pointer;
+  transition: border-color 0.2s, color 0.2s;
+}
+.image-add-btn:hover {
+  border-color: #555;
+  color: #ddd;
+}
+.detail-images {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  gap: 22px;
+  margin: 0 -56px;
+}
+.detail-image-item {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  width: var(--image-width, 100%);
+  min-width: 180px;
+  grid-column: span var(--image-span, 12);
+  outline: 1px solid transparent;
+  outline-offset: 6px;
+  transition: outline-color 0.2s;
+}
+.detail-image-item.is-selected {
+  outline-color: rgba(200,82,42,0.9);
+}
+.detail-img-wrap {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+  background: transparent;
+  border-radius: var(--radius-sm);
+}
+.detail-img-wrap img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+  object-position: center center;
+  border-radius: inherit;
+  transition: transform 0.7s var(--ease-out-expo);
+}
+.detail-img-wrap:hover img { transform: scale(1.005); }
+.img-caption {
+  padding: 0;
+  font-size: var(--role-caption-size);
+  color: var(--role-caption-color);
+  letter-spacing: var(--role-caption-letter);
+  outline: none;
+}
+.img-caption:empty { display: none; }
+.img-caption:focus { color: #aaa; }
+.image-resize-handle {
+  position: absolute;
+  opacity: 0;
+  transition: opacity 0.2s;
+}
+.image-resize-handle[data-resize-axis="height"] {
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 16px;
+  cursor: ns-resize;
+  background: linear-gradient(to top, rgba(200,82,42,0.55), rgba(200,82,42,0));
+}
+.image-resize-handle[data-resize-axis="height"]::after {
+  content: '';
+  position: absolute;
+  left: 50%;
+  bottom: 5px;
+  width: 42px;
+  height: 1px;
+  transform: translateX(-50%);
+  background: rgba(255,255,255,0.55);
+}
+.image-resize-handle[data-resize-axis="width"] {
+  top: 0;
+  right: 0;
+  bottom: 0;
+  width: 16px;
+  cursor: ew-resize;
+  background: linear-gradient(to left, rgba(200,82,42,0.55), rgba(200,82,42,0));
+}
+.image-resize-handle[data-resize-axis="width"]::after {
+  content: '';
+  position: absolute;
+  top: 50%;
+  right: 5px;
+  width: 1px;
+  height: 42px;
+  transform: translateY(-50%);
+  background: rgba(255,255,255,0.55);
+}
+.detail-img-wrap:hover .image-resize-handle,
+.detail-img-wrap.is-resizing .image-resize-handle {
+  opacity: 1;
+}
+.image-edit-controls {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  z-index: 2;
+  display: flex;
+  gap: 4px;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.2s;
+}
+.detail-image-item.is-selected .image-edit-controls,
+.detail-image-item:hover .image-edit-controls {
+  opacity: 1;
+  pointer-events: auto;
+}
+.image-control-btn {
+  width: 28px;
+  height: 28px;
+  border: 1px solid rgba(255,255,255,0.22);
+  background: rgba(0,0,0,0.72);
+  color: #ddd;
+  font-family: inherit;
+  font-size: 12px;
+  line-height: 1;
+  cursor: pointer;
+  transition: border-color 0.2s, color 0.2s, background 0.2s;
+}
+.image-control-btn:hover {
+  border-color: rgba(200,82,42,0.9);
+  color: #fff;
+  background: rgba(200,82,42,0.72);
+}
+.image-control-btn.is-active {
+  border-color: rgba(200,82,42,0.95);
+  color: #fff;
+}
+
+/* ─── 메타 정의 리스트 (Archive style) ─── */
+.detail-meta-list {
+  border-top: 1px solid #181818;
+  margin-top: 8px;
+}
+.detail-meta-row {
+  display: grid;
+  grid-template-columns: 180px minmax(0, 1fr);
+  border-bottom: 1px solid #131313;
+}
+.detail-meta-row > .meta-label,
+.detail-meta-row > .meta-value {
+  padding: 14px 0;
+}
+.detail-meta-list .meta-label {
+  font-size: 9px;
+  letter-spacing: 0.24em;
+  color: #383838;
+  text-transform: uppercase;
+  align-self: center;
+}
+.detail-meta-list .meta-value {
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 13px;
+  font-weight: 400;
+  color: #c5c5c5;
+  line-height: 1.6;
+  letter-spacing: 0.005em;
+  outline: none;
+  border-bottom: 0;
+  background: transparent;
+  min-width: 0;
+  word-break: keep-all;
+  overflow-wrap: break-word;
+  transition: color 0.2s, box-shadow 0.2s;
+}
+.detail-meta-list .meta-value:focus {
+  color: #fff;
+  box-shadow: inset 0 -1px 0 var(--accent);
+}
+
+/* ??? Description (Essay) ??? */
+.detail-description {
+  padding: 56px 0;
+  border-bottom: 1px solid #181818;
+}
+.description-body { max-width: 640px; }
+.description-body p {
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: var(--role-body-size);
+  font-weight: 300;
+  color: var(--role-body-color);
+  line-height: var(--role-body-leading);
+  margin-bottom: 22px;
+  letter-spacing: var(--role-body-letter);
+  outline: none;
+  transition: color 0.2s;
+}
+.description-body p:last-child { margin-bottom: 0; }
+.description-body p.placeholder {
+  font-style: italic;
+  color: #3e3e3e;
+}
+.description-body p[contenteditable="true"]:focus { color: #fff; }
+.description-empty {
+  font-size: 12px;
+  font-style: italic;
+  color: #2e2e2e;
+  letter-spacing: 0.04em;
+}
+
+/* ??? NEWS ARTICLE ??? */
+.prototype-note {
+  margin-top: var(--space-7);
+  max-width: var(--layout-text-max);
+  font-size: var(--type-small);
+  line-height: var(--leading-body);
+  color: var(--color-text-muted);
+  letter-spacing: 0.04em;
+}
+
+.project-hero {
+  padding: var(--space-9) 0 var(--space-12);
+  border-bottom: 1px solid var(--color-border);
+}
+.project-hero.has-snapshot {
+  display: grid;
+  grid-template-columns: minmax(0, 0.92fr) minmax(320px, 0.78fr);
+  gap: var(--space-10);
+  align-items: end;
+}
+.project-hero-main {
+  min-width: 0;
+}
+.project-hero-image {
+  width: calc(100% + (var(--space-11) * 2));
+  margin-left: calc(var(--space-11) * -1);
+  aspect-ratio: 16 / 9;
+  background: var(--color-surface-deep);
+  overflow: hidden;
+  border-radius: var(--radius-sm);
+}
+.project-hero-image img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+}
+.project-summary {
+  max-width: none;
+  margin-top: var(--space-8);
+  font-size: var(--type-summary);
+  font-weight: 400;
+  line-height: 1.45;
+  color: var(--color-text);
+  text-wrap: balance;
+  overflow-wrap: break-word;
+  word-break: keep-all;
+}
+.project-kicker {
+  margin-top: var(--space-4);
+  max-width: 620px;
+  font-size: var(--type-body);
+  line-height: var(--leading-body);
+  color: var(--color-text-muted);
+}
+.project-label {
+  display: inline-flex;
+  width: fit-content;
+  margin-top: var(--space-8);
+  padding: 6px 9px 5px;
+  border: 1px solid var(--color-border);
+  color: var(--accent);
+  font-size: var(--type-micro);
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+}
+.project-hero-main > .project-label:first-child {
+  margin-top: 0;
+}
+.project-role-strip {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+  max-width: 760px;
+  margin-top: var(--space-5);
+}
+.project-role-pill {
+  padding: 7px 10px 6px;
+  border: 1px solid var(--color-border);
+  background: rgba(255,255,255,0.02);
+  color: var(--color-text-soft);
+  font-size: var(--type-micro);
+  letter-spacing: 0.16em;
+  line-height: 1.3;
+  text-transform: uppercase;
+}
+.project-metrics {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--space-3);
+  max-width: 760px;
+  margin-top: var(--space-7);
+}
+.project-metric {
+  border-top: 1px solid var(--color-border);
+  padding-top: var(--space-3);
+}
+.project-metric-label {
+  margin-bottom: var(--space-2);
+  font-size: var(--type-micro);
+  letter-spacing: 0.2em;
+  color: var(--color-text-faint);
+  text-transform: uppercase;
+}
+.project-metric-value {
+  font-size: var(--type-body);
+  line-height: 1.45;
+  color: var(--color-text-soft);
+}
+.project-hero.has-snapshot .project-metrics {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.bf-snapshot {
+  align-self: stretch;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-height: 430px;
+  padding: var(--space-7);
+  border: 1px solid var(--color-border);
+  background: linear-gradient(180deg, rgba(255,255,255,0.045), rgba(255,255,255,0.015));
+}
+.bf-snapshot-title {
+  margin-bottom: var(--space-5);
+  color: var(--accent);
+  font-size: var(--type-micro);
+  letter-spacing: 0.24em;
+  text-transform: uppercase;
+}
+.bf-snapshot-row {
+  display: grid;
+  grid-template-columns: minmax(120px, 1fr) minmax(90px, 0.7fr) 58px;
+  gap: var(--space-3);
+  align-items: center;
+  padding: var(--space-3) 0;
+  border-bottom: 1px solid var(--color-border-subtle);
+}
+.bf-snapshot-row:last-child { border-bottom: 0; }
+.bf-snapshot-label {
+  color: var(--color-text-soft);
+  font-size: var(--type-body-sm);
+  line-height: 1.35;
+}
+.bf-snapshot-value {
+  color: var(--color-text-faint);
+  font-size: var(--type-micro);
+  line-height: 1.35;
+}
+.bf-snapshot-status {
+  color: var(--color-text-muted);
+  font-size: var(--type-micro);
+  letter-spacing: 0.12em;
+  text-align: right;
+}
+.bf-snapshot-status.is-pass { color: #52c886; }
+.bf-snapshot-status.is-fail { color: #d75f46; }
+.bf-snapshot-status.is-review { color: #b99457; }
+.bf-snapshot-bar {
+  grid-column: 1 / -1;
+  height: 3px;
+  background: rgba(255,255,255,0.08);
+  overflow: hidden;
+}
+.bf-snapshot-fill {
+  width: var(--snapshot-progress, 0%);
+  height: 100%;
+  background: var(--color-text-muted);
+}
+.bf-snapshot-fill.is-pass { background: #52c886; }
+.bf-snapshot-fill.is-fail { background: #d75f46; }
+.bf-snapshot-fill.is-review { background: #b99457; }
+.project-facts {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  border-top: 1px solid var(--color-border);
+  border-bottom: 1px solid var(--color-border);
+  margin: 0 calc(var(--space-11) * -1);
+}
+.project-fact {
+  padding: var(--space-5) var(--space-6);
+  border-right: 1px solid var(--color-border);
+}
+.project-fact:last-child { border-right: 0; }
+.project-fact-label {
+  font-size: var(--type-micro);
+  letter-spacing: 0.24em;
+  color: var(--color-text-faint);
+  text-transform: uppercase;
+  margin-bottom: var(--space-2);
+}
+.project-fact-value {
+  font-size: var(--type-body);
+  line-height: 1.55;
+  color: var(--color-text-soft);
+}
+.project-section {
+  padding: var(--space-12) 0;
+  border-bottom: 1px solid var(--color-border);
+}
+.project-section-grid {
+  display: grid;
+  grid-template-columns: var(--layout-section-sidebar) minmax(0, 1fr);
+  gap: var(--space-11);
+}
+.project-section-index {
+  font-size: var(--role-section-label-size);
+  letter-spacing: var(--role-section-label-letter);
+  color: var(--role-section-label-color);
+}
+.project-section-title {
+  margin-top: var(--space-3);
+  font-size: var(--role-section-title-size);
+  line-height: var(--role-section-title-leading);
+  color: var(--role-section-title-color);
+}
+.project-section-body p {
+  font-size: var(--role-body-size);
+  line-height: var(--role-body-leading);
+  letter-spacing: var(--role-body-letter);
+  color: var(--role-body-color);
+  margin-bottom: var(--space-4);
+  outline: none;
+}
+.project-section-body p:last-child { margin-bottom: 0; }
+.contribution-table {
+  display: grid;
+  grid-template-columns: var(--contrib-cols, 1.1fr 1.4fr 0.8fr);
+  border-top: 1px solid var(--color-border);
+  margin-top: var(--space-7);
+}
+.contribution-row {
+  display: contents;
+}
+.contribution-cell {
+  padding: var(--space-4) var(--space-4) var(--space-4) 0;
+  border-bottom: 1px solid var(--color-border-subtle);
+  font-size: var(--type-body);
+  line-height: var(--leading-body);
+  color: var(--color-text-muted);
+}
+.contribution-row.is-head .contribution-cell {
+  color: var(--accent);
+  font-size: var(--type-micro);
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+}
+.contribution-cell.is-cat {
+  color: var(--color-text-soft);
+  font-weight: 500;
+}
+.contribution-feedback {
+  margin-top: var(--space-9);
+  padding: var(--space-6) var(--space-7);
+  border: 1px solid var(--color-border);
+  border-left: 2px solid var(--accent);
+  background: rgba(255,255,255,0.015);
+}
+.contribution-feedback-label {
+  margin-bottom: var(--space-3);
+  font-size: var(--type-micro);
+  letter-spacing: 0.22em;
+  color: var(--accent);
+  text-transform: uppercase;
+}
+.contribution-feedback p {
+  margin: 0;
+  font-size: var(--type-body);
+  line-height: var(--leading-long);
+  color: var(--color-text-soft);
+}
+.feature-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-4);
+  margin-top: var(--space-7);
+}
+.feature-card {
+  min-height: 230px;
+  padding: var(--space-5);
+  border: 1px solid var(--color-border);
+  background: rgba(255,255,255,0.018);
+}
+.feature-card-title {
+  color: var(--color-text-soft);
+  font-size: var(--type-body-lg);
+  line-height: 1.35;
+}
+.feature-card-module {
+  margin-top: var(--space-2);
+  color: var(--accent);
+  font-size: var(--type-micro);
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+}
+.feature-card-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+  margin-top: var(--space-5);
+}
+.feature-card-tag {
+  padding: 5px 7px 4px;
+  border: 1px solid var(--color-border-subtle);
+  color: var(--color-text-faint);
+  font-size: var(--type-micro);
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+.feature-card-body {
+  margin-top: var(--space-5);
+  color: var(--color-text-muted);
+  font-size: var(--type-body);
+  line-height: var(--leading-body);
+}
+.project-section-media {
+  display: grid;
+  grid-template-columns: repeat(var(--layout-grid-columns), minmax(0, 1fr));
+  gap: var(--space-4);
+  margin-top: var(--space-7);
+}
+.project-section-media figure {
+  grid-column: span var(--section-image-span, 12);
+  margin: 0;
+}
+.project-section-media figure.is-fit-contain-row,
+.project-image-sequence-media figure.is-fit-contain-row {
+  justify-self: stretch;
+}
+.project-image-frame {
+  width: 100%;
+  height: var(--section-image-height, auto);
+  max-height: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  background: transparent;
+  border-radius: var(--radius-sm);
+}
+.project-section-media img {
+  width: 100%;
+  height: auto;
+  max-height: var(--section-image-height, none);
+  display: block;
+  object-fit: cover;
+  border-radius: var(--radius-sm);
+}
+.project-image-frame img {
+  width: 100%;
+  height: 100%;
+  max-height: none;
+  object-fit: cover;
+  border-radius: inherit;
+}
+.project-section-media figcaption,
+.project-image-sequence-media figcaption {
+  padding-top: var(--space-2);
+  font-size: var(--role-caption-size);
+  color: var(--role-caption-color);
+  letter-spacing: var(--role-caption-letter);
+  text-align: left;
+}
+.project-section-media figcaption:empty,
+.project-image-sequence-media figcaption:empty { display: none; }
+.project-section-media.is-site-programme-board {
+  grid-template-rows: repeat(2, minmax(0, 1fr));
+  align-items: stretch;
+}
+.project-section-media.is-site-programme-board figure:first-child {
+  grid-column: 1 / span 8;
+  grid-row: 1 / span 2;
+}
+.project-section-media.is-site-programme-board figure:nth-child(2) {
+  grid-column: 9 / span 4;
+  grid-row: 1;
+}
+.project-section-media.is-site-programme-board figure:nth-child(3) {
+  grid-column: 9 / span 4;
+  grid-row: 2;
+}
+.project-section-media.is-site-programme-board img {
+  width: 100%;
+  height: 100%;
+  max-height: none;
+  object-fit: contain;
+}
+.project-section-media.is-site-concept-board {
+  align-items: start;
+  grid-template-rows: none;
+}
+.project-section-media.is-site-concept-board figure:first-child {
+  grid-column: 1 / span 7;
+  grid-row: auto;
+}
+.project-section-media.is-site-concept-board figure:nth-child(2) {
+  grid-column: 8 / span 5;
+  grid-row: auto;
+}
+.project-section-media.is-site-concept-board img {
+  height: var(--section-image-height, 620px);
+  max-height: none;
+  object-fit: contain;
+}
+.project-section-media.is-program-unit-board,
+.project-section-media.is-plan-dominant,
+.project-section-media.is-plan-sequence,
+.project-section-media.is-structure-section,
+.project-section-media.is-spatial-feature {
+  align-items: start;
+}
+.project-section-media.is-program-unit-board figure {
+  grid-column: span 6;
+}
+.project-section-media.is-plan-dominant figure:first-child {
+  grid-column: 1 / -1;
+}
+.project-section-media.is-plan-dominant figure:first-child img {
+  max-height: 760px;
+}
+.project-section-media.is-plan-dominant figure:nth-child(n + 2) {
+  grid-column: span 6;
+}
+.project-section-media.is-plan-dominant figure.is-structure img {
+  width: auto;
+  max-width: 100%;
+  max-height: 440px;
+  margin: 0 auto;
+}
+.project-section-media.is-plan-sequence {
+  gap: var(--space-6);
+}
+.project-section-media.is-plan-sequence figure {
+  grid-column: 1 / -1;
+}
+.project-section-media.is-plan-sequence img {
+  max-height: 760px;
+}
+.project-section-media.is-structure-section figure:first-child {
+  grid-column: 1 / span 8;
+}
+.project-section-media.is-structure-section figure:first-child img {
+  height: 560px;
+  max-height: none;
+  object-fit: contain;
+}
+.project-section-media.is-structure-section figure.is-structure {
+  grid-column: 9 / span 4;
+}
+.project-section-media.is-structure-section figure.is-structure img {
+  width: auto;
+  max-width: 100%;
+  height: 560px;
+  max-height: none;
+  margin: 0 auto;
+}
+.project-section-media.is-spatial-feature figure:first-child {
+  grid-column: span 6;
+}
+.project-section-media.is-spatial-feature figure:nth-child(2) {
+  grid-column: span 6;
+}
+.project-section-media.is-spatial-feature img {
+  height: auto;
+  max-height: none;
+  object-fit: contain;
+}
+.project-section-media.is-company-drawings,
+.project-section-media.is-company-gallery,
+.project-section-media.is-company-experience,
+.project-section-media.is-gunpo-amenity-plans,
+.project-section-media.is-sinsa-concept-facade,
+.project-section-media.is-result-credit {
+  align-items: start;
+}
+.project-section:has(.project-section-media.is-company-drawings) .project-section-grid > div:nth-child(2),
+.project-section:has(.project-section-media.is-company-gallery) .project-section-grid > div:nth-child(2),
+.project-section:has(.project-section-media.is-company-experience) .project-section-grid > div:nth-child(2),
+.project-section:has(.project-section-media.is-gunpo-amenity-plans) .project-section-grid > div:nth-child(2),
+.project-section:has(.project-section-media.is-sinsa-concept-facade) .project-section-grid > div:nth-child(2),
+.project-section:has(.project-section-media.is-result-credit) .project-section-grid > div:nth-child(2) {
+  grid-column: 1 / -1;
+}
+.project-section:has(.project-section-media.is-company-drawings) .project-section-body,
+.project-section:has(.project-section-media.is-company-gallery) .project-section-body,
+.project-section:has(.project-section-media.is-company-experience) .project-section-body,
+.project-section:has(.project-section-media.is-gunpo-amenity-plans) .project-section-body,
+.project-section:has(.project-section-media.is-sinsa-concept-facade) .project-section-body,
+.project-section:has(.project-section-media.is-result-credit) .project-section-body {
+  max-width: 720px;
+  margin-left: calc(var(--layout-section-sidebar) + var(--space-11));
+}
+.project-section-media.is-company-drawings,
+.project-section-media.is-company-gallery,
+.project-section-media.is-company-experience,
+.project-section-media.is-gunpo-amenity-plans,
+.project-section-media.is-sinsa-concept-facade,
+.project-section-media.is-result-credit {
+  width: calc(100% + (var(--space-11) * 2));
+  margin-left: calc(var(--space-11) * -1);
+}
+.project-section-media.is-company-drawings img {
+  height: var(--section-image-height, auto);
+  max-height: none;
+  object-fit: contain;
+}
+.project-section-media.is-company-gallery img,
+.project-section-media.is-company-experience img {
+  height: var(--section-image-height, auto);
+  max-height: none;
+  object-fit: contain;
+}
+.project-section-media.is-gunpo-amenity-plans img {
+  height: var(--section-image-height, 520px);
+  max-height: none;
+  object-fit: contain;
+}
+.project-section-media.is-sinsa-concept-facade {
+  align-items: stretch;
+}
+.project-section-media.is-sinsa-concept-facade figure:first-child {
+  grid-column: 1 / -1;
+}
+.project-section-media.is-sinsa-concept-facade figure:nth-child(2) {
+  grid-column: 1 / span 8;
+  grid-row: 2 / span 2;
+}
+.project-section-media.is-sinsa-concept-facade figure:nth-child(3),
+.project-section-media.is-sinsa-concept-facade figure:nth-child(4) {
+  grid-column: 9 / span 4;
+}
+.project-section-media.is-sinsa-concept-facade img {
+  height: var(--section-image-height, auto);
+  max-height: none;
+  object-fit: contain;
+}
+.project-section-media.is-result-credit {
+  align-items: start;
+}
+.project-section-media.is-result-credit img {
+  height: var(--section-image-height, auto);
+  max-height: none;
+  object-fit: contain;
+}
+.project-section-media .project-image-frame img,
+.project-image-sequence-media .project-image-frame img {
+  width: 100%;
+  height: 100%;
+  max-height: none;
+  border-radius: inherit;
+}
+.project-section-media figure.is-fit-contain-row .project-image-frame,
+.project-image-sequence-media figure.is-fit-contain-row .project-image-frame,
+.project-section-media.is-company-drawings .project-image-frame,
+.project-section-media.is-gunpo-amenity-plans .project-image-frame,
+.project-section-media.is-result-credit .project-image-frame,
+.project-section-media.is-plan-dominant .project-image-frame,
+.project-section-media.is-plan-sequence .project-image-frame,
+.project-section-media.is-site-concept-board .project-image-frame,
+.project-section-media.is-site-programme-board .project-image-frame,
+.project-section-media.is-program-unit-board .project-image-frame,
+.project-section-media.is-structure-section .project-image-frame,
+.project-section-media.is-sinsa-concept-facade figure.is-side-plan .project-image-frame {
+  overflow: visible;
+  border-radius: 0;
+}
+.project-section-media figure.is-fit-contain-row .project-image-frame img,
+.project-image-sequence-media figure.is-fit-contain-row .project-image-frame img,
+.project-section-media.is-company-drawings .project-image-frame img,
+.project-section-media.is-gunpo-amenity-plans .project-image-frame img,
+.project-section-media.is-result-credit .project-image-frame img,
+.project-section-media.is-plan-dominant .project-image-frame img,
+.project-section-media.is-plan-sequence .project-image-frame img,
+.project-section-media.is-site-concept-board .project-image-frame img,
+.project-section-media.is-site-programme-board .project-image-frame img,
+.project-section-media.is-program-unit-board .project-image-frame img,
+.project-section-media.is-structure-section .project-image-frame img,
+.project-section-media.is-sinsa-concept-facade figure.is-side-plan .project-image-frame img {
+  width: auto;
+  height: 100%;
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+  border-radius: var(--radius-sm);
+}
+/* caption alignment unified to left in the base figcaption rule above */
+/* natural fit: frame hugs the image at full width — no crop, no letterbox gap */
+.project-section-media figure.is-fit-natural .project-image-frame,
+.project-image-sequence-media figure.is-fit-natural .project-image-frame {
+  height: auto;
+  overflow: hidden;
+  border-radius: var(--radius-sm);
+}
+.project-section-media figure.is-fit-natural .project-image-frame img,
+.project-image-sequence-media figure.is-fit-natural .project-image-frame img {
+  width: 100%;
+  height: auto;
+  max-width: 100%;
+  max-height: none;
+  object-fit: contain;
+  border-radius: inherit;
+}
+/* two-up equal-height row: same height + preserved aspect, no crop/distort */
+.project-section-media.is-twoup-equal {
+  display: flex;
+  flex-wrap: nowrap;
+  align-items: flex-start;
+  gap: var(--space-4);
+}
+.project-section-media.is-twoup-equal figure { margin: 0; flex: 0 1 auto; min-width: 0; }
+.project-section-media.is-twoup-equal .project-image-frame {
+  height: var(--section-image-height, 170px);
+  width: auto;
+  overflow: hidden;
+  border-radius: var(--radius-sm);
+}
+.project-section-media.is-twoup-equal .project-image-frame img {
+  height: 100%;
+  width: auto;
+  max-width: 100%;
+  object-fit: contain;
+  display: block;
+  border-radius: inherit;
+}
+
+/* sinsa Planning: facade left; two floor plans stacked right, edges aligned to facade top/bottom */
+.project-section-media.is-sinsa-planning { grid-template-rows: 1fr 1fr; align-items: stretch; }
+.project-section-media.is-sinsa-planning figure { margin: 0; }
+.project-section-media.is-sinsa-planning figure:first-child { grid-column: 1 / span 6; grid-row: 1 / span 2; }
+.project-section-media.is-sinsa-planning figure:nth-child(2) { grid-column: 7 / span 6; grid-row: 1; align-self: start; }
+.project-section-media.is-sinsa-planning figure:nth-child(3) { grid-column: 7 / span 6; grid-row: 2; align-self: end; }
+.project-section-media.is-sinsa-planning .project-image-frame { height: auto; overflow: hidden; border-radius: var(--radius-sm); }
+.project-section-media.is-sinsa-planning .project-image-frame img { width: 100%; height: auto; object-fit: contain; display: block; border-radius: inherit; }
+
+/* sinsa Concept: smaller image on the left, concept text on the right */
+.project-section-grid > div:last-child:has(.is-sinsa-concept) {
+  display: grid;
+  grid-template-columns: 0.8fr 1.2fr;
+  gap: var(--space-7);
+  align-items: center;
+}
+.project-section-grid > div:last-child:has(.is-sinsa-concept) .is-sinsa-concept { order: 0; margin-top: 0; }
+.project-section-grid > div:last-child:has(.is-sinsa-concept) .project-section-body { order: 1; margin: 0; }
+.project-section-media.is-sinsa-concept .project-image-frame { height: auto; overflow: hidden; border-radius: var(--radius-sm); }
+.project-section-media.is-sinsa-concept .project-image-frame img { width: 100%; height: auto; object-fit: contain; display: block; border-radius: inherit; }
+
+.project-section-media figure.is-fit-cover-safe .project-image-frame {
+  overflow: hidden;
+  border-radius: var(--radius-sm);
+}
+.project-section-media figure.is-fit-cover-safe .project-image-frame img,
+.project-image-sequence-media figure.is-fit-cover-safe .project-image-frame img,
+.project-section-media.is-company-gallery .project-image-frame img,
+.project-section-media.is-company-experience .project-image-frame img,
+.project-section-media.is-spatial-feature .project-image-frame img {
+  object-fit: cover;
+}
+.project-image-sequence {
+  padding: var(--space-8) 0;
+}
+.project-image-sequence-media {
+  display: grid;
+  grid-template-columns: repeat(var(--layout-grid-columns), minmax(0, 1fr));
+  gap: var(--space-4);
+}
+.project-image-sequence-media figure {
+  grid-column: span var(--section-image-span, 12);
+  margin: 0;
+}
+.project-image-sequence-media .project-image-frame {
+  width: 100%;
+  height: var(--section-image-height, auto);
+  max-height: none;
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+  background: transparent;
+}
+.project-image-sequence-media .project-image-frame img {
+  width: 100%;
+  height: 100%;
+  max-height: none;
+  display: block;
+  object-fit: cover;
+  border-radius: inherit;
+}
+.project-next-steps {
+  padding: var(--space-12) 0 var(--space-7);
+}
+.project-next-steps ol {
+  list-style: decimal-leading-zero;
+  padding-left: var(--space-6);
+  color: var(--color-text-muted);
+}
+.project-next-steps li {
+  padding: var(--space-3) 0;
+  font-size: var(--type-body);
+  line-height: var(--leading-body);
+  border-bottom: 1px solid var(--color-border-subtle);
+}
+
+@media (max-width: 760px) {
+  .detail-body { padding: 0 22px 72px; }
+  .overlay-topbar { padding: 0 22px; }
+  .project-hero-image,
+  .project-facts,
+  .detail-images {
+    width: calc(100% + 44px);
+    margin-left: -22px;
+    margin-right: -22px;
+  }
+  .project-section-media.is-company-drawings,
+  .project-section-media.is-company-gallery,
+  .project-section-media.is-company-experience,
+  .project-section-media.is-gunpo-amenity-plans,
+  .project-section-media.is-sinsa-concept-facade,
+  .project-section-media.is-result-credit {
+    width: calc(100% + 44px);
+    margin-left: -22px;
+    margin-right: -22px;
+  }
+  .project-section:has(.project-section-media.is-company-drawings) .project-section-body,
+  .project-section:has(.project-section-media.is-company-gallery) .project-section-body,
+  .project-section:has(.project-section-media.is-company-experience) .project-section-body,
+  .project-section:has(.project-section-media.is-gunpo-amenity-plans) .project-section-body,
+  .project-section:has(.project-section-media.is-sinsa-concept-facade) .project-section-body,
+  .project-section:has(.project-section-media.is-result-credit) .project-section-body {
+    max-width: 100%;
+    margin-left: 0;
+  }
+  .project-facts { grid-template-columns: 1fr 1fr; }
+  .project-hero.has-snapshot { grid-template-columns: 1fr; }
+  .bf-snapshot { min-height: 0; padding: var(--space-5); }
+  .bf-snapshot-row { grid-template-columns: 1fr; }
+  .bf-snapshot-status { text-align: left; }
+  .project-metrics { grid-template-columns: 1fr; }
+  .feature-grid { grid-template-columns: 1fr; }
+  .contribution-table { grid-template-columns: 1fr; }
+  .contribution-row {
+    display: grid;
+    grid-template-columns: 1fr;
+    padding: var(--space-4) 0;
+    border-bottom: 1px solid var(--color-border-subtle);
+  }
+  .contribution-row.is-head { display: none; }
+  .contribution-cell {
+    padding: var(--space-1) 0;
+    border-bottom: 0;
+  }
+  .project-fact:nth-child(2n) { border-right: 0; }
+  .project-section-grid { grid-template-columns: 1fr; gap: 28px; }
+  .project-section-media figure { grid-column: span 12; }
+  .project-section-media.is-site-programme-board figure:first-child,
+  .project-section-media.is-site-programme-board figure:nth-child(2),
+  .project-section-media.is-site-programme-board figure:nth-child(3),
+  .project-section-media.is-site-concept-board figure:first-child,
+  .project-section-media.is-site-concept-board figure:nth-child(2),
+  .project-section-media.is-program-unit-board figure,
+  .project-section-media.is-plan-dominant figure:first-child,
+  .project-section-media.is-plan-dominant figure:nth-child(n + 2),
+  .project-section-media.is-plan-dominant figure.is-structure,
+  .project-section-media.is-plan-sequence figure,
+  .project-section-media.is-structure-section figure:first-child,
+  .project-section-media.is-structure-section figure.is-structure,
+  .project-section-media.is-spatial-feature figure:first-child,
+  .project-section-media.is-spatial-feature figure:nth-child(2),
+  .project-section-media.is-gunpo-amenity-plans figure,
+  .project-section-media.is-sinsa-concept-facade figure:first-child,
+  .project-section-media.is-sinsa-concept-facade figure:nth-child(2),
+  .project-section-media.is-sinsa-concept-facade figure:nth-child(3),
+  .project-section-media.is-sinsa-concept-facade figure:nth-child(4) {
+    grid-column: span 12;
+    grid-row: auto;
+  }
+  .project-section-media.is-site-programme-board,
+  .project-section-media.is-site-concept-board,
+  .project-section-media.is-sinsa-concept-facade { grid-template-rows: auto; }
+  .project-section-media.is-site-programme-board img,
+  .project-section-media.is-site-concept-board img,
+  .project-section-media.is-spatial-feature img,
+  .project-section-media.is-gunpo-amenity-plans img,
+  .project-section-media.is-sinsa-concept-facade img { height: auto; }
+  .project-section-media img { height: auto; max-height: 520px; }
+  .project-section-media .project-image-frame,
+  .project-image-sequence-media .project-image-frame {
+    height: auto;
+    max-height: none;
+    overflow: hidden;
+    border-radius: var(--radius-sm);
+  }
+  .project-section-media .project-image-frame img,
+  .project-image-sequence-media .project-image-frame img {
+    width: 100%;
+    height: auto;
+    max-height: 520px;
+    object-fit: contain;
+    border-radius: inherit;
+  }
+  .detail-meta-row { grid-template-columns: 1fr; gap: 0; }
+  .detail-meta-row > .meta-label { padding-bottom: 0; }
+}
+
+.news-article {
+  max-width: 680px; margin: 0 auto;
+  padding: 72px 48px 96px;
+  font-family: 'IBM Plex Mono', monospace;
+  font-weight: 300;
+}
+.news-article-category { font-size: 9px; letter-spacing: 0.28em; color: #333; text-transform: uppercase; margin-bottom: 22px; }
+.news-article-image {
+  display: block;
+  width: 100%;
+  max-height: 760px;
+  object-fit: contain;
+  margin: 0 0 36px;
+  background: #050505;
+  border-radius: 8px;
+}
+.news-article-headline {
+  font-family: 'IBM Plex Mono', monospace;
+  font-style: normal; font-weight: 500;
+  font-size: clamp(20px, 3vw, 30px);
+  color: #fff; line-height: 1.3; margin-bottom: 16px;
+  letter-spacing: -0.005em;
+}
+.news-article-dateline { display: flex; align-items: center; gap: 16px; margin-bottom: 56px; }
+.news-article-date { font-size: 11px; letter-spacing: 0.1em; color: var(--muted); }
+.news-article-rule { flex: 1; height: 1px; background: var(--border); }
+.news-article-body p { font-size: 14px; color: #888; line-height: 1.95; margin-bottom: 28px; letter-spacing: 0.01em; }
+
+/* ─── SCROLL REVEAL (필터 grid) ─── */
+@keyframes cardIn {
+  from { opacity: 0; transform: translateY(16px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+.mad-grid.is-filtered .mad-card {
+  animation: cardIn 0.5s var(--ease-out-expo) both;
+}
+.mad-grid.is-filtered .mad-card:nth-child(1) { animation-delay: 0.04s; }
+.mad-grid.is-filtered .mad-card:nth-child(2) { animation-delay: 0.09s; }
+.mad-grid.is-filtered .mad-card:nth-child(3) { animation-delay: 0.14s; }
+.mad-grid.is-filtered .mad-card:nth-child(4) { animation-delay: 0.19s; }
+.mad-grid.is-filtered .mad-card:nth-child(5) { animation-delay: 0.24s; }
+.mad-grid.is-filtered .mad-card:nth-child(6) { animation-delay: 0.29s; }
+</style>
+</head>
+<body class="">
+
+<!-- ??? HERO ??? -->
+<section class="hero">
+  <div class="poster">
+    <h1 class="title">
+      <span class="line" id="line-portfolio"></span>
+      <span class="line" id="line-gunha"></span>
+    </h1>
+    <div class="colorbars">
+      <div class="bar bar-1"></div><div class="bar bar-2"></div><div class="bar bar-3"></div>
+      <div class="bar bar-4"></div><div class="bar bar-5"></div><div class="bar bar-6"></div><div class="bar bar-7"></div>
+    </div>
+    <div class="noise-wrap" id="noiseWrap" style="height: 285px;">
+      <canvas id="noise" width="460" height="285"></canvas>
+      <div class="vignette"></div>
+    </div>
+    <p class="footer-text">2023 – 2026 / ARCHITECTURE &amp; AI ENGINEER</p>
+    <p class="hero-desc">실무에서 매번 반복되던 검토와 수정의 반복작업을<br>자동화로 확장하는 설계 엔지니어</p>
+  </div>
+</section>
+
+
+
+
+<!-- ??? NAV ??? -->
+<nav class="site-nav">
+  <a class="nav-name" href="#">GUNHA</a>
+  <div class="nav-right">
+    <span class="nav-count" id="navCount">15 Works</span>
+    <span class="save-status" id="saveStatus" data-tone="">Loading data</span>
+    <span class="nav-menu" onclick="openMenu()">Menu</span>
+  </div>
+</nav>
+
+<!-- ??? MENU OVERLAY ??? -->
+<div class="menu-overlay" id="menuOverlay">
+  <button class="menu-close" onclick="closeMenu()">Close</button>
+  <div class="menu-inner">
+    <span class="menu-link" onclick="closeMenu(); filterBy(&#39;news&#39;)">News</span>
+    <span class="menu-link" onclick="closeMenu(); scrollToProjects()">Projects</span>
+    <span class="menu-link" onclick="closeMenu(); filterBy(&#39;student&#39;)">Student</span>
+    <div class="menu-divider"></div>
+    <div class="menu-contact">
+      <div class="menu-contact-item">
+        <span>Email</span>
+        <div class="contact-editable" contenteditable="true">22rjsgk@gmail.com</div>
+      </div>
+      <div class="menu-contact-item">
+        <span>Phone</span>
+        <div class="contact-editable" contenteditable="true">010-4903-5854</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ??? FILTER ??? -->
+<div class="filter-section">
+  <div class="filter-tags">
+    <button class="tag active" data-filter="all"><span class="tag-dot"></span>All</button>
+    <button class="tag" data-filter="revit-addin"><span class="tag-dot"></span>Revit Add-in</button>
+    <button class="tag" data-filter="news"><span class="tag-dot"></span>News</button>
+    <button class="tag" data-filter="residence"><span class="tag-dot"></span>Residence</button>
+    <button class="tag" data-filter="hotel"><span class="tag-dot"></span>Hotel</button>
+    <button class="tag" data-filter="competition"><span class="tag-dot"></span>Competition</button>
+    <button class="tag" data-filter="visualization"><span class="tag-dot"></span>Visualization</button>
+    <button class="tag" data-filter="student"><span class="tag-dot"></span>Student</button>
+  </div>
+  <span class="filter-meta" id="filterMeta">2023 – 2026</span>
+</div>
+
+<!-- ??? MAD GRID ??? -->
+<section class="mad-grid" id="madGrid">
+
+  <div class="mad-card" data-category="revit-addin" data-mad-col="1/9" data-mad-row="1/2" onclick="openDetail(&#39;bfchecker&#39;)" style="grid-area: 1 / 1 / 2 / 9;">
+    <img src="./selected/addin/bf_cover.png" alt="BF Checker cover">
+    <div class="mad-overlay">
+      <div class="mad-overlay-tag">Revit Add-in · 2026</div>
+      <div class="mad-overlay-title">Barrier Free 인증 자동 검토 Add-in</div>
+    </div>
+  </div>
+
+  <div class="mad-card" data-category="revit-addin" data-mad-col="9/13" data-mad-row="1/2" onclick="openDetail(&#39;kicka&#39;)" style="grid-area: 1 / 9 / 2 / 13;">
+    <img src="./selected/addin/kicka_cover.png" alt="AutoModeler cover">
+    <div class="mad-overlay">
+      <div class="mad-overlay-tag">Revit Add-in · 2026</div>
+      <div class="mad-overlay-title">AutoModeler · Revit Modeling Automation</div>
+    </div>
+  </div>
+
+  <div class="mad-card" data-category="revit-addin" data-mad-col="1/5" data-mad-row="2/3" onclick="openDetail(&#39;grasshopper&#39;)" style="grid-area: 2 / 1 / 3 / 5;">
+    <img src="./selected/gh/Chaoyang Park Plaza-조감도2.jpg" alt="Chaoyang Park Plaza cover">
+    <div class="mad-overlay">
+      <div class="mad-overlay-tag">Computational Design · 2025</div>
+      <div class="mad-overlay-title">Chaoyang Park Plaza</div>
+    </div>
+  </div>
+
+  <div class="mad-card" data-category="revit-addin" data-mad-col="5/9" data-mad-row="2/3" onclick="openDetail(&#39;gh_studies&#39;)" style="grid-area: 2 / 5 / 3 / 9;">
+    <img src="./selected/gh/그래스호퍼-1.jpg" alt="Space Frame &amp; Form Studies cover">
+    <div class="mad-overlay">
+      <div class="mad-overlay-tag">Parametric Design</div>
+      <div class="mad-overlay-title">Space Frame &amp; Form Studies</div>
+    </div>
+  </div>
+
+  <div class="mad-card" data-category="revit-addin" data-mad-col="9/13" data-mad-row="2/3" onclick="openDetail(&#39;gh_terrain&#39;)" style="grid-area: 2 / 9 / 3 / 13;">
+    <div class="mad-card-fill" style="background:#0d1018;"></div>
+    <div class="mad-overlay">
+      <div class="mad-overlay-tag">Parametric Design</div>
+      <div class="mad-overlay-title">Terrain &amp; Solar</div>
+    </div>
+  </div>
+
+  <div class="mad-card" data-category="residence" data-mad-col="5/9" data-mad-row="3/5" onclick="openDetail(&#39;songdo&#39;)" style="grid-area: 3 / 5 / 5 / 9;">
+    <img src="./selected/송도/1_메인투시도.jpg" alt="Songdo A8BL cover">
+    <div class="mad-overlay">
+      <div class="mad-overlay-tag">Residence / 2025</div>
+      <div class="mad-overlay-title">Songdo A8BL Housing</div>
+    </div>
+  </div>
+
+  <div class="mad-card" data-category="news" data-mad-col="9/13" data-mad-row="3/4" onclick="openNews(&#39;songdo_award&#39;)" style="grid-area: 3 / 9 / 4 / 13;">
+    <img src="./selected/송도/2024년 IFEZ 경관어워드 포스터.jpg" alt="2024 IFEZ Cityscape Award poster">
+    <div class="mad-overlay">
+      <div class="mad-overlay-award">Incheon Cityscape Award</div>
+      <div class="mad-overlay-tag">News / 2024</div>
+      <div class="mad-overlay-title">Songdo A8BL Award</div>
+    </div>
+  </div>
+
+  <div class="mad-card" data-category="competition" data-mad-col="9/13" data-mad-row="4/6" onclick="openDetail(&#39;gunpo&#39;)" style="grid-area: 4 / 9 / 6 / 13;"><img src="./selected/군포/조감도8.jpeg" alt="Gunpo Geumjeong proposal cover">
+    <div class="mad-card-fill" style="background: rgb(14, 21, 32); display: none;"></div>
+    <div class="mad-overlay">
+      <div class="mad-overlay-tag">Competition / 2025-2026</div>
+      <div class="mad-overlay-title">Gunpo Geumjeong District 2</div>
+    </div>
+  </div>
+
+  <div class="mad-card" data-category="residence" data-mad-col="1/5" data-mad-row="3/5" onclick="openDetail(&#39;daejeon&#39;)" style="grid-area: 3 / 1 / 5 / 5;">
+    <img src="./selected/대전도안/낮 조감도.jpg" alt="Daejeon Doan cover">
+    <div class="mad-overlay">
+      <div class="mad-overlay-tag">Residence / 2025</div>
+      <div class="mad-overlay-title">Daejeon Doan 2-2 District</div>
+    </div>
+  </div>
+
+  <div class="mad-card" data-category="visualization" data-mad-col="1/5" data-mad-row="5/6" onclick="openDetail(&#39;busan_park&#39;)" style="grid-area: 5 / 1 / 6 / 5;">
+    <img src="./selected/부산시민공원 지원/ai-render-15849332.jpg" alt="Busan Citizens Park cover">
+    <div class="mad-overlay">
+      <div class="mad-overlay-tag">Visualization / 2024</div>
+      <div class="mad-overlay-title">Busan Citizens Park</div>
+    </div>
+  </div>
+
+  <div class="mad-card" data-category="hotel" data-mad-col="1/4" data-mad-row="6/7" onclick="openDetail(&#39;sinsa&#39;)" style="grid-area: 6 / 1 / 7 / 4;">
+    <img src="./selected/시에나/그림2.jpg" alt="The Sienna Sinsa proposal cover">
+    <div class="mad-overlay">
+      <div class="mad-overlay-tag">Professional Project / Proposal</div>
+      <div class="mad-overlay-title">The Sienna Sinsa</div>
+    </div>
+  </div>
+
+    <div class="mad-card" data-category="competition" data-mad-col="5/9" data-mad-row="5/6" onclick="openDetail(&#39;banghak&#39;)" style="grid-area: 5 / 5 / 6 / 9;">
+    <img src="./selected/방학역/조감도2.jpg" alt="Banghak Station public housing proposal cover">
+    <div class="mad-overlay">
+      <div class="mad-overlay-tag">Professional Project / Proposal</div>
+      <div class="mad-overlay-title">Banghak Station Public Housing</div>
+    </div>
+  </div>
+
+  <div class="mad-card" data-category="residence" data-mad-col="4/9" data-mad-row="6/7" onclick="openDetail(&#39;geoje&#39;)" style="grid-area: 6 / 4 / 7 / 9;">
+    <img src="./selected/거제/5-2BL.jpg" alt="Geoje residential project cover">
+    <div class="mad-overlay">
+      <div class="mad-overlay-tag">Residence / 2023-2025</div>
+      <div class="mad-overlay-title">Geoje Residential Blocks</div>
+    </div>
+  </div>
+
+  <div class="mad-card" data-category="student" data-mad-col="9/13" data-mad-row="6/7" onclick="openDetail(&#39;student_thesis&#39;)" style="grid-area: 6 / 9 / 7 / 13;">
+    <img src="./selected/student/졸전/0603조감도.jpg" alt="Thesis project cover">
+    <div class="mad-overlay">
+      <div class="mad-overlay-tag">Student / 2023</div>
+      <div class="mad-overlay-title">Thesis Project</div>
+    </div>
+  </div>
+
+  <div class="mad-card" data-category="student" data-mad-col="1/4" data-mad-row="7/8" onclick="openDetail(&#39;student_4_1&#39;)" style="grid-area: 7 / 1 / 8 / 4;">
+    <img src="./selected/student/4-1/메인샷 리터치 3.jpg" alt="Urban Connection cover">
+    <div class="mad-overlay">
+      <div class="mad-overlay-tag">Student / 2022</div>
+      <div class="mad-overlay-title">Urban Connection</div>
+    </div>
+  </div>
+
+    <div class="mad-card" data-category="student" data-mad-col="4/8" data-mad-row="7/8" onclick="openDetail(&#39;student_3_2&#39;)" style="grid-area: 7 / 4 / 8 / 8;">
+    <img src="./selected/student/3-2/최범용, 이건하-대표 이미지.jpg" alt="Reveal, Rebuild Layers cover">
+    <div class="mad-overlay">
+      <div class="mad-overlay-tag">Student / 2021</div>
+      <div class="mad-overlay-title">Reveal, Rebuild Layers</div>
+    </div>
+  </div>
+
+    <div class="mad-card" data-category="student" data-mad-col="8/13" data-mad-row="7/8" onclick="openDetail(&#39;student_4_2&#39;)" style="grid-area: 7 / 8 / 8 / 13;">
+    <img src="./selected/student/4-2/Gemini_Generated_Image_z7b3hwz7b3hwz7b3 (1).jpg" alt="Shared Roof Housing cover">
+    <div class="mad-overlay">
+      <div class="mad-overlay-tag">Student / 2022</div>
+      <div class="mad-overlay-title">Shared Roof Housing</div>
+    </div>
+  </div>
+
+</section>
+
+<!-- ??? DETAIL OVERLAY ??? -->
+<div class="overlay" id="overlay">
+  <div class="overlay-topbar">
+    <span class="overlay-nav-name">GUNHA</span>
+    <button class="close-btn" onclick="closeDetail()">Close</button>
+  </div>
+  <div class="overlay-scroll" id="overlayScroll">
+    <div id="overlay-content">
+    </div>
+  </div>
+</div>
+
+<script>
+function buildTitle(id, text) {
+  const el = document.getElementById(id);
+  el.innerHTML = '';
+  text.split('').forEach((ch, i) => {
+    const s = document.createElement('span');
+    s.textContent = ch;
+    s.className = (i % 2 === 0) ? 'char-filled' : 'char-outline';
+    el.appendChild(s);
+  });
+}
+buildTitle('line-portfolio', 'PORTFOLIO');
+buildTitle('line-gunha', 'GUNHA');
+
+const canvas = document.getElementById('noise');
+const wrap = document.getElementById('noiseWrap');
+const ctx = canvas.getContext('2d');
+let noiseActive = true;
+function resize() {
+  const w = wrap.clientWidth;
+  const h = Math.round(w * 0.62);
+  wrap.style.height = h + 'px';
+  canvas.width = w; canvas.height = h;
+}
+resize();
+window.addEventListener('resize', resize);
+function animateNoise() {
+  if (!noiseActive) return;
+  const w = canvas.width, h = canvas.height;
+  const img = ctx.createImageData(w, h);
+  for (let i = 0; i < img.data.length; i += 4) {
+    const v = (Math.random() * 255) | 0;
+    img.data[i] = img.data[i+1] = img.data[i+2] = v;
+    img.data[i+3] = 255;
+  }
+  ctx.putImageData(img, 0, 0);
+  requestAnimationFrame(animateNoise);
+}
+animateNoise();
+
+const madGrid = document.getElementById('madGrid');
+const madCards = document.querySelectorAll('.mad-card');
+
+function enableMadLayout() {
+  madGrid.classList.remove('is-filtered');
+  madCards.forEach(card => {
+    card.style.gridColumn = card.dataset.madCol;
+    card.style.gridRow = card.dataset.madRow;
+    card.style.display = '';
+  });
+  document.getElementById('navCount').textContent = madCards.length + ' Works';
+  document.getElementById('filterMeta').textContent = '2023 – 2026';
+}
+
+function disableMadLayout(filter) {
+  madGrid.classList.add('is-filtered');
+  let count = 0;
+  madCards.forEach(card => {
+    const show = card.dataset.category === filter;
+    card.style.display = show ? '' : 'none';
+    card.style.gridColumn = '';
+    card.style.gridRow = '';
+    if (show) count++;
+  });
+  document.getElementById('navCount').textContent = count + ' Works';
+  document.getElementById('filterMeta').textContent = filter.toUpperCase();
+}
+
+enableMadLayout();
+
+const tags = document.querySelectorAll('.tag');
+tags.forEach(tag => {
+  tag.addEventListener('click', () => {
+    tags.forEach(t => t.classList.remove('active'));
+    tag.classList.add('active');
+    const filter = tag.dataset.filter;
+    if (filter === 'all') {
+      enableMadLayout();
+    } else {
+      disableMadLayout(filter);
+    }
+  });
+});
+
+let portfolioData = { version: 1, projects: {} };
+let projects = portfolioData.projects;
+let portfolioDataReady = false;
+let portfolioDirty = false;
+
+function setSaveStatus(message, tone = '') {
+  const el = document.getElementById('saveStatus');
+  if (!el) return;
+  el.textContent = message;
+  el.dataset.tone = tone;
+}
+
+async function loadPortfolioData() {
+  try {
+    const response = await fetch('portfolio-data.json', { cache: 'no-store' });
+    if (!response.ok) throw new Error(`HTTP ${response.status}`);
+    portfolioData = await response.json();
+    projects = portfolioData.projects || portfolioData;
+    portfolioData.projects = projects;
+    portfolioDataReady = true;
+    setSaveStatus('Loaded');
+  } catch (error) {
+    portfolioDataReady = false;
+    setSaveStatus('Run editor-server.js', 'warn');
+    console.warn('Could not load portfolio-data.json. Start editor-server.js for editing.', error);
+  }
+}
+
+loadPortfolioData();
+
+
+let currentDetailId = null;
+let selectedImageIndex = null;
+let replaceImageIndex = null;
+
+function escapeAttr(value = '') {
+  return String(value)
+    .replace(/&/g, '&amp;')
+    .replace(/"/g, '&quot;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;');
+}
+
+function renderDetailImages(project) {
+  const images = project.images || [];
+  const items = images.map((img, index) => {
+    const span = img.span || 12;
+    const imageHeight = cssLength(img.h ?? img.height, '480px');
+    return `
+    <figure class="detail-image-item" data-image-index="${index}" style="--image-span:${span}">
+      <div class="image-edit-controls">
+        <button class="image-control-btn" type="button" title="Move image up" data-image-action="up">??/button>
+        <button class="image-control-btn" type="button" title="Move image down" data-image-action="down">??/button>
+        <button class="image-control-btn ${span === 12 ? 'is-active' : ''}" type="button" title="Full width" data-image-action="span" data-image-span="12">1</button>
+        <button class="image-control-btn ${span === 6 ? 'is-active' : ''}" type="button" title="Half width" data-image-action="span" data-image-span="6">2</button>
+        <button class="image-control-btn ${span === 4 ? 'is-active' : ''}" type="button" title="Third width" data-image-action="span" data-image-span="4">3</button>
+        <button class="image-control-btn" type="button" title="Set as card cover" data-image-action="cover">C</button>
+        <button class="image-control-btn" type="button" title="Replace image" data-image-action="replace">R</button>
+        <button class="image-control-btn" type="button" title="Delete image" data-image-action="delete">×</button>
+      </div>
+      <div class="detail-img-wrap" style="height:${imageHeight}">
+        <img src="${img.src}" alt="${escapeAttr(img.caption || 'Project image')}">
+        <div class="image-resize-handle" data-resize-axis="width" title="Drag to resize image width"></div>
+        <div class="image-resize-handle" data-resize-axis="height" title="Drag to resize image height"></div>
+      </div>
+      <figcaption class="img-caption" contenteditable="true" spellcheck="false">${img.caption || 'Image caption'}</figcaption>
+    </figure>
+  `;
+  }).join('');
+
+  return `
+    <div class="detail-image-section" id="sec-images">
+      <div class="detail-image-toolbar">
+        <div class="section-label">Images</div>
+        <button class="image-add-btn" type="button" onclick="document.getElementById('detailImageInput').click()">Add Image</button>
+        <input id="detailImageInput" type="file" accept="image/*" multiple hidden onchange="addDetailImages(event)">
+        <input id="detailImageReplaceInput" type="file" accept="image/*" hidden onchange="replaceDetailImage(event)">
+      </div>
+      <div class="detail-images">${items}</div>
+    </div>`;
+}
+
+function escapeHtml(value = '') {
+  return String(value)
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;')
+    .replace(/'/g, '&#39;');
+}
+
+function getText(value, lang = portfolioData.lang || 'en') {
+  if (value && typeof value === 'object' && !Array.isArray(value)) {
+    return value[lang] || value.en || value.ko || '';
+  }
+  return value || '';
+}
+
+function cssLength(value, fallback = 'none') {
+  if (value === undefined || value === null || value === '') return fallback;
+  if (typeof value === 'number') return `${value}px`;
+  const next = String(value).trim();
+  if (!next) return fallback;
+  return /^\d+(\.\d+)?$/.test(next) ? `${next}px` : next;
+}
+
+function classToken(value) {
+  return String(value || '').trim().replace(/[^a-zA-Z0-9_-]+/g, '-');
+}
+
+function figureClassAttr(img = {}) {
+  const classes = [];
+  if (img.role) classes.push(`is-${classToken(img.role)}`);
+  if (img.fit) classes.push(`is-fit-${classToken(img.fit)}`);
+  return classes.length ? ` class="${classes.map(escapeAttr).join(' ')}"` : '';
+}
+
+function setTextValue(currentValue, nextText, lang = portfolioData.lang || 'en') {
+  if (currentValue && typeof currentValue === 'object' && !Array.isArray(currentValue)) {
+    return { ...currentValue, [lang]: nextText };
+  }
+  return nextText;
+}
+
+function captionText(img = {}) {
+  const c = getText(img.caption);
+  if (c) return c;
+  const base = (img.src || '').split('/').pop().replace(/\.[^.]+$/, '');
+  return base ? decodeURIComponent(base) : '';
+}
+
+function renderBlockMedia(images = [], fallbackTitle = '', layout = '') {
+  if (!images.length) return '';
+  const mediaClass = layout ? ` project-section-media is-${escapeAttr(layout)}` : 'project-section-media';
+  return `
+    <div class="${mediaClass}">
+      ${images.map(img => {
+        const classAttr = figureClassAttr(img);
+        const imageHeight = cssLength(img.h ?? img.height);
+        return `
+        <figure${classAttr} style="--section-image-span:${img.span || 12}; --section-image-height:${imageHeight}">
+          <div class="project-image-frame">
+            <img src="${img.src}" alt="${escapeAttr(getText(img.caption) || fallbackTitle)}">
+          </div>
+          <figcaption>${escapeHtml(captionText(img))}</figcaption>
+        </figure>`;
+      }).join('')}
+    </div>`;
+}
+
+function renderBlockText(block, blockIndex) {
+  const body = block.body || block.text || [];
+  return body.map((item, textIndex) => `
+    <p contenteditable="true" spellcheck="false" data-block-index="${blockIndex}" data-text-index="${textIndex}">${escapeHtml(getText(item))}</p>
+  `).join('');
+}
+
+function renderRoleStrip(items = []) {
+  return items.length ? `
+    <div class="project-role-strip">
+      ${items.map(item => `<div class="project-role-pill">${escapeHtml(getText(item))}</div>`).join('')}
+    </div>` : '';
+}
+
+function renderBfSnapshot(items = []) {
+  if (!items.length) return '';
+  return `
+    <div class="bf-snapshot" aria-label="BF Checker prototype snapshot">
+      <div class="bf-snapshot-title">Prototype Snapshot</div>
+      ${items.map(item => {
+        const status = String(item.status || 'review').toLowerCase();
+        const progress = Math.max(0, Math.min(100, Number(item.progress || 0)));
+        return `
+          <div class="bf-snapshot-row">
+            <div class="bf-snapshot-label">${escapeHtml(getText(item.label))}</div>
+            <div class="bf-snapshot-value">${escapeHtml(getText(item.value))}</div>
+            <div class="bf-snapshot-status is-${escapeAttr(status)}">${escapeHtml(getText(item.status))}</div>
+            <div class="bf-snapshot-bar"><div class="bf-snapshot-fill is-${escapeAttr(status)}" style="--snapshot-progress:${progress}%"></div></div>
+          </div>`;
+      }).join('')}
+    </div>`;
+}
+
+function renderFeatureGrid(block, blockIndex, title, eyebrow) {
+  const features = block.features || [];
+  const bodyHTML = renderBlockText(block, blockIndex);
+  return `
+    <section class="project-section" data-block-type="feature-grid">
+      <div class="project-section-grid">
+        <div>
+          <div class="project-section-index">${escapeHtml(eyebrow)}</div>
+          <div class="project-section-title">${escapeHtml(title)}</div>
+        </div>
+        <div>
+          ${bodyHTML ? `<div class="project-section-body">${bodyHTML}</div>` : ''}
+          <div class="feature-grid">
+            ${features.map(feature => `
+              <article class="feature-card">
+                <div class="feature-card-title">${escapeHtml(getText(feature.title))}</div>
+                <div class="feature-card-module">${escapeHtml(getText(feature.module))}</div>
+                ${(feature.tags || []).length ? `<div class="feature-card-tags">
+                  ${(feature.tags || []).map(tag => `<span class="feature-card-tag">${escapeHtml(getText(tag))}</span>`).join('')}
+                </div>` : ''}
+                <div class="feature-card-body">${escapeHtml(getText(feature.body))}</div>
+              </article>
+            `).join('')}
+          </div>
+        </div>
+      </div>
+    </section>`;
+}
+
+function renderBlock(block, blockIndex) {
+  const type = block.type || 'text';
+  const title = getText(block.title);
+  const eyebrow = block.eyebrow || String((block.displayIndex || blockIndex + 1)).padStart(2, '0');
+
+  if (type === 'hero') {
+    const image = block.image || block.heroImage || {};
+    const snapshot = renderBfSnapshot(block.snapshot || []);
+    const main = `
+      <div class="project-hero-main">
+        ${image.src ? `<div class="project-hero-image"><img src="${image.src}" alt="${escapeAttr(getText(image.caption) || title || 'Project hero')}"></div>` : ''}
+        ${block.label ? `<div class="project-label">${escapeHtml(getText(block.label))}</div>` : ''}
+        ${block.summary ? `<div class="project-summary" contenteditable="true" spellcheck="false" data-block-index="${blockIndex}" data-field="summary">${escapeHtml(getText(block.summary))}</div>` : ''}
+        ${renderRoleStrip(block.roleStrip || [])}
+      </div>`;
+    return `
+      <div class="project-hero${snapshot ? ' has-snapshot' : ''}" data-block-type="hero">
+        ${main}
+        ${snapshot}
+      </div>`;
+  }
+
+  if (type === 'spec-table') {
+    // 개요(spec-table) 블록: 헤더 메타리스트와 중복되어 비표시 처리 (v12 템플릿 정리)
+    return '';
+  }
+
+  if (type === 'process') {
+    const steps = block.steps || [];
+    const media = renderBlockMedia(block.images || [], title);
+    return `
+      <section class="project-section" data-block-type="process">
+        <div class="project-section-grid">
+          <div>
+            <div class="project-section-index">${escapeHtml(eyebrow)}</div>
+            <div class="project-section-title">${escapeHtml(title)}</div>
+          </div>
+          <div class="process-steps">
+            ${steps.map((step, i) => `
+              <div class="process-step visible" style="transition-delay:${0.06 + i * 0.07}s">
+                <div class="step-phase">${escapeHtml(getText(step.phase))}</div>
+                <div class="step-content">${getText(step.content)}</div>
+              </div>
+            `).join('')}
+            ${media}
+          </div>
+        </div>
+      </section>`;
+  }
+
+  if (type === 'contribution-table') {
+    const columns = block.columns || ['Task', 'Output', 'Phase'];
+    const rows = block.rows || [];
+    const colCount = columns.length;
+    const gridTpl = colCount === 2 ? '0.9fr 1.7fr'
+      : colCount === 3 ? '1.1fr 1.4fr 0.8fr'
+      : `repeat(${colCount}, minmax(0, 1fr))`;
+    const bodyHTML = renderBlockText(block, blockIndex);
+    return `
+      <section class="project-section" data-block-type="contribution-table">
+        <div class="project-section-grid">
+          <div>
+            <div class="project-section-index">${escapeHtml(eyebrow)}</div>
+            <div class="project-section-title">${escapeHtml(title)}</div>
+          </div>
+          <div>
+            ${bodyHTML ? `<div class="project-section-body">${bodyHTML}</div>` : ''}
+            <div class="contribution-table" style="--contrib-cols:${gridTpl}">
+              <div class="contribution-row is-head">
+                ${columns.map(column => `<div class="contribution-cell">${escapeHtml(getText(column))}</div>`).join('')}
+              </div>
+              ${rows.map(row => `
+                <div class="contribution-row">
+                  ${row.map((cell, ci) => `<div class="contribution-cell${ci === 0 ? ' is-cat' : ''}">${escapeHtml(getText(cell))}</div>`).join('')}
+                </div>
+              `).join('')}
+            </div>
+            ${block.feedback ? `<div class="contribution-feedback">
+              <div class="contribution-feedback-label">역량 포인트</div>
+              <p>${escapeHtml(getText(block.feedback))}</p>
+            </div>` : ''}
+          </div>
+        </div>
+      </section>`;
+  }
+
+  if (type === 'feature-grid') {
+    return renderFeatureGrid(block, blockIndex, title, eyebrow);
+  }
+
+  if (type === 'next-projects') {
+    const items = block.items || [];
+    return `
+      <div class="project-next-steps" data-block-type="next-projects">
+        <div class="section-label">${escapeHtml(title || 'Next')}</div>
+        <ol>${items.map(item => `<li>${escapeHtml(getText(item))}</li>`).join('')}</ol>
+      </div>`;
+  }
+
+  if (type === 'image-sequence') {
+    return `
+      <div class="project-image-sequence" data-block-type="image-sequence">
+        <div class="project-image-sequence-media">
+          ${(block.images || []).map(img => `
+            <figure${figureClassAttr(img)} style="--section-image-span:${img.span || 12}; --section-image-height:${cssLength(img.h ?? img.height)}">
+              <div class="project-image-frame">
+                <img src="${img.src}" alt="${escapeAttr(getText(img.caption) || 'Project image')}">
+              </div>
+              <figcaption>${escapeHtml(captionText(img))}</figcaption>
+            </figure>
+          `).join('')}
+        </div>
+      </div>`;
+  }
+
+  const media = renderBlockMedia(block.images || [], title, block.layout || '');
+  const bodyHTML = renderBlockText(block, blockIndex);
+  return `
+    <section class="project-section" data-block-type="${escapeAttr(type)}">
+      <div class="project-section-grid">
+        <div>
+          <div class="project-section-index">${escapeHtml(eyebrow)}</div>
+          <div class="project-section-title">${escapeHtml(title)}</div>
+        </div>
+        <div>
+          ${bodyHTML ? `<div class="project-section-body">${bodyHTML}</div>` : ''}
+          ${media}
+        </div>
+      </div>
+    </section>`;
+}
+
+function normalizeLegacySections(project) {
+  const blocks = [];
+  if (project.heroImage || project.summary || project.kicker) {
+    blocks.push({
+      type: 'hero',
+      image: { src: project.heroImage || project.cover || project.images?.[0]?.src || '' },
+      summary: project.summary || '',
+      positioning: project.kicker || '',
+    });
+  }
+  if (project.facts?.length) blocks.push({ type: 'spec-table', rows: project.facts });
+  (project.sections || []).forEach(section => {
+    blocks.push({
+      type: section.images?.length ? 'image-grid' : 'text',
+      title: section.title,
+      body: section.body || [],
+      images: section.images || [],
+    });
+  });
+  if (project.nextSteps?.length) blocks.push({ type: 'next-projects', title: 'Next Edits', items: project.nextSteps });
+  return blocks;
+}
+
+function renderStructuredDetail(project) {
+  const blocks = (project.sections || []).some(section => section.type)
+    ? project.sections
+    : normalizeLegacySections(project);
+  let sectionCounter = 0;
+  return blocks.map((block, index) => {
+    const isNumbered = !['hero', 'spec-table', 'image-sequence', 'next-projects'].includes(block.type);
+    const displayBlock = isNumbered ? { ...block, displayIndex: ++sectionCounter } : block;
+    return renderBlock(displayBlock, index);
+  }).join('');
+}
+
+function openDetail(id) {
+  if (id === 'grasshopper') { currentDetailId = id; openGrasshopperDetail(); return; }
+  if (id === 'gh_studies') { currentDetailId = id; openGhStudiesDetail(); return; }
+  if (id === 'gh_terrain') { currentDetailId = id; openGhTerrainDetail(); return; }
+  if (!portfolioDataReady) {
+    setSaveStatus('Data not loaded', 'warn');
+    return;
+  }
+  const p = projects[id];
+  if (!p) return;
+  currentDetailId = id;
+  selectedImageIndex = null;
+
+  if (id === 'bfchecker') { openBFDetail(); return; }
+  if (id === 'kicka') { openKickaDetail(); return; }
+
+  const titleLines = escapeAttr(getText(p.title));
+
+  // 메타: 기본 4필드 + p.meta(추가 필드)
+  const baseMeta = [
+    { label: '연도', value: p.year },
+    { label: '팀', value: p.team },
+    { label: '역할', value: p.role },
+    { label: '단계', value: p.phase },
+  ];
+  const allMeta = baseMeta.concat(p.meta || [])
+    .filter(m => String(getText(m.value) || '').trim() !== '');
+  const metaHTML = `
+    <div class="detail-meta-list">
+      ${allMeta.map(m => `
+        <div class="detail-meta-row">
+          <div class="meta-label">${escapeHtml(getText(m.label))}</div>
+          <div class="meta-value" contenteditable="true" spellcheck="false">${escapeHtml(getText(m.value))}</div>
+        </div>
+      `).join('')}
+    </div>`;
+
+  // Description (에세이) — 비어 있으면 안내 한 줄만
+  const hasDescription = p.description && p.description.length > 0;
+  const descParas = hasDescription
+    ? p.description.map(item => {
+        const text = (typeof item === 'string') ? item : item.text;
+        const cls = (typeof item === 'object' && item.placeholder) ? ' class="placeholder"' : '';
+        return `<p${cls} contenteditable="true" spellcheck="false">${text}</p>`;
+      }).join('')
+    : `<p class="description-empty">_여기에 프로젝트 서술형 설명을 추가합니다 (3–4 문단 권장). 사용자 직접 작성._</p>`;
+
+  const structuredHTML = p.sections ? renderStructuredDetail(p) : '';
+
+  const descriptionHTML = structuredHTML || `
+    <div class="detail-description" id="sec-description">
+      <div class="section-label">Description</div>
+      <div class="description-body">${descParas}</div>
+    </div>`;
+
+  const imagesHTML = p.sections ? '' : renderDetailImages(p);
+
+  document.getElementById('overlay-content').innerHTML = `
+    <div class="detail-body">
+      <div class="detail-header" id="sec-header">
+        <div class="detail-category">${escapeHtml(getText(p.category))}</div>
+        <div class="detail-title" contenteditable="true" spellcheck="false">${titleLines}</div>
+        ${metaHTML}
+      </div>
+      ${descriptionHTML}
+      ${p.sections ? '' : `<div class="detail-process" id="sec-process">
+        <div class="section-label">Project Process</div>
+        <div class="process-steps">
+          ${(p.steps || []).map((step, i) => `
+            <div class="process-step" style="transition-delay:${0.06 + i * 0.07}s">
+              <div class="step-phase">${step.phase}</div>
+              <div class="step-content">${step.content}</div>
+            </div>
+          `).join('')}
+        </div>
+      </div>`}
+      ${imagesHTML}
+    </div>
+  `;
+
+  document.getElementById('overlay').classList.add('open');
+  document.body.classList.add('detail-open');
+  document.getElementById('overlayScroll').scrollTop = 0;
+
+  setTimeout(() => {
+    document.querySelectorAll('.process-step').forEach(el => el.classList.add('visible'));
+  }, 300);
+  bindDetailTitleEditing();
+  bindDetailImageEditing();
+  requestAnimationFrame(fitProjectSummaries);
+}
+
+// 제목(.project-summary)을 한 줄에 맞게 자동 축소. 바닥(FLOOR)까지 줄여도 안 들어가면 줄바꿈 허용.
+function fitProjectSummaries() {
+  const FLOOR = 22; // px
+  document.querySelectorAll('.project-summary').forEach(el => {
+    el.style.whiteSpace = 'nowrap';
+    el.style.fontSize = '';
+    let size = parseFloat(getComputedStyle(el).fontSize) || 34;
+    while (el.scrollWidth > el.clientWidth + 1 && size > FLOOR) {
+      size -= 1;
+      el.style.fontSize = size + 'px';
+    }
+    if (el.scrollWidth > el.clientWidth + 1) {
+      el.style.whiteSpace = 'normal';
+      el.style.fontSize = '';
+    }
+  });
+}
+window.addEventListener('resize', fitProjectSummaries);
+
+function getProjectCards(id) {
+  return Array.from(document.querySelectorAll('.mad-card'))
+    .filter(card => card.getAttribute('onclick') === `openDetail('${id}')`);
+}
+
+function bindDetailTitleEditing() {
+  const titleEl = document.querySelector('.detail-title');
+  const project = projects[currentDetailId];
+  if (!titleEl || !project) return;
+
+  titleEl.addEventListener('input', () => {
+    const nextTitle = titleEl.innerText.replace(/\n{3,}/g, '\n\n').trim();
+    project.title = nextTitle;
+    const firstLine = nextTitle.split('\n').find(Boolean) || 'Project';
+
+    getProjectCards(currentDetailId).forEach(card => {
+      const overlayTitle = card.querySelector('.mad-overlay-title');
+      if (overlayTitle) overlayTitle.textContent = firstLine;
+
+      const img = card.querySelector(':scope > img');
+      if (img) img.alt = `${firstLine} cover`;
+    });
+  });
+}
+
+function bindDetailImageEditing() {
+  const gallery = document.querySelector('.detail-images');
+  if (!gallery) return;
+
+  gallery.querySelectorAll('.detail-image-item').forEach(item => {
+    item.addEventListener('click', event => {
+      if (event.target.closest('.image-control-btn')) return;
+      selectDetailImage(Number(item.dataset.imageIndex));
+    });
+  });
+
+  gallery.querySelectorAll('.image-control-btn').forEach(button => {
+    button.addEventListener('click', event => {
+      event.stopPropagation();
+      const item = button.closest('.detail-image-item');
+      const index = Number(item?.dataset.imageIndex);
+      selectDetailImage(index);
+      updateDetailImageOrder(index, button.dataset.imageAction, Number(button.dataset.imageSpan));
+    });
+  });
+
+  gallery.querySelectorAll('.img-caption').forEach(caption => {
+    caption.addEventListener('input', () => {
+      const item = caption.closest('.detail-image-item');
+      const project = projects[currentDetailId];
+      const image = project?.images?.[Number(item?.dataset.imageIndex)];
+      if (image) image.caption = caption.textContent.trim();
+    });
+  });
+
+  gallery.querySelectorAll('.image-resize-handle').forEach(handle => {
+    handle.addEventListener('pointerdown', event => {
+      const wrap = handle.closest('.detail-img-wrap');
+      const item = handle.closest('.detail-image-item');
+      const project = projects[currentDetailId];
+      const image = project?.images?.[Number(item?.dataset.imageIndex)];
+      if (!wrap || !item || !image) return;
+
+      event.preventDefault();
+      handle.setPointerCapture(event.pointerId);
+      wrap.classList.add('is-resizing');
+
+      const axis = handle.dataset.resizeAxis;
+      const startX = event.clientX;
+      const startY = event.clientY;
+      const startHeight = wrap.getBoundingClientRect().height;
+      const galleryWidth = gallery.getBoundingClientRect().width;
+      const gap = 22;
+      const colWidth = (galleryWidth - (gap * 11)) / 12;
+      const startSpan = image.span || 12;
+
+      const onMove = moveEvent => {
+        if (axis === 'height') {
+          const nextHeight = Math.max(120, Math.min(1800, Math.round(startHeight + moveEvent.clientY - startY)));
+          wrap.style.height = `${nextHeight}px`;
+          image.h = `${nextHeight}px`;
+          return;
+        }
+
+        const deltaCols = Math.round((moveEvent.clientX - startX) / (colWidth + gap));
+        const nextSpan = Math.max(3, Math.min(12, startSpan + deltaCols));
+        item.style.setProperty('--image-span', nextSpan);
+        image.span = nextSpan;
+      };
+
+      const onUp = upEvent => {
+        wrap.classList.remove('is-resizing');
+        handle.releasePointerCapture(upEvent.pointerId);
+        handle.removeEventListener('pointermove', onMove);
+        handle.removeEventListener('pointerup', onUp);
+        handle.removeEventListener('pointercancel', onUp);
+      };
+
+      handle.addEventListener('pointermove', onMove);
+      handle.addEventListener('pointerup', onUp);
+      handle.addEventListener('pointercancel', onUp);
+    });
+  });
+}
+
+function selectDetailImage(index) {
+  selectedImageIndex = index;
+  document.querySelectorAll('.detail-image-item').forEach(item => {
+    item.classList.toggle('is-selected', Number(item.dataset.imageIndex) === index);
+  });
+}
+
+function refreshDetailImages(keepIndex = null) {
+  const project = projects[currentDetailId];
+  const section = document.getElementById('sec-images');
+  if (!project || !section) return;
+  section.outerHTML = renderDetailImages(project);
+  bindDetailImageEditing();
+  if (keepIndex !== null && project.images?.[keepIndex]) {
+    selectDetailImage(keepIndex);
+  } else {
+    selectedImageIndex = null;
+  }
+}
+
+function updateDetailImageOrder(index, action, span = null) {
+  const project = projects[currentDetailId];
+  const images = project?.images;
+  if (!images || !images[index]) return;
+
+  if (action === 'delete') {
+    images.splice(index, 1);
+    refreshDetailImages(Math.min(index, images.length - 1));
+    return;
+  }
+
+  if (action === 'span') {
+    if (span) {
+      images[index].span = span;
+      refreshDetailImages(index);
+    }
+    return;
+  }
+
+  if (action === 'cover') {
+    setProjectCardCover(images[index].src);
+    selectDetailImage(index);
+    return;
+  }
+
+  if (action === 'replace') {
+    replaceImageIndex = index;
+    document.getElementById('detailImageReplaceInput')?.click();
+    return;
+  }
+
+  if (action === 'up' && index > 0) {
+    [images[index - 1], images[index]] = [images[index], images[index - 1]];
+    refreshDetailImages(index - 1);
+    return;
+  }
+
+  if (action === 'down' && index < images.length - 1) {
+    [images[index + 1], images[index]] = [images[index], images[index + 1]];
+    refreshDetailImages(index + 1);
+  }
+}
+
+function setProjectCardCover(src) {
+  const project = projects[currentDetailId];
+  if (!project || !src) return;
+  project.cover = src;
+
+  getProjectCards(currentDetailId).forEach(card => {
+    let img = card.querySelector(':scope > img');
+    if (!img) {
+      img = document.createElement('img');
+      card.insertBefore(img, card.firstChild);
+    }
+
+    img.src = src;
+    img.alt = `${getText(project.title).split('\n')[0]} cover`;
+
+    const fill = card.querySelector(':scope > .mad-card-fill');
+    if (fill) fill.style.display = 'none';
+  });
+}
+
+async function uploadDetailImage(file) {
+  const response = await fetch(`/api/upload?filename=${encodeURIComponent(file.name)}`, {
+    method: 'POST',
+    body: file,
+  });
+  const result = await response.json();
+  if (!response.ok || !result.ok || !result.src) throw new Error(result.error || 'Upload failed');
+  return result.src;
+}
+
+function readImageAsDataUrl(file) {
+  return new Promise(resolve => {
+    const reader = new FileReader();
+    reader.onload = () => resolve(reader.result);
+    reader.readAsDataURL(file);
+  });
+}
+
+async function getEditableImageSrc(file) {
+  try {
+    return await uploadDetailImage(file);
+  } catch (error) {
+    console.warn('Image upload failed; storing image in JSON as a fallback.', error);
+    return await readImageAsDataUrl(file);
+  }
+}
+
+async function replaceDetailImage(event) {
+  const project = projects[currentDetailId];
+  const image = project?.images?.[replaceImageIndex];
+  const file = event.target.files?.[0];
+  if (!project || !image || !file) return;
+
+  const oldSrc = image.src;
+  image.src = await getEditableImageSrc(file);
+
+  if (project.cover === oldSrc) {
+    setProjectCardCover(image.src);
+  }
+
+  refreshDetailImages(replaceImageIndex);
+  replaceImageIndex = null;
+  event.target.value = '';
+  markPortfolioDirty();
+}
+
+document.addEventListener('keydown', event => {
+  if (!document.body.classList.contains('detail-open')) return;
+  if (selectedImageIndex === null) return;
+  if (event.target?.isContentEditable) return;
+
+  if (event.key === 'Delete' || event.key === 'Backspace') {
+    event.preventDefault();
+    updateDetailImageOrder(selectedImageIndex, 'delete');
+  }
+});
+
+async function addDetailImages(event) {
+  const project = projects[currentDetailId];
+  const files = Array.from(event.target.files || []);
+  if (!project || files.length === 0) return;
+  if (!project.images) project.images = [];
+
+  for (const file of files) {
+    project.images.push({
+      src: await getEditableImageSrc(file),
+      caption: file.name.replace(/\.[^.]+$/, ''),
+      span: 12,
+      h: '520px',
+    });
+  }
+
+  refreshDetailImages(project.images.length - 1);
+  event.target.value = '';
+  markPortfolioDirty();
+}
+
+function scrollSec(id) {
+  const el = document.getElementById(id);
+  if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+}
+
+function closeDetail() {
+  syncCurrentDetailFromDom();
+  if (window.ghCleanup) window.ghCleanup();
+  document.getElementById('overlay').classList.remove('open');
+  document.body.classList.remove('detail-open');
+}
+
+function markPortfolioDirty() {
+  portfolioDirty = true;
+  setSaveStatus('Unsaved', 'dirty');
+}
+
+function syncCurrentDetailFromDom() {
+  if (['bfchecker', 'kicka', 'grasshopper', 'gh_studies', 'gh_terrain'].includes(currentDetailId)) return;
+  const project = projects[currentDetailId];
+  if (!project || !document.body.classList.contains('detail-open')) return;
+
+  const titleEl = document.querySelector('.detail-title');
+  if (titleEl) project.title = titleEl.innerText.replace(/\n{3,}/g, '\n\n').trim();
+
+  const rows = Array.from(document.querySelectorAll('.detail-meta-row'));
+  const baseKeys = ['year', 'team', 'role', 'phase'];
+  const nextMeta = [];
+  rows.forEach((row, index) => {
+    const label = row.querySelector('.meta-label')?.textContent?.trim() || '';
+    const value = row.querySelector('.meta-value')?.innerText?.trim() || '';
+    if (index < baseKeys.length) {
+      project[baseKeys[index]] = value;
+    } else {
+      nextMeta.push({ label, value });
+    }
+  });
+  project.meta = nextMeta;
+
+  if (project.sections) {
+    project.sections.forEach((section, index) => {
+      const summaryEl = document.querySelector(`[data-block-index="${index}"][data-field="summary"]`);
+      if (summaryEl) section.summary = setTextValue(section.summary, summaryEl.innerText.trim());
+
+      const positioningEl = document.querySelector(`[data-block-index="${index}"][data-field="positioning"]`);
+      if (positioningEl) section.positioning = setTextValue(section.positioning, positioningEl.innerText.trim());
+
+      const sectionParas = Array.from(document.querySelectorAll(`[data-block-index="${index}"][data-text-index]`))
+        .map(p => ({
+          index: Number(p.dataset.textIndex),
+          text: p.innerText.trim(),
+        }))
+        .filter(item => item.text);
+      if (sectionParas.length) {
+        if (!section.body) section.body = [];
+        sectionParas.forEach(item => {
+          section.body[item.index] = setTextValue(section.body[item.index], item.text);
+        });
+      }
+    });
+  }
+
+  const paragraphs = Array.from(document.querySelectorAll('.description-body p'))
+    .map(p => p.innerText.trim())
+    .filter(Boolean);
+  if (paragraphs.length) project.description = paragraphs;
+}
+
+async function savePortfolioData() {
+  syncCurrentDetailFromDom();
+  portfolioData.updatedAt = new Date().toISOString();
+  portfolioData.projects = projects;
+  setSaveStatus('Saving...', 'dirty');
+
+  try {
+    const response = await fetch('/api/save', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify(portfolioData, null, 2),
+    });
+    const result = await response.json().catch(() => ({}));
+    if (!response.ok || !result.ok) throw new Error(result.error || 'Save failed');
+    portfolioDirty = false;
+    setSaveStatus('Saved', 'ok');
+  } catch (error) {
+    setSaveStatus('Save failed', 'warn');
+    console.error(error);
+  }
+}
+
+document.addEventListener('input', event => {
+  if (event.target?.isContentEditable) markPortfolioDirty();
+});
+
+document.addEventListener('keydown', event => {
+  if ((event.ctrlKey || event.metaKey) && event.key.toLowerCase() === 's') {
+    event.preventDefault();
+    savePortfolioData();
+  }
+});
+
+const newsArticles = {
+  songdo_award: {
+    category: 'Project Update',
+    image: './selected/송도/2024년 IFEZ 경관어워드 포스터.jpg',
+    headline: 'Songdo A8BL Housing,\n2024 IFEZ Cityscape Award Excellence Prize',
+    date: '12 December 2024',
+    body: [
+      'The participating project, Songdo A8BL Housing, received the Excellence Prize in the residential architecture category at the 2024 IFEZ Cityscape Award.',
+      'This news item frames the award as a project result and credit, not as an individual award.',
+      'The same poster is also shown in the Result / Credit section of the Songdo A8BL project page.'
+    ]
+  }
+};
+
+function openNews(id) {
+  const a = newsArticles[id];
+  if (!a) return;
+  const headlineHTML = a.headline.split('\n')
+    .map(l => `<span style="display:block">${l}</span>`).join('');
+  document.getElementById('overlay-content').innerHTML = `
+    <div class="news-article">
+      <div class="news-article-category">${a.category}</div>
+      ${a.image ? `<img class="news-article-image" src="${a.image}" alt="${a.headline.replace(/\n/g, ' ')}">` : ''}
+      <div class="news-article-headline">${headlineHTML}</div>
+      <div class="news-article-dateline">
+        <span class="news-article-date">${a.date}</span>
+        <div class="news-article-rule"></div>
+      </div>
+      <div class="news-article-body">${a.body.map(p => `<p>${p}</p>`).join('')}</div>
+    </div>
+  `;
+  document.getElementById('overlay').classList.add('open');
+  document.body.classList.add('detail-open');
+  document.getElementById('overlayScroll').scrollTop = 0;
+}
+
+function openMenu() {
+  document.getElementById('menuOverlay').classList.add('open');
+  document.body.style.overflow = 'hidden';
+}
+function closeMenu() {
+  document.getElementById('menuOverlay').classList.remove('open');
+  document.body.style.overflow = '';
+}
+function scrollToProjects() {
+  document.getElementById('madGrid').scrollIntoView({ behavior: 'smooth' });
+}
+function filterBy(filter) {
+  document.querySelectorAll('.tag').forEach(t => {
+    t.classList.toggle('active', t.dataset.filter === filter);
+  });
+  if (filter === 'all') enableMadLayout();
+  else disableMadLayout(filter);
+  scrollToProjects();
+}
+
+document.addEventListener('keydown', e => {
+  if (e.key === 'Escape') { closeMenu(); closeDetail(); }
+});
+</script>
+
+<script src="./addin2.js"></script>
+<script>
+/* ── 임시 검증용: 콘솔에서 __typeAudit() 실행 → 현재 열린 상세 페이지의 타이포 역할 5종 computed style 표 출력. 검증 후 이 <script> 블록 삭제 ── */
+window.__typeAudit = function () {
+  const roles = {
+    'page-title':    '.detail-title, .addinpage.t-gh .gh-hero-h',
+    'section-title': '.project-section-title',
+    'section-label': '.project-section-index, .addinpage.t-gh .gh-hero-cat, .addinpage.t-gh .gh-lab-tag',
+    'body':          '.project-section-body p, .step-content, .description-body p, .addinpage.t-gh .gh-note, .addinpage.t-gh .gh-hero-sum',
+    'caption':       '.project-section-media figcaption, .project-image-sequence-media figcaption, .addinpage.t-gh .gh-cap',
+  };
+  const root = document.getElementById('overlay-content') || document;
+  const rows = {};
+  for (const [role, sel] of Object.entries(roles)) {
+    const el = root.querySelector(sel);
+    if (!el) { rows[role] = { note: '(이 페이지에 없음)' }; continue; }
+    const s = getComputedStyle(el);
+    rows[role] = {
+      fontSize: s.fontSize, fontWeight: s.fontWeight, lineHeight: s.lineHeight,
+      letterSpacing: s.letterSpacing, color: s.color, fontFamily: s.fontFamily.split(',')[0],
+    };
+  }
+  console.table(rows);
+  return rows;
+};
+</script>
+</body></html>

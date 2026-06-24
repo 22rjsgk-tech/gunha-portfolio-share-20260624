@@ -1,0 +1,3778 @@
+{
+  "version": 1,
+  "updatedAt": "2026-06-24T03:02:00.406Z",
+  "projects": {
+    "geoje": {
+      "category": {
+        "en": "Professional Project / Residential Visualization",
+        "ko": "실무 프로젝트 / 생활형숙박시설 & 호텔"
+      },
+      "title": "거제 빅아일랜드 공동주택",
+      "year": "2023",
+      "team": "6인",
+      "role": "사원",
+      "phase": "구조심의",
+      "meta": [
+        {
+          "label": "프로그램",
+          "value": "공동주택 단지"
+        },
+        {
+          "label": "규모",
+          "value": "4BL · 5-1BL · 5-2BL"
+        },
+        {
+          "label": "위치",
+          "value": "거제 빅아일랜드"
+        },
+        {
+          "label": "도구",
+          "value": "SketchUp · Photoshop · Illustrate"
+        }
+      ],
+      "description": [],
+      "steps": [
+        {
+          "phase": "구조심의",
+          "content": "<strong>구조심의 도서 작성</strong> 및 보고서 작성. 구조 도면 검토, 계단 평·단면도 스터디, 평·입·단면도 수정 작업."
+        },
+        {
+          "phase": "3D / 이미지",
+          "content": "<strong>SketchUp 모델링</strong> 작업. D5 Render를 활용한 수변 야경 및 조감 렌더링 제작. Photoshop PSD 후보정."
+        }
+      ],
+      "images": [
+        {
+          "src": "./selected/거제/4BL.jpg",
+          "caption": "수변 야경 투시도 — D5 Render",
+          "h": "520px"
+        },
+        {
+          "src": "./selected/거제/5-2BL.jpg",
+          "caption": "5-2BL 투시도 — D5 Render",
+          "h": "460px"
+        }
+      ],
+      "sections": [
+        {
+          "type": "hero",
+          "label": {
+            "en": "Professional Project",
+            "ko": "실무 프로젝트"
+          },
+          "image": {
+            "src": "./selected/거제/5-2BL.jpg",
+            "caption": {
+              "en": "5-2BL perspective",
+              "ko": "5-2BL 투시도"
+            }
+          },
+          "summary": {
+            "en": "Residential block visualization and review documentation work for Big Island Geoje.",
+            "ko": "거제 빅아일랜드 수변 주거 블록의 시각화 및 심의 도서 작업"
+          },
+          "positioning": {
+            "en": "Structural review support / drawing coordination / D5 visualization.",
+            "ko": "구조심의 보고서 작성 / 구조 도면 검토 / 이미지 작업"
+          },
+          "metrics": []
+        },
+        {
+          "type": "spec-table",
+          "rows": [
+            {
+              "label": {
+                "en": "Location",
+                "ko": "위치"
+              },
+              "value": {
+                "en": "Big Island Geoje",
+                "ko": "거제 빅아일랜드"
+              }
+            },
+            {
+              "label": {
+                "en": "Programme",
+                "ko": "프로그램"
+              },
+              "value": {
+                "en": "Residential housing blocks",
+                "ko": "공동주택 블록"
+              }
+            },
+            {
+              "label": {
+                "en": "Blocks",
+                "ko": "블록"
+              },
+              "value": "4BL, 5-1BL, 5-2BL"
+            },
+            {
+              "label": {
+                "en": "Phase",
+                "ko": "단계"
+              },
+              "value": {
+                "en": "Structural review",
+                "ko": "구조심의"
+              }
+            },
+            {
+              "label": {
+                "en": "Period",
+                "ko": "기간"
+              },
+              "value": "2023"
+            },
+            {
+              "label": {
+                "en": "Team",
+                "ko": "팀"
+              },
+              "value": {
+                "en": "4 people",
+                "ko": "4인"
+              }
+            },
+            {
+              "label": {
+                "en": "Role",
+                "ko": "역할"
+              },
+              "value": {
+                "en": "Drawing review, review document support, SketchUp/D5 visualization",
+                "ko": "도면 검토, 심의 도서 지원, SketchUp/D5 시각화"
+              }
+            },
+            {
+              "label": {
+                "en": "Deliverables",
+                "ko": "결과물"
+              },
+              "value": {
+                "en": "Structural review materials, plans/sections, exterior views",
+                "ko": "구조심의 자료, 평면/단면, 외관 뷰"
+              }
+            }
+          ]
+        },
+        {
+          "type": "contribution-table",
+          "title": {
+            "en": "My Contribution",
+            "ko": "본인 기여"
+          },
+          "body": [],
+          "columns": [
+            "항목",
+            "작업"
+          ],
+          "rows": [
+            [
+              {
+                "en": "Structural review support",
+                "ko": "구조심의 지원"
+              },
+              {
+                "en": "Review document support and report/drawing coordination",
+                "ko": "심의 보고서 작성"
+              }
+            ],
+            [
+              {
+                "en": "Drawing coordination",
+                "ko": "도면검토"
+              },
+              {
+                "en": "Plan, section, stair, and block drawing checks",
+                "ko": "구조도면과 건축도면 비교 검토 및 수정"
+              }
+            ],
+            [
+              {
+                "en": "Visualization",
+                "ko": "시각화"
+              },
+              {
+                "en": "D5 exterior images and Photoshop post-production",
+                "ko": "이미지 포토샵 후보정"
+              }
+            ]
+          ]
+        },
+        {
+          "type": "diagram",
+          "title": {
+            "en": "Drawings & Diagrams",
+            "ko": "도면 및 다이어그램"
+          },
+          "body": [],
+          "layout": "company-drawings",
+          "images": [
+            {
+              "src": "./selected/거제/배치도.jpg",
+              "caption": {
+                "en": "Site plan",
+                "ko": "배치도"
+              },
+              "span": 12,
+              "h": "620px"
+            },
+            {
+              "src": "./selected/거제/4BL-평면도_5 1F.jpg",
+              "caption": {
+                "en": "4BL 1F plan",
+                "ko": "4BL 1층 평면도"
+              },
+              "span": 6,
+              "h": "360px"
+            },
+            {
+              "src": "./selected/거제/51BL_평면도_6 1F.jpg",
+              "caption": {
+                "en": "5-1BL 1F plan",
+                "ko": "5-1BL 1층 평면도"
+              },
+              "span": 6,
+              "h": "360px"
+            },
+            {
+              "src": "./selected/거제/4BL-입단면_3 횡단면도.jpg",
+              "caption": {
+                "en": "4BL transverse section",
+                "ko": "4BL 횡단면도"
+              },
+              "span": 12,
+              "h": "620px"
+            }
+          ]
+        },
+        {
+          "type": "image-grid",
+          "title": {
+            "en": "Key Views / Experience",
+            "ko": "주요 장면 / 경험"
+          },
+          "body": [
+            {
+              "en": "Compact final views for the residential blocks.",
+              "ko": "공동주택 블록의 핵심 최종 뷰."
+            }
+          ],
+          "layout": "company-gallery",
+          "images": [
+            {
+              "src": "./selected/거제/4BL.jpg",
+              "caption": {
+                "en": "4BL view study",
+                "ko": "4BL 뷰 스터디"
+              },
+              "span": 6,
+              "h": "360px",
+              "fit": "contain-row"
+            },
+            {
+              "src": "./selected/거제/5-1BL.jpg",
+              "caption": {
+                "en": "5-1BL view study",
+                "ko": "5-1BL 뷰 스터디"
+              },
+              "span": 6,
+              "h": "360px",
+              "fit": "contain-row"
+            }
+          ]
+        },
+        {
+          "type": "result-credit",
+          "title": {
+            "en": "Result / Credit",
+            "ko": "결과 / 크레딧"
+          },
+          "body": [
+            {
+              "en": "Professional structural-review stage work. The page documents review drawing support and visualization contribution.",
+              "ko": "구조도면 보는법과 구조심의 과정 배움??"
+            }
+          ]
+        },
+        {
+          "type": "next-projects",
+          "title": {
+            "en": "Next",
+            "ko": "다음"
+          },
+          "items": []
+        }
+      ]
+    },
+    "songdo": {
+      "category": {
+        "en": "Professional Project / Residential",
+        "ko": "실무 프로젝트 / 주거"
+      },
+      "title": "송도 6,8공구 A8BL 공동주택",
+      "year": "2024-2025",
+      "team": "4인",
+      "role": "대리",
+      "phase": "건축심의 ~ 사업계획승인",
+      "meta": [
+        {
+          "label": "프로그램",
+          "value": "공동주택"
+        },
+        {
+          "label": "규모",
+          "value": "441세대"
+        },
+        {
+          "label": "위치",
+          "value": "인천 송도 6,8공구 A8BL"
+        },
+        {
+          "label": "수상",
+          "value": "★ 2024 IFEZ 경관어워드 우수상 (주거건축물 부문)"
+        },
+        {
+          "label": "도구",
+          "value": "AutoCAD · SketchUp · Enscape · Photoshop · Illustrate"
+        }
+      ],
+      "description": [],
+      "steps": [
+        {
+          "phase": "도면 검토",
+          "content": "<strong>건축도서 수정사항 체크 및 보완.</strong> 단위세대 스터디 및 코어 단면도 스터디. 선큰 및 GLASSHOUSE 스터디 및 대안 제시. 부대시설 계획 및 수정. 인테리어 변경사항 도면 반영."
+        },
+        {
+          "phase": "3D / 이미지",
+          "content": "<strong>SketchUp 모델링</strong> 작업. 배치도·입면도 PSD 수정. D5 Render 상업가로 렌더링 제작."
+        },
+        {
+          "phase": "구조심의",
+          "content": "<strong>구조심의 도서 작성</strong> 및 보고서 작성. 구조 도면 검토, 창호도 수정, 코어 평면도 수정."
+        }
+      ],
+      "images": [
+        {
+          "src": "./selected/송도/101_야간.png",
+          "caption": "조감도 — ★ 인천경관상 수상",
+          "h": "560px"
+        },
+        {
+          "src": "./selected/송도/투시도 및 배치도.png",
+          "caption": "상업가로 투시도 — D5 Render",
+          "h": "460px"
+        }
+      ],
+      "sections": [
+        {
+          "type": "hero",
+          "label": {
+            "en": "Professional Project",
+            "ko": "실무 프로젝트"
+          },
+          "image": {
+            "src": "./selected/송도/1_메인투시도.jpg",
+            "caption": {
+              "en": "Main perspective — 2024 IFEZ Cityscape Award, Excellence Prize (residential)",
+              "ko": "대표 투시도 — ★ 2024 IFEZ 경관어워드 우수상 (주거건축물 부문)"
+            }
+          },
+          "summary": {
+            "en": "Professional housing project in Songdo, focused on review documentation, design coordination, and visualization.",
+            "ko": "송도 국제도시 수변의 주거단지의 설계 프로젝트"
+          },
+          "positioning": {
+            "en": "Participating project - 2024 IFEZ Cityscape Award, Excellence Prize in residential architecture.",
+            "ko": ""
+          },
+          "metrics": [
+            {
+              "label": {
+                "en": "Area",
+                "ko": "면적"
+              },
+              "value": "28,058.70 m2"
+            },
+            {
+              "label": {
+                "en": "Units",
+                "ko": "세대수"
+              },
+              "value": {
+                "en": "441 households",
+                "ko": "441세대"
+              }
+            },
+            {
+              "label": {
+                "en": "Scale",
+                "ko": "규모"
+              },
+              "value": {
+                "en": "4 towers / max 40F",
+                "ko": "4개 동 / 최고 40층"
+              }
+            }
+          ]
+        },
+        {
+          "type": "spec-table",
+          "rows": [
+            {
+              "label": {
+                "en": "Location",
+                "ko": "위치"
+              },
+              "value": {
+                "en": "Songdo International City, Incheon",
+                "ko": "인천 송도국제도시"
+              }
+            },
+            {
+              "label": {
+                "en": "Programme",
+                "ko": "프로그램"
+              },
+              "value": {
+                "en": "Apartment housing and community facilities",
+                "ko": "공동주택 및 부대복리시설"
+              }
+            },
+            {
+              "label": {
+                "en": "Phase",
+                "ko": "단계"
+              },
+              "value": {
+                "en": "Architectural review / approval documentation",
+                "ko": "건축심의 / 사업계획승인 도서"
+              }
+            },
+            {
+              "label": {
+                "en": "Period",
+                "ko": "기간"
+              },
+              "value": "2024-2025"
+            },
+            {
+              "label": {
+                "en": "Team",
+                "ko": "팀"
+              },
+              "value": {
+                "en": "4 people",
+                "ko": "4인"
+              }
+            },
+            {
+              "label": {
+                "en": "Role",
+                "ko": "역할"
+              },
+              "value": {
+                "en": "Drawing review, SketchUp modeling, D5 rendering, PSD updates",
+                "ko": "도면 검토, SketchUp 모델링, D5 렌더링, PSD 수정"
+              }
+            },
+            {
+              "label": {
+                "en": "Site Area",
+                "ko": "대지면적"
+              },
+              "value": "28,058.70 m2"
+            },
+            {
+              "label": {
+                "en": "Units",
+                "ko": "세대수"
+              },
+              "value": {
+                "en": "441 households",
+                "ko": "441세대"
+              }
+            },
+            {
+              "label": {
+                "en": "Height",
+                "ko": "높이"
+              },
+              "value": {
+                "en": "4 towers / max 40F",
+                "ko": "4개 동 / 최고 40층"
+              }
+            },
+            {
+              "label": {
+                "en": "Status",
+                "ko": "상태"
+              },
+              "value": {
+                "en": "Under approval / public project information referenced",
+                "ko": "승인 진행 중 / 공개 프로젝트 정보 참조"
+              }
+            }
+          ]
+        },
+        {
+          "type": "contribution-table",
+          "title": {
+            "en": "My Contribution",
+            "ko": "본인 기여"
+          },
+          "body": [],
+          "columns": [
+            "구분",
+            "작업 내용"
+          ],
+          "rows": [
+            [
+              "건축 도면 검토·수정",
+              "건축도서 전반의 수정사항 체크 및 보완"
+            ],
+            [
+              "",
+              "단위세대 평면 스터디 및 코어 단면 스터디"
+            ],
+            [
+              "",
+              "선큰·글래스하우스(Glass House) 공용공간 대안 스터디 및 제시"
+            ],
+            [
+              "",
+              "부대복리시설 계획 및 도면 수정"
+            ],
+            [
+              "",
+              "인테리어 변경사항 도면 반영"
+            ],
+            [
+              "3D·이미지",
+              "SketchUp 단지 전체 매스 모델링"
+            ],
+            [
+              "",
+              "배치도·입면도 PSD 보정"
+            ],
+            [
+              "",
+              "D5 Render 상업가로 투시 제작"
+            ],
+            [
+              "구조심의",
+              "구조심의 도서 및 보고서 작성"
+            ],
+            [
+              "",
+              "구조 도면 검토 및 계단 평·단면 스터디"
+            ],
+            [
+              "",
+              "평·입·단면도, 창호도, 코어 평면도 수정"
+            ]
+          ],
+          "feedback": "건축심의부터 사업계획승인까지 이어지는 인허가 도서 전 과정을 경험하며, 도면 간 정합성 검토와 구조·창호·코어 수정의 연계를 익혔다. 선큰·글래스하우스 같은 공용공간 대안을 직접 제시하면서, 설계 의도를 유지하되 시공성과 구조적 합리성을 함께 고려하는 감각을 키웠다."
+        },
+        {
+          "type": "diagram",
+          "title": {
+            "en": "Drawings & Diagrams",
+            "ko": "도면 및 다이어그램"
+          },
+          "body": [],
+          "layout": "company-drawings",
+          "images": [
+            {
+              "src": "./selected/송도/투시도 및 배치도.jpg",
+              "caption": {
+                "en": "Perspective and site plan",
+                "ko": "투시도 및 배치도"
+              },
+              "span": 12,
+              "h": "680px"
+            }
+          ]
+        },
+        {
+          "type": "image-grid",
+          "title": {
+            "en": "Key Views / Experience",
+            "ko": "주요 장면 / 경험"
+          },
+          "body": [],
+          "layout": "company-gallery",
+          "images": [
+            {
+              "src": "./selected/송도/2_야간투시도.jpg",
+              "caption": {
+                "en": "Night perspective",
+                "ko": "야간 투시도"
+              },
+              "span": 6,
+              "h": "340px"
+            },
+            {
+              "src": "./selected/송도/5_석경조감도.jpg",
+              "caption": {
+                "en": "Aerial dusk view",
+                "ko": "석양 조감도"
+              },
+              "span": 6,
+              "h": "340px"
+            },
+            {
+              "src": "./selected/송도/m1_14_집열판_옥상부 수정_250418.jpg",
+              "caption": {
+                "en": "Site aerial view",
+                "ko": "대지 조감도"
+              },
+              "span": 6,
+              "h": "340px"
+            },
+            {
+              "src": "./selected/송도/야간투시도.jpg",
+              "caption": {
+                "en": "Night cityscape view",
+                "ko": "야간 도시경관 뷰"
+              },
+              "span": 6,
+              "h": "340px"
+            }
+          ]
+        },
+        {
+          "type": "next-projects",
+          "title": {
+            "en": "Next",
+            "ko": "다음"
+          },
+          "items": [
+            {
+              "en": "Continue to the next professional project or compare the structure with the student project template.",
+              "ko": "다음 실무 프로젝트로 이어지거나, 학생 프로젝트 템플릿과 구조를 비교한다."
+            }
+          ]
+        }
+      ]
+    },
+    "bfchecker": {
+      "category": "Tool Project / Revit Add-in",
+      "title": "BF Auto Check Tool",
+      "year": "2026",
+      "team": "6-person team",
+      "role": "Planning / Revit API logic / testing support",
+      "phase": "Team prototype v0.2.0",
+      "meta": [
+        {
+          "label": "Type",
+          "value": "Team prototype / Revit Add-in"
+        },
+        {
+          "label": "Problem Area",
+          "value": "Barrier-Free certification review in architectural design"
+        },
+        {
+          "label": "Target User",
+          "value": "Architectural designers preparing BF review documents"
+        },
+        {
+          "label": "Development Stack",
+          "value": "Revit API, C#, .NET, WinForms"
+        },
+        {
+          "label": "Core Modules",
+          "value": "BFDoorLib, BFCorridorLib, BFStairLib, BFSlopeLib"
+        },
+        {
+          "label": "My Role",
+          "value": "Planning, rule interpretation, logic structuring, Revit model test support"
+        }
+      ],
+      "description": [
+        "A Revit add-in prototype that translates BF certification criteria into model-based checks. The project focuses on reducing repetitive manual review by checking doors, corridors, stairs, and ramps directly inside the BIM model."
+      ],
+      "steps": [
+        {
+          "phase": "Problem Definition",
+          "content": "Manual BF review requires repeated drawing measurement, regulation lookup, Excel organization, and object re-checking. This creates a slow feedback loop between designers and certification consultants."
+        },
+        {
+          "phase": "Prototype Development",
+          "content": "The team built a Revit add-in prototype using C# and the Revit API. My contribution centered on translating practical review criteria into checkable logic, organizing the workflow, and supporting model-based testing."
+        },
+        {
+          "phase": "Technical Validation",
+          "content": "Core checks were structured around Raycasting, PCA, BoundingBox analysis, and parameter fallback so that the add-in could read both geometric conditions and Revit element parameters."
+        }
+      ],
+      "images": [],
+      "sections": [
+        {
+          "type": "hero",
+          "label": "Tool Project / Revit Add-in",
+          "summary": "A team prototype for checking Barrier-Free review criteria inside Revit and giving designers immediate model-based feedback.",
+          "positioning": "The project is framed as a working prototype: architectural review knowledge translated into Revit API logic, testable rules, and item-level feedback.",
+          "roleStrip": [
+            "Team prototype",
+            "6 people",
+            "Prototype v0.2.0",
+            "My role: Planning / Revit API logic / testing support"
+          ],
+          "metrics": [
+            {
+              "label": "Prototype",
+              "value": "v0.2.0"
+            },
+            {
+              "label": "Scope",
+              "value": "18 BF items"
+            },
+            {
+              "label": "Modules",
+              "value": "4 modules"
+            },
+            {
+              "label": "Review",
+              "value": "Instant in-model check"
+            }
+          ],
+          "snapshot": [
+            {
+              "label": "Door clear width",
+              "status": "PASS",
+              "value": ">= 1,000mm",
+              "progress": 100
+            },
+            {
+              "label": "Ramp slope",
+              "status": "FAIL",
+              "value": "Needs review",
+              "progress": 38
+            },
+            {
+              "label": "Corridor width",
+              "status": "PASS",
+              "value": ">= 1,200mm",
+              "progress": 92
+            },
+            {
+              "label": "Stair handrail",
+              "status": "PASS",
+              "value": "800-900mm",
+              "progress": 88
+            },
+            {
+              "label": "Route continuity",
+              "status": "REVIEW",
+              "value": "Roadmap",
+              "progress": 56
+            }
+          ]
+        },
+        {
+          "type": "spec-table",
+          "rows": [
+            {
+              "label": "Project Type",
+              "value": "Team prototype / Revit Add-in"
+            },
+            {
+              "label": "Problem Area",
+              "value": "Barrier-Free certification review in architectural design"
+            },
+            {
+              "label": "Target User",
+              "value": "Architectural designers preparing BF review documents"
+            },
+            {
+              "label": "Development Stack",
+              "value": "Revit API, C#, .NET, WinForms"
+            },
+            {
+              "label": "Core Modules",
+              "value": "BFDoorLib, BFCorridorLib, BFStairLib, BFSlopeLib"
+            },
+            {
+              "label": "My Role",
+              "value": "Planning, rule interpretation, logic structuring, Revit model test support"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Manual Review vs BF Checker",
+          "body": [
+            "Manual review repeats the same loop: drawing measurement, legal-standard lookup, Excel tracking, object re-checking, and consultant feedback. Even numerical criteria often sit outside the BIM model during review.",
+            "BF Checker brings that loop back into Revit. It collects target elements, checks model geometry and parameters against BF criteria, and returns item-level review status for design coordination."
+          ]
+        },
+        {
+          "type": "contribution-table",
+          "title": "My Role & Contribution",
+          "body": [
+            "This page foregrounds contribution before product narrative. The work is a team prototype, and my role is described around planning, criteria translation, Revit API logic support, and testing support."
+          ],
+          "columns": [
+            "Task",
+            "Output",
+            "Phase"
+          ],
+          "rows": [
+            [
+              "Problem framing",
+              "Manual BF review workflow mapped into add-in requirements",
+              "Planning"
+            ],
+            [
+              "Criteria translation",
+              "Door, corridor, stair, and ramp criteria converted into measurable conditions",
+              "Logic design"
+            ],
+            [
+              "Revit API support",
+              "Element collection, parameter fallback, and geometry-check logic organized with the team",
+              "Prototype"
+            ],
+            [
+              "Testing support",
+              "Model conditions checked against expected BF pass-fail behavior",
+              "Validation"
+            ],
+            [
+              "Presentation structure",
+              "Technical logic summarized for team presentation and review",
+              "Documentation"
+            ]
+          ]
+        },
+        {
+          "type": "process",
+          "title": "Workflow",
+          "steps": [
+            {
+              "phase": "01 SELECT REVIT MODEL ELEMENTS",
+              "content": "The designer opens a Revit model with doors, corridors, stairs, ramps, floors, walls, and railing elements."
+            },
+            {
+              "phase": "02 COLLECT TARGET CATEGORIES",
+              "content": "FilteredElementCollector gathers review targets by category, host relationship, and bounding region."
+            },
+            {
+              "phase": "03 RUN GEOMETRY / PARAMETER CHECKS",
+              "content": "Raycasting, PCA, BoundingBox, and vector logic measure clear width, level difference, slope, and related BF conditions."
+            },
+            {
+              "phase": "04 COMPARE BF CRITERIA",
+              "content": "Measured values are compared with BF thresholds such as 0mm, 20mm, 900mm, 1,200mm, and 1,500mm."
+            },
+            {
+              "phase": "05 REVIEW RESULT / EXPORT",
+              "content": "The add-in returns review status, grade logic, and item-level feedback for design revision or consultant coordination."
+            }
+          ]
+        },
+        {
+          "type": "feature-grid",
+          "title": "Core Features",
+          "body": [
+            "The prototype is organized around four review modules. Each card connects a practical BF check with the Revit API logic used to make it measurable."
+          ],
+          "features": [
+            {
+              "title": "Door Check",
+              "module": "BFDoorLib",
+              "tags": [
+                "Raycasting",
+                "Parameter Fallback"
+              ],
+              "body": "Checks level difference, clear width, and front/back clear distance around door elements."
+            },
+            {
+              "title": "Corridor Check",
+              "module": "BFCorridorLib",
+              "tags": [
+                "PCA",
+                "Grid Raycasting"
+              ],
+              "body": "Calculates effective corridor width and detects level differences in irregular corridor rooms."
+            },
+            {
+              "title": "Stair Check",
+              "module": "BFStairLib",
+              "tags": [
+                "BoundingBox",
+                "Host Filtering"
+              ],
+              "body": "Reviews run width, riser/tread conditions, slope angle, landing interval, and railing size."
+            },
+            {
+              "title": "Ramp Check",
+              "module": "BFSlopeLib",
+              "tags": [
+                "Face Normal",
+                "Compound Structure"
+              ],
+              "body": "Measures ramp slope, floor finish, clear width, and curb condition from geometry and material data."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Technical Logic",
+          "body": [
+            "Raycasting physically samples floors and walls around a target element. This allows the prototype to detect level differences and usable distances from the model rather than relying only on manually entered parameters.",
+            "PCA reduces irregular corridor boundaries into a main axis and width axis. This helps define effective corridor width when the plan is not a simple rectangle.",
+            "Parameter fallback makes the checker more tolerant of real project models by searching custom BF parameters, Korean and English parameter names, and Revit built-in parameters before falling back to geometry."
+          ]
+        },
+        {
+          "type": "result-credit",
+          "title": "Result & Roadmap",
+          "body": [
+            "The team prototype v0.2.0 structured 18 BF review items across door, corridor, stair, and ramp modules. The portfolio value is the ability to translate architectural review knowledge into Revit API logic and testable rules.",
+            "Next development can expand toward visual element recognition, tactile block and signage checks, route continuity analysis, and a more polished review report interface."
+          ],
+          "layout": "result-credit"
+        },
+        {
+          "type": "next-projects",
+          "title": "Next Tool Project",
+          "items": [
+            "Use the same tool-project structure for KICKA, then refine both pages with screenshots, UI captures, and short demo sequences."
+          ]
+        }
+      ]
+    },
+    "sinsa": {
+      "category": {
+        "en": "Professional Project / Hotel Proposal",
+        "ko": "실무 프로젝트 / 호텔 제안"
+      },
+      "title": "더 시에나 호텔 + 오피스텔",
+      "year": "2025",
+      "team": "8인",
+      "role": "대리",
+      "phase": "제안 / 기본계획",
+      "meta": [
+        {
+          "label": "프로그램",
+          "value": "호텔 + 오피스텔 + 부대시설"
+        },
+        {
+          "label": "위치",
+          "value": "서울 강남구 신사동 620-15"
+        },
+        {
+          "label": "단계",
+          "value": "제안 / 기본계획"
+        },
+        {
+          "label": "팀",
+          "value": "4인"
+        },
+        {
+          "label": "역할",
+          "value": "사례조사, 다이어그램 지원, 북릿 그래픽"
+        }
+      ],
+      "description": [
+        {
+          "en": "Compact proposal-support project for a hotel and officetel development in Sinsa-dong. The page focuses on selected images, drawings, and booklet-related contribution.",
+          "ko": "신사동 호텔·오피스텔 개발의 제안 지원 프로젝트. 이 페이지는 선별 이미지, 도면, 북릿 관련 기여에 집중한다."
+        }
+      ],
+      "steps": [
+        {
+          "phase": {
+            "en": "Research",
+            "ko": "리서치"
+          },
+          "content": {
+            "en": "Reference and context research for the Sinsa-dong hotel/officetel proposal.",
+            "ko": "신사동 호텔/오피스텔 제안을 위한 사례 및 맥락 조사."
+          }
+        },
+        {
+          "phase": {
+            "en": "Documentation",
+            "ko": "자료 작성"
+          },
+          "content": {
+            "en": "Support work for diagrams, presentation images, and booklet layout materials.",
+            "ko": "다이어그램, 발표 이미지, 북릿 레이아웃 자료 지원 작업."
+          }
+        }
+      ],
+      "images": [
+        {
+          "src": "./selected/시에나/그림2.jpg",
+          "caption": {
+            "en": "Main exterior image",
+            "ko": "대표 외관 이미지"
+          },
+          "h": "560px"
+        },
+        {
+          "src": "./selected/시에나/기준층 평면도.jpg",
+          "caption": {
+            "en": "Typical floor plan",
+            "ko": "기준층 평면도"
+          },
+          "h": "520px"
+        },
+        {
+          "src": "./selected/시에나/부대시설 도면.jpg",
+          "caption": {
+            "en": "Amenity floor plan",
+            "ko": "부대시설 평면도"
+          },
+          "h": "520px"
+        }
+      ],
+      "sections": [
+        {
+          "type": "hero",
+          "label": {
+            "en": "Professional Project / Proposal Support",
+            "ko": "실무 프로젝트 / 제안 보조"
+          },
+          "image": "./selected/시에나/그림2.jpg",
+          "summary": {
+            "en": "Compact proposal-support page for a hotel and officetel development in Sinsa-dong.",
+            "ko": "신사동 호텔과 오피스텔 개발사업의 제안 자료 보조 작업을 짧게 정리한 페이지."
+          },
+          "positioning": {
+            "en": "The contribution is framed around reference research, diagram support, and booklet/presentation documentation rather than full design authorship.",
+            "ko": ""
+          },
+          "metrics": [
+            {
+              "label": {
+                "en": "Type",
+                "ko": "유형"
+              },
+              "value": {
+                "en": "Hotel + officetel",
+                "ko": "호텔 + 오피스텔"
+              }
+            },
+            {
+              "label": {
+                "en": "Phase",
+                "ko": "단계"
+              },
+              "value": {
+                "en": "Proposal support",
+                "ko": "제안 보조"
+              }
+            },
+            {
+              "label": {
+                "en": "Output",
+                "ko": "결과물"
+              },
+              "value": {
+                "en": "Booklet / drawings / images",
+                "ko": "북릿 / 도면 / 이미지"
+              }
+            }
+          ]
+        },
+        {
+          "type": "spec-table",
+          "rows": [
+            {
+              "label": {
+                "en": "Location",
+                "ko": "위치"
+              },
+              "value": {
+                "en": "Sinsa-dong 620-15, Gangnam-gu, Seoul",
+                "ko": "서울 강남구 신사동 620-15"
+              }
+            },
+            {
+              "label": {
+                "en": "Programme",
+                "ko": "프로그램"
+              },
+              "value": {
+                "en": "Hotel + officetel + amenity",
+                "ko": "호텔 + 오피스텔 + 부대시설"
+              }
+            },
+            {
+              "label": {
+                "en": "Phase",
+                "ko": "단계"
+              },
+              "value": {
+                "en": "Proposal / basic planning",
+                "ko": "제안 / 기본계획"
+              }
+            },
+            {
+              "label": {
+                "en": "Period",
+                "ko": "기간"
+              },
+              "value": "2025"
+            },
+            {
+              "label": {
+                "en": "Team",
+                "ko": "팀"
+              },
+              "value": {
+                "en": "4 people",
+                "ko": "4인"
+              }
+            },
+            {
+              "label": {
+                "en": "My Role",
+                "ko": "역할"
+              },
+              "value": {
+                "en": "Reference research, diagram support, booklet graphics",
+                "ko": "사례조사, 다이어그램 지원, 북릿 그래픽"
+              }
+            },
+            {
+              "label": {
+                "en": "Deliverables",
+                "ko": "결과물"
+              },
+              "value": {
+                "en": "Meeting materials, selected drawings, booklet design package",
+                "ko": "회의 자료, 선별 도면, 북릿 디자인 패키지"
+              }
+            }
+          ]
+        },
+        {
+          "type": "contribution-table",
+          "title": {
+            "en": "My Contribution",
+            "ko": "본인 기여"
+          },
+          "body": [
+            {
+              "en": "Small-scope participation. The emphasis is on supporting proposal documentation, visual references, and selected booklet materials.",
+              "ko": "소규모 참여. 제안 자료, 비주얼 레퍼런스, 선별 북릿 자료 지원에 중점을 둔다."
+            }
+          ],
+          "columns": [
+            "구분",
+            "작업 내용"
+          ],
+          "rows": [
+            [
+              "사례조사·현황분석",
+              "역세권 활성화사업 사례조사 및 현황분석"
+            ],
+            [
+              "회의 자료",
+              "협의·회의 자료 준비"
+            ],
+            [
+              "브로슈어",
+              "제안 브로슈어 다이어그램 제작"
+            ]
+          ],
+          "feedback": "수주개발 초기 단계에서 사례조사와 현황분석으로 사업 방향의 근거를 만들고, 이를 브로슈어 다이어그램으로 풀어내며 제안 자료의 설득력을 높이는 과정을 경험했다."
+        },
+        {
+          "type": "image-grid",
+          "title": {
+            "en": "Concept",
+            "ko": "콘셉트"
+          },
+          "images": [
+            {
+              "src": "./selected/시에나/그림1.jpg",
+              "caption": {
+                "en": "Material concept image",
+                "ko": "concept image"
+              }
+            }
+          ],
+          "layout": "sinsa-concept",
+          "body": [
+            {
+              "en": "“The statue already exists within the marble; I only remove the rest.” — Michelangelo",
+              "ko": "“조각상은 이미 대리석 안에 존재하며, 나는 나머지를 덜어낼 뿐이다.” — 미켈란젤로"
+            },
+            {
+              "en": "Carrara’s veining becomes the tower’s skin, bringing the quiet permanence of stone to Dosan.",
+              "ko": "카라라 대리석의 결이 타워의 외피가 되어, 돌의 고요한 영속성을 도산에 가져온다."
+            }
+          ]
+        },
+        {
+          "type": "image-grid",
+          "title": {
+            "en": "Planning",
+            "ko": "계획"
+          },
+          "images": [
+            {
+              "src": "./selected/시에나/그림3.jpg",
+              "caption": {
+                "en": "Main facade image",
+                "ko": "대표 파사드 이미지"
+              }
+            },
+            {
+              "src": "./selected/시에나/기준층 평면도.jpg",
+              "caption": {
+                "en": "Typical floor plan",
+                "ko": "기준층 평면도"
+              }
+            },
+            {
+              "src": "./selected/시에나/부대시설 도면.jpg",
+              "caption": {
+                "en": "Amenity floor plan",
+                "ko": "부대시설 평면도"
+              }
+            }
+          ],
+          "layout": "sinsa-planning"
+        },
+        {
+          "type": "next-projects",
+          "title": {
+            "en": "Next",
+            "ko": "다음"
+          },
+          "items": [
+            {
+              "id": "busan_park",
+              "label": {
+                "en": "Busan Citizens Park Visualization",
+                "ko": "부산시민공원 시각화"
+              }
+            },
+            {
+              "id": "banghak",
+              "label": {
+                "en": "Banghak Station Public Housing",
+                "ko": "방학역 공공주택"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "kicka": {
+      "category": "Tool Project / Revit Add-in",
+      "title": "AutoModeler\nRevit Modeling Automation Toolkit",
+      "year": "2025",
+      "team": "2-person team",
+      "role": "Planning / Revit API development",
+      "phase": "Working prototype",
+      "meta": [
+        {
+          "label": "Type",
+          "value": "Revit Add-in / workflow automation"
+        },
+        {
+          "label": "Problem Area",
+          "value": "Repeated room-by-room finish modeling and tracking"
+        },
+        {
+          "label": "Target User",
+          "value": "Interior and architectural designers working in Revit"
+        },
+        {
+          "label": "Development Stack",
+          "value": "Revit API, C#, ExternalEvent"
+        },
+        {
+          "label": "Core Logic",
+          "value": "Room-based finish generation, tag tracking, pipe workflow"
+        },
+        {
+          "label": "My Role",
+          "value": "Planning, workflow design, Revit API implementation"
+        }
+      ],
+      "description": [
+        "A Revit add-in prototype for automating repeated interior finish modeling tasks. The project focuses on generating finish elements by room and tracking created objects through tags and parameters."
+      ],
+      "steps": [
+        {
+          "phase": "Problem Definition",
+          "content": "Room-by-room finish modeling requires repetitive selection, creation, tagging, and revision. The work is simple in rule structure but slow and error-prone when repeated across many rooms."
+        },
+        {
+          "phase": "Prototype Development",
+          "content": "The prototype used Revit API and C# to turn finish generation into a controlled workflow. ExternalEvent was used so the UI and Revit document changes could work safely together."
+        }
+      ],
+      "images": [],
+      "sections": [
+        {
+          "type": "hero",
+          "label": "Tool Project / Revit Add-in",
+          "summary": "A Revit add-in prototype for generating and tracking interior finish elements from room-based rules.",
+          "positioning": "The page is structured as a workflow automation project: a repetitive modeling task translated into controlled Revit API operations and trackable outputs.",
+          "roleStrip": [
+            "Working prototype",
+            "2 people",
+            "Revit API / C#",
+            "My role: Planning / API development"
+          ],
+          "metrics": [
+            {
+              "label": "Type",
+              "value": "Revit Add-in"
+            },
+            {
+              "label": "Focus",
+              "value": "Interior finishes"
+            },
+            {
+              "label": "Logic",
+              "value": "Room-based automation"
+            },
+            {
+              "label": "Status",
+              "value": "Prototype structure"
+            }
+          ],
+          "snapshot": [
+            {
+              "label": "Room selection",
+              "status": "READY",
+              "value": "Target rooms",
+              "progress": 92
+            },
+            {
+              "label": "Floor finish",
+              "status": "CREATE",
+              "value": "Auto element",
+              "progress": 86
+            },
+            {
+              "label": "Wall finish",
+              "status": "CREATE",
+              "value": "By room boundary",
+              "progress": 78
+            },
+            {
+              "label": "Ceiling finish",
+              "status": "REVIEW",
+              "value": "Prototype step",
+              "progress": 56
+            },
+            {
+              "label": "Tag tracking",
+              "status": "READY",
+              "value": "Comments parameter",
+              "progress": 88
+            }
+          ]
+        },
+        {
+          "type": "spec-table",
+          "rows": [
+            {
+              "label": "Project Type",
+              "value": "Revit Add-in / workflow automation"
+            },
+            {
+              "label": "Problem Area",
+              "value": "Repeated room-based finish creation and revision"
+            },
+            {
+              "label": "Target User",
+              "value": "Interior and architectural designers working in Revit"
+            },
+            {
+              "label": "Development Stack",
+              "value": "Revit API, C#, ExternalEvent"
+            },
+            {
+              "label": "Core Functions",
+              "value": "Finish generation, tag tracking, pipe workflow"
+            },
+            {
+              "label": "My Role",
+              "value": "Planning, workflow design, Revit API implementation"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Manual Workflow vs KICKA",
+          "body": [
+            "Manual finish modeling repeats the same actions across rooms: selecting room boundaries, creating finish elements, naming objects, and tracking revisions. The larger the model becomes, the easier it is to lose consistency.",
+            "KICKA reframes this as a controlled Revit workflow. Room information becomes the starting point, and generated elements are tagged so later edits can be tracked more reliably."
+          ]
+        },
+        {
+          "type": "contribution-table",
+          "title": "My Role & Contribution",
+          "body": [
+            "KICKA is kept as a structural prototype page for now. The focus is on the workflow problem, the Revit API approach, and the parts of the add-in logic that can be expanded with screenshots later."
+          ],
+          "columns": [
+            "Task",
+            "Output",
+            "Phase"
+          ],
+          "rows": [
+            [
+              "Workflow framing",
+              "Repeated finish modeling process converted into add-in requirements",
+              "Planning"
+            ],
+            [
+              "Revit API implementation",
+              "Room-based creation and document-change workflow structured in C#",
+              "Prototype"
+            ],
+            [
+              "ExternalEvent setup",
+              "UI-triggered Revit operations organized through ExternalEvent pattern",
+              "Prototype"
+            ],
+            [
+              "Tag tracking logic",
+              "Created elements tracked through Comments/parameter-based identifiers",
+              "Validation"
+            ],
+            [
+              "Future capture plan",
+              "UI, model, and before/after workflow screenshots reserved for next pass",
+              "Documentation"
+            ]
+          ]
+        },
+        {
+          "type": "process",
+          "title": "Workflow",
+          "steps": [
+            {
+              "phase": "01 SELECT TARGET ROOMS",
+              "content": "The designer selects rooms or room groups that need finish elements."
+            },
+            {
+              "phase": "02 READ ROOM DATA",
+              "content": "The add-in reads room boundaries, parameters, and finish-related rule inputs."
+            },
+            {
+              "phase": "03 GENERATE FINISH ELEMENTS",
+              "content": "Floor, wall, or ceiling finish elements are generated through Revit API operations."
+            },
+            {
+              "phase": "04 TRACK CREATED OBJECTS",
+              "content": "Created elements receive tags or parameter values so revisions can be found and updated later."
+            },
+            {
+              "phase": "05 REVIEW AND ADJUST",
+              "content": "The designer reviews generated elements in Revit and adjusts rules or exceptions where needed."
+            }
+          ]
+        },
+        {
+          "type": "feature-grid",
+          "title": "Core Features",
+          "body": [
+            "The KICKA structure mirrors BF CHECKER, but the problem is different: it targets repetitive modeling and tracking rather than certification review."
+          ],
+          "features": [
+            {
+              "title": "Room-Based Generation",
+              "module": "Room Collector",
+              "tags": [
+                "FilteredElementCollector",
+                "Room Data"
+              ],
+              "body": "Uses room data as the entry point for finish creation rules."
+            },
+            {
+              "title": "Finish Element Creation",
+              "module": "Finish Builder",
+              "tags": [
+                "Revit API",
+                "Element Creation"
+              ],
+              "body": "Creates finish-related elements from controlled inputs instead of repeated manual modeling."
+            },
+            {
+              "title": "ExternalEvent Workflow",
+              "module": "UI Bridge",
+              "tags": [
+                "ExternalEvent",
+                "WinForms"
+              ],
+              "body": "Separates UI actions from safe Revit document modifications."
+            },
+            {
+              "title": "Tag Tracking",
+              "module": "Parameter Tracker",
+              "tags": [
+                "Comments",
+                "Parameters"
+              ],
+              "body": "Tracks generated objects through parameter values so later revisions remain manageable."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Technical Logic",
+          "body": [
+            "ExternalEvent allows model-changing operations to be triggered from the add-in UI while respecting Revit API execution rules.",
+            "Room-based generation keeps the workflow close to how designers already organize interior information, reducing the need for repeated manual selections.",
+            "Parameter tracking gives generated objects a lightweight identity, making it easier to find, revise, or recreate finish elements during later design changes."
+          ]
+        },
+        {
+          "type": "result-credit",
+          "title": "Result & Next Development",
+          "body": [
+            "The current page establishes KICKA as a Revit API workflow automation prototype. It is intentionally kept lighter than BF CHECKER until UI and model screenshots are added.",
+            "Next development should add actual UI captures, a small before/after modeling sequence, and one clear example of generated finish elements inside Revit."
+          ],
+          "layout": "result-credit"
+        },
+        {
+          "type": "next-projects",
+          "title": "Next Add-in Pass",
+          "items": [
+            "Add actual KICKA screenshots after BF CHECKER captures are selected and the add-in visual tone is locked."
+          ]
+        }
+      ]
+    },
+    "banghak": {
+      "category": {
+        "en": "Professional Project / Public Housing Proposal",
+        "ko": "실무 프로젝트 / 공공주택 제안"
+      },
+      "title": "방학역 도심공공주택 복합사업 공모설계",
+      "year": "2024.12-2025.01",
+      "team": "8인",
+      "role": "대리",
+      "phase": "공모설계 제안",
+      "meta": [
+        {
+          "label": "프로그램",
+          "value": "도심공공주택 복합사업 공모설계"
+        },
+        {
+          "label": "규모",
+          "value": "420세대"
+        },
+        {
+          "label": "위치",
+          "value": "방학역 일원"
+        }
+      ],
+      "description": [],
+      "steps": [
+        {
+          "phase": "개발계획",
+          "content": "<strong>개발계획서 작성.</strong> 픽토그램 및 다이어그램 작업. 지역 컨텍스트 현황분석 및 보고서 제작."
+        }
+      ],
+      "images": [],
+      "sections": [
+        {
+          "type": "hero",
+          "label": {
+            "en": "Professional Project",
+            "ko": "실무 프로젝트"
+          },
+          "image": {
+            "src": "./selected/방학역/조감도2.jpg",
+            "caption": {
+              "en": "Main aerial view",
+              "ko": "대표 조감도"
+            }
+          },
+          "summary": {
+            "en": "Proposal-stage public housing project organized around development planning, diagrams, lower-level experience, and presentation images.",
+            "ko": "개발계획서 작업 위주의 제안단계의 공공주택 프로젝트"
+          },
+          "positioning": {
+            "en": "Competition proposal / development plan and presentation material contribution.",
+            "ko": "공모 제안 / 개발계획 및 발표 자료 기여."
+          },
+          "metrics": [
+            {
+              "label": {
+                "en": "Site area",
+                "ko": "대지면적"
+              },
+              "value": "8,429 m2"
+            },
+            {
+              "label": {
+                "en": "Units",
+                "ko": "세대수"
+              },
+              "value": {
+                "en": "420 households",
+                "ko": "420세대"
+              }
+            },
+            {
+              "label": {
+                "en": "Scale",
+                "ko": "규모"
+              },
+              "value": {
+                "en": "B5 / max 39F",
+                "ko": "지하5층 / 최고 39층"
+              }
+            }
+          ]
+        },
+        {
+          "type": "spec-table",
+          "rows": [
+            {
+              "label": {
+                "en": "Location",
+                "ko": "위치"
+              },
+              "value": {
+                "en": "Banghak Station area, Dobong-gu, Seoul",
+                "ko": "서울 도봉구 방학역 일원"
+              }
+            },
+            {
+              "label": {
+                "en": "Programme",
+                "ko": "프로그램"
+              },
+              "value": {
+                "en": "Urban public housing complex with neighborhood facilities",
+                "ko": "근린생활시설을 포함한 도심공공주택 복합단지"
+              }
+            },
+            {
+              "label": {
+                "en": "Phase",
+                "ko": "단계"
+              },
+              "value": {
+                "en": "Design competition proposal",
+                "ko": "공모설계 제안"
+              }
+            },
+            {
+              "label": {
+                "en": "Period",
+                "ko": "기간"
+              },
+              "value": "2024.12-2025.01"
+            },
+            {
+              "label": {
+                "en": "Team",
+                "ko": "팀"
+              },
+              "value": {
+                "en": "4 people",
+                "ko": "4인"
+              }
+            },
+            {
+              "label": {
+                "en": "Role",
+                "ko": "역할"
+              },
+              "value": {
+                "en": "Development plan, diagrams, context analysis, report graphics",
+                "ko": "개발계획, 다이어그램, 맥락 분석, 보고서 그래픽"
+              }
+            },
+            {
+              "label": {
+                "en": "Site Area",
+                "ko": "대지면적"
+              },
+              "value": "8,429 m2"
+            },
+            {
+              "label": {
+                "en": "Total Floor Area",
+                "ko": "연면적"
+              },
+              "value": "69,310.12 m2"
+            },
+            {
+              "label": {
+                "en": "Units",
+                "ko": "세대수"
+              },
+              "value": {
+                "en": "420 households",
+                "ko": "420세대"
+              }
+            },
+            {
+              "label": {
+                "en": "Height",
+                "ko": "높이"
+              },
+              "value": {
+                "en": "B5 / max 39F",
+                "ko": "지하5층 / 최고 39층"
+              }
+            }
+          ]
+        },
+        {
+          "type": "contribution-table",
+          "title": {
+            "en": "My Contribution",
+            "ko": "본인 기여"
+          },
+          "body": [
+            {
+              "en": "As a proposal project, this page focuses on planning documents, diagrams, and presentation graphics rather than confirmed project results.",
+              "ko": "제안 프로젝트로서, 이 페이지는 확정된 결과보다 기획 문서, 다이어그램, 발표 그래픽에 집중한다."
+            }
+          ],
+          "columns": [
+            "구분",
+            "작업 내용"
+          ],
+          "rows": [
+            [
+              "개발계획서 작성",
+              "사업 개발계획서 전반 작성 및 편집"
+            ],
+            [
+              "",
+              "공모 보고서 작업"
+            ],
+            [
+              "다이어그램·픽토그램",
+              "제안 다이어그램 제작"
+            ],
+            [
+              "",
+              "픽토그램 및 페이지 그래픽 제작"
+            ],
+            [
+              "맥락 분석",
+              "역세권 맥락·공공 접근·도시 현황 그래픽 정리"
+            ]
+          ],
+          "feedback": "도심공공주택 공모의 개발계획서를 맡아, 복잡한 사업 정보를 픽토그램·다이어그램으로 시각화해 전달하는 문서화 역량을 키웠다. 제안 논리를 보고서 한 권으로 압축하고 구성하는 감각을 익혔다."
+        },
+        {
+          "type": "diagram",
+          "title": {
+            "en": "Drawings & Diagrams",
+            "ko": "도면 및 다이어그램"
+          },
+          "body": [],
+          "layout": "company-drawings",
+          "images": [
+            {
+              "src": "./selected/방학역/평면.jpg",
+              "caption": {
+                "en": "Plan drawing",
+                "ko": "평면 도면"
+              },
+              "span": 6,
+              "h": "360px"
+            },
+            {
+              "src": "./selected/방학역/평면도.jpg",
+              "caption": {
+                "en": "Plan diagram",
+                "ko": "평면 다이어그램"
+              },
+              "span": 6,
+              "h": "360px"
+            }
+          ]
+        },
+        {
+          "type": "image-grid",
+          "title": {
+            "en": "Key Views / Experience",
+            "ko": "주요 장면 / 경험"
+          },
+          "body": [],
+          "layout": "company-experience",
+          "images": [
+            {
+              "src": "./selected/방학역/조감도1.jpg",
+              "caption": {
+                "en": "Aerial view 1",
+                "ko": "조감도 1"
+              },
+              "span": 6,
+              "h": "340px"
+            },
+            {
+              "src": "./selected/방학역/조감도2.jpg",
+              "caption": {
+                "en": "Aerial view 2",
+                "ko": "조감도 2"
+              },
+              "span": 6,
+              "h": "340px"
+            },
+            {
+              "src": "./selected/방학역/저층부1.jpg",
+              "caption": {
+                "en": "Lower-level view 1",
+                "ko": "저층부 뷰 1"
+              },
+              "span": 6,
+              "h": "340px"
+            },
+            {
+              "src": "./selected/방학역/저층부2.jpg",
+              "caption": {
+                "en": "Lower-level view 2",
+                "ko": "저층부 뷰 2"
+              },
+              "span": 6,
+              "h": "340px"
+            }
+          ]
+        },
+        {
+          "type": "next-projects",
+          "title": {
+            "en": "Next",
+            "ko": "다음"
+          },
+          "items": [
+            {
+              "en": "Continue to the next professional project and compare image scale, labels, and contribution table consistency.",
+              "ko": "다음 실무 프로젝트로 이어지며 이미지 스케일, 라벨, 기여 표의 일관성을 비교한다."
+            }
+          ]
+        }
+      ]
+    },
+    "gunpo": {
+      "category": {
+        "en": "Professional Project / Redevelopment Proposal",
+        "ko": "실무 프로젝트 / 재개발 제안"
+      },
+      "title": "군포시 금정2구역 재개발 대안설계",
+      "year": "2025.08-2026.01",
+      "team": "10인",
+      "role": "대리",
+      "phase": "제안서 제출",
+      "meta": [
+        {
+          "label": "프로그램",
+          "value": "주택재개발 대안설계"
+        },
+        {
+          "label": "규모",
+          "value": "약 1,092세대"
+        },
+        {
+          "label": "위치",
+          "value": "군포시 금정2구역"
+        },
+        {
+          "label": "콘셉트",
+          "value": "오픈발코니 · 선큰 · 스카이커뮤니티 · 진입구 대안"
+        },
+        {
+          "label": "도구",
+          "value": "SketchUp · D5 Render · Enscape · InDesign · Photoshop · Illustrate · AI image"
+        }
+      ],
+      "description": [],
+      "steps": [
+        {
+          "phase": "현황분석",
+          "content": "<strong>현황분석 및 킥오프 보고서 작업.</strong> 지역 컨텍스트 조사."
+        },
+        {
+          "phase": "설계",
+          "content": "<strong>컨셉 제안 및 대안 비교분석.</strong> 오픈발코니 / 선큰 / 스카이커뮤니티 / 진입구 대안 제시. 다이어그램 작업."
+        },
+        {
+          "phase": "3D / 제안서",
+          "content": "<strong>3D 모델링 및 이미지 작업.</strong> 제안서 목업, 다이어그램 및 소스 제작."
+        }
+      ],
+      "images": [],
+      "sections": [
+        {
+          "type": "hero",
+          "label": {
+            "en": "Professional Project",
+            "ko": "실무 프로젝트"
+          },
+          "image": {
+            "src": "./selected/군포/조감도8.jpeg",
+            "caption": {
+              "en": "Main aerial view",
+              "ko": "대표 조감도"
+            }
+          },
+          "summary": {
+            "en": "Professional redevelopment proposal work covering site analysis, design alternatives, community views, diagrams, and presentation materials.",
+            "ko": "현황분석, 설계 대안, 커뮤니티 뷰, 다이어그램, 발표 자료를 아우르는 실무 재개발 제안 작업."
+          },
+          "positioning": {
+            "en": "Redevelopment proposal / participation in proposal documents and visualization work.",
+            "ko": "재개발 제안 / 제안 문서 및 시각화 작업 참여."
+          },
+          "metrics": [
+            {
+              "label": {
+                "en": "Site",
+                "ko": "대지"
+              },
+              "value": {
+                "en": "approx. 47,512 m2",
+                "ko": "약 47,512 m2"
+              }
+            },
+            {
+              "label": {
+                "en": "Units",
+                "ko": "세대수"
+              },
+              "value": {
+                "en": "approx. 1,092 households",
+                "ko": "약 1,092세대"
+              }
+            },
+            {
+              "label": {
+                "en": "Scale",
+                "ko": "규모"
+              },
+              "value": {
+                "en": "B3 / 35F",
+                "ko": "지하3층 / 35층"
+              }
+            }
+          ]
+        },
+        {
+          "type": "spec-table",
+          "rows": [
+            {
+              "label": {
+                "en": "Location",
+                "ko": "위치"
+              },
+              "value": {
+                "en": "Geumjeong-dong, Gunpo-si",
+                "ko": "군포시 금정동"
+              }
+            },
+            {
+              "label": {
+                "en": "Programme",
+                "ko": "프로그램"
+              },
+              "value": {
+                "en": "Residential redevelopment with community facilities",
+                "ko": "커뮤니티 시설을 포함한 주택재개발"
+              }
+            },
+            {
+              "label": {
+                "en": "Phase",
+                "ko": "단계"
+              },
+              "value": {
+                "en": "Alternative design proposal",
+                "ko": "대안설계 제안"
+              }
+            },
+            {
+              "label": {
+                "en": "Period",
+                "ko": "기간"
+              },
+              "value": "2025.08-2026.01"
+            },
+            {
+              "label": {
+                "en": "Team",
+                "ko": "팀"
+              },
+              "value": {
+                "en": "4 people",
+                "ko": "4인"
+              }
+            },
+            {
+              "label": {
+                "en": "Role",
+                "ko": "역할"
+              },
+              "value": {
+                "en": "Site analysis, concept alternatives, SketchUp/D5 images, proposal diagrams",
+                "ko": "현황분석, 콘셉트 대안, SketchUp/D5 이미지, 제안 다이어그램"
+              }
+            },
+            {
+              "label": {
+                "en": "District Area",
+                "ko": "구역면적"
+              },
+              "value": {
+                "en": "approx. 47,512 m2",
+                "ko": "약 47,512 m2"
+              }
+            },
+            {
+              "label": {
+                "en": "Units",
+                "ko": "세대수"
+              },
+              "value": {
+                "en": "approx. 1,092 households",
+                "ko": "약 1,092세대"
+              }
+            },
+            {
+              "label": {
+                "en": "Height",
+                "ko": "높이"
+              },
+              "value": {
+                "en": "B3 / max 35F",
+                "ko": "지하3층 / 최고 35층"
+              }
+            },
+            {
+              "label": {
+                "en": "Result",
+                "ko": "결과"
+              },
+              "value": {
+                "en": "Proposal-stage work",
+                "ko": "제안 단계 작업"
+              }
+            }
+          ]
+        },
+        {
+          "type": "contribution-table",
+          "title": {
+            "en": "My Contribution",
+            "ko": "본인 기여"
+          },
+          "body": [],
+          "columns": [
+            "구분",
+            "작업 내용"
+          ],
+          "rows": [
+            [
+              "현황분석·킥오프",
+              "대상지 현황분석 및 킥오프 보고서 작성"
+            ],
+            [
+              "공정회의 보고서",
+              "컨셉 제안 및 대안(Alt) 비교분석"
+            ],
+            [
+              "",
+              "배치·단위세대·커뮤니티 콘셉트 다이어그램 제작"
+            ],
+            [
+              "",
+              "오픈발코니·선큰·스카이커뮤니티·진입구 대안 제시"
+            ],
+            [
+              "3D·이미지",
+              "모델링 및 3D 이미지 초안 제작"
+            ],
+            [
+              "제안서",
+              "InDesign 제안서 목업 및 그래픽 소스 제작"
+            ]
+          ],
+          "feedback": "재개발 대안설계를 현황분석부터 제안서까지 일관되게 따라가며, 컨셉을 대안 비교와 다이어그램으로 구조화하는 제안 작업 전반을 경험했다. 오픈발코니·선큰·스카이커뮤니티 등 주거 공용공간 대안을 직접 제시하며 설계 아이디어를 구체화했다."
+        },
+        {
+          "type": "diagram",
+          "title": {
+            "en": "Drawings & Diagrams",
+            "ko": "도면 및 다이어그램"
+          },
+          "body": [],
+          "layout": "gunpo-amenity-plans",
+          "images": [
+            {
+              "src": "./selected/군포/스카이라운지 평면도.jpeg",
+              "caption": {
+                "en": "Sky lounge plan",
+                "ko": "스카이라운지 평면도"
+              },
+              "span": 6,
+              "h": "520px",
+              "role": "sky-lounge-plan",
+              "fit": "contain-row"
+            },
+            {
+              "src": "./selected/군포/부대시설2.jpeg",
+              "caption": {
+                "en": "Amenity floor plan",
+                "ko": "부대시설 평면도"
+              },
+              "span": 6,
+              "h": "520px",
+              "role": "amenity-plan",
+              "fit": "contain-row"
+            }
+          ]
+        },
+        {
+          "type": "image-grid",
+          "title": {
+            "en": "Key Views / Experience",
+            "ko": "주요 장면 / 경험"
+          },
+          "body": [],
+          "layout": "company-experience",
+          "images": [
+            {
+              "src": "./selected/군포/조감도3.jpeg",
+              "caption": {
+                "en": "Residential overview",
+                "ko": "주거 전경"
+              },
+              "span": 6,
+              "h": "280px"
+            },
+            {
+              "src": "./selected/군포/조감도6.jpeg",
+              "caption": {
+                "en": "Night view",
+                "ko": "야경"
+              },
+              "span": 6,
+              "h": "280px"
+            },
+            {
+              "src": "./selected/군포/선큰1.jpeg",
+              "caption": {
+                "en": "Sunken space 1",
+                "ko": "선큰 공간 1"
+              },
+              "span": 6,
+              "h": "280px"
+            },
+            {
+              "src": "./selected/군포/선큰2.jpeg",
+              "caption": {
+                "en": "Sunken space 2",
+                "ko": "선큰 공간 2"
+              },
+              "span": 6,
+              "h": "280px"
+            },
+            {
+              "src": "./selected/군포/라이브러리.jpeg",
+              "caption": {
+                "en": "Library",
+                "ko": "라이브러리"
+              },
+              "span": 6,
+              "h": "280px",
+              "fit": "contain-row"
+            },
+            {
+              "src": "./selected/군포/스카이라운지.jpeg",
+              "caption": {
+                "en": "Sky lounge",
+                "ko": "스카이라운지"
+              },
+              "span": 6,
+              "h": "280px"
+            },
+            {
+              "src": "./selected/군포/발코니.jpeg",
+              "caption": {
+                "en": "Open balcony",
+                "ko": "오픈발코니"
+              },
+              "span": 12,
+              "h": "640px"
+            }
+          ]
+        },
+        {
+          "type": "next-projects",
+          "title": {
+            "en": "Next",
+            "ko": "다음"
+          },
+          "items": [
+            {
+              "en": "Continue to the next professional project or compare the structure with the student project template.",
+              "ko": "다음 실무 프로젝트로 이어지거나, 학생 프로젝트 템플릿과 구조를 비교한다."
+            }
+          ]
+        }
+      ]
+    },
+    "daejeon": {
+      "category": {
+        "en": "Professional Project / Residential Review",
+        "ko": "실무 프로젝트 / 주거"
+      },
+      "title": "대전도안2-2지구 1BL 공동주택",
+      "year": "2024",
+      "team": "3인",
+      "role": "사원",
+      "phase": "건축심의~사업계획승인",
+      "meta": [
+        {
+          "label": "프로그램",
+          "value": "공동주택"
+        },
+        {
+          "label": "규모",
+          "value": "약 5,290세대"
+        },
+        {
+          "label": "위치",
+          "value": "대전 도안2-2지구 1BL"
+        },
+        {
+          "label": "도구",
+          "value": "AutoCAD · SketchUp · Photoshop"
+        }
+      ],
+      "description": [],
+      "steps": [
+        {
+          "phase": "도면 검토",
+          "content": "<strong>건축도서 수정사항 체크 및 보완.</strong> 단위세대 스터디 및 코어 단면도 스터디. 평·입·단면도 수정 작업."
+        },
+        {
+          "phase": "3D / 이미지",
+          "content": "<strong>SketchUp 모델링</strong> 작업. D5 Render 렌더링 제작. Photoshop PSD 후보정."
+        }
+      ],
+      "images": [
+        {
+          "src": "./selected/대전도안/낮 조감도.jpg",
+          "caption": "조감도 — D5 Render",
+          "h": "520px"
+        }
+      ],
+      "sections": [
+        {
+          "type": "hero",
+          "label": {
+            "en": "Professional Project",
+            "ko": "실무 프로젝트"
+          },
+          "image": {
+            "src": "./selected/대전도안/낮 조감도.jpg",
+            "caption": {
+              "en": "Day aerial view",
+              "ko": "주간 조감도"
+            }
+          },
+          "summary": {
+            "en": "Compact professional review project focused on drawing coordination and visualization for a residential block in Daejeon Doan.",
+            "ko": "대전 도안 총 5개의 블록중 1블록의 심의 프로젝트"
+          },
+          "positioning": {
+            "en": "Residential review work / drawing checks and D5 visualization support.",
+            "ko": ""
+          },
+          "metrics": [
+            {
+              "label": {
+                "en": "District scale",
+                "ko": "구역 규모"
+              },
+              "value": {
+                "en": "approx. 5,290 households",
+                "ko": "약 5,290세대"
+              }
+            },
+            {
+              "label": {
+                "en": "Project phase",
+                "ko": "프로젝트 단계"
+              },
+              "value": {
+                "en": "Architectural review",
+                "ko": "건축심의"
+              }
+            }
+          ]
+        },
+        {
+          "type": "spec-table",
+          "rows": [
+            {
+              "label": {
+                "en": "Location",
+                "ko": "위치"
+              },
+              "value": {
+                "en": "Doan 2-2 District, Daejeon",
+                "ko": "대전 도안2-2지구"
+              }
+            },
+            {
+              "label": {
+                "en": "Programme",
+                "ko": "프로그램"
+              },
+              "value": {
+                "en": "Apartment housing and community facilities",
+                "ko": "공동주택 및 부대복리시설"
+              }
+            },
+            {
+              "label": {
+                "en": "Phase",
+                "ko": "단계"
+              },
+              "value": {
+                "en": "Architectural review",
+                "ko": "건축심의"
+              }
+            },
+            {
+              "label": {
+                "en": "Period",
+                "ko": "기간"
+              },
+              "value": "2025"
+            },
+            {
+              "label": {
+                "en": "Team",
+                "ko": "팀"
+              },
+              "value": {
+                "en": "4 people",
+                "ko": "4인"
+              }
+            },
+            {
+              "label": {
+                "en": "Role",
+                "ko": "역할"
+              },
+              "value": {
+                "en": "Drawing review, SketchUp modeling, D5 rendering, PSD post-production",
+                "ko": "도면 검토, SketchUp 모델링, D5 렌더링, PSD 후보정"
+              }
+            },
+            {
+              "label": {
+                "en": "District Units",
+                "ko": "구역 세대수"
+              },
+              "value": {
+                "en": "approx. 5,290 households, public district-scale reference",
+                "ko": "약 5,290세대, 공개 구역 규모 참조"
+              }
+            },
+            {
+              "label": {
+                "en": "Deliverables",
+                "ko": "결과물"
+              },
+              "value": {
+                "en": "Review drawings and aerial render images",
+                "ko": "심의 도면 및 조감 렌더 이미지"
+              }
+            }
+          ]
+        },
+        {
+          "type": "contribution-table",
+          "title": {
+            "en": "My Contribution",
+            "ko": "본인 기여"
+          },
+          "body": [],
+          "columns": [
+            "구분",
+            "작업 내용"
+          ],
+          "rows": [
+            [
+              "3D·이미지",
+              "SketchUp 단지 모델링"
+            ],
+            [
+              "",
+              "D5 Render 조감도·투시 제작"
+            ],
+            [
+              "",
+              "조감도·배치도 PSD 후보정"
+            ],
+            [
+              "보고서",
+              "심의·보고 자료 작성 지원"
+            ]
+          ],
+          "feedback": "심의 단계 단지의 3D·이미지 작업을 지원하며, 모델링부터 D5 렌더·후보정·보고서까지 시각화 흐름을 빠르게 처리하는 작업 속도와 완성도 관리를 익혔다."
+        },
+        {
+          "type": "diagram",
+          "title": {
+            "en": "Drawings / Views",
+            "ko": "도면 / 뷰"
+          },
+          "body": [],
+          "layout": "company-drawings",
+          "images": [
+            {
+              "src": "./selected/대전도안/1BL_배치도.jpg",
+              "caption": {
+                "en": "1BL site plan",
+                "ko": "1BL 배치도"
+              },
+              "span": 12,
+              "h": "700px"
+            },
+            {
+              "src": "./selected/대전도안/야간 조감도.jpg",
+              "caption": {
+                "en": "Night aerial view",
+                "ko": "야간 조감도"
+              },
+              "span": 6,
+              "h": "360px"
+            },
+            {
+              "src": "./selected/대전도안/투시도.jpg",
+              "caption": {
+                "en": "Perspective study image",
+                "ko": "투시도 스터디 이미지"
+              },
+              "span": 6,
+              "h": "360px"
+            }
+          ]
+        },
+        {
+          "type": "next-projects",
+          "title": {
+            "en": "Next",
+            "ko": "다음"
+          },
+          "items": [
+            {
+              "en": "Continue to the next professional project and compare image scale, labels, and contribution table consistency.",
+              "ko": "다음 실무 프로젝트로 이어지며 이미지 스케일, 라벨, 기여 표의 일관성을 비교한다."
+            }
+          ]
+        }
+      ]
+    },
+    "busan_park": {
+      "category": {
+        "en": "Professional Project / Visualization Support",
+        "ko": "실무 프로젝트 / 시각화 지원"
+      },
+      "title": "부산시민공원 D5 이미지 프로젝트",
+      "year": "2024",
+      "team": "지원 작업",
+      "role": "사원",
+      "phase": "시각화 지원",
+      "meta": [
+        {
+          "label": "프로그램",
+          "value": "공동주택"
+        },
+        {
+          "label": "위치",
+          "value": "부산시민공원 일대"
+        },
+        {
+          "label": "도구",
+          "value": "SketchUp · D5 Render · Photoshop"
+        }
+      ],
+      "description": [
+        "부산시민공원 프로젝트의 분위기와 공간 장면을 전달하기 위한 시각화 작업입니다.",
+        "공원과 주변 도시 맥락이 함께 읽히도록 카메라 구도, 조명, 식재와 보행 장면을 조정하고 D5 Render 기반 이미지를 제작했습니다.",
+        "상세페이지에서는 대표 컷과 추가 렌더 이미지를 같은 편집 갤러리 포맷으로 구성해, 필요에 따라 이미지를 추가하거나 대표 이미지를 다시 지정할 수 있습니다."
+      ],
+      "steps": [
+        {
+          "phase": {
+            "en": "Modeling",
+            "ko": "모델링"
+          },
+          "content": "<strong>공간 구성과 시점 정리.</strong> 공원과 주변 맥락이 잘 드러나는 구도를 기준으로 3D 모델과 카메라를 정리."
+        },
+        {
+          "phase": {
+            "en": "Rendering",
+            "ko": "렌더링"
+          },
+          "content": "<strong>D5 Render 이미지 제작.</strong> 조명, 재질, 식재, 사람 스케일을 조정해 공공공간의 분위기를 표현."
+        },
+        {
+          "phase": {
+            "en": "Post",
+            "ko": "후보정"
+          },
+          "content": "<strong>이미지 후보정.</strong> 밝기, 대비, 색감, 분위기를 정리해 포트폴리오용 이미지로 구성."
+        }
+      ],
+      "images": [
+        {
+          "src": "./selected/부산시민공원 지원/ai-render-15849332.jpg",
+          "caption": {
+            "en": "Refined park visualization 1",
+            "ko": "개선 공원 시각화 1"
+          },
+          "h": "700px"
+        },
+        {
+          "src": "./selected/부산시민공원 지원/ai-render-15849496.jpg",
+          "caption": {
+            "en": "Refined park visualization 2",
+            "ko": "개선 공원 시각화 2"
+          },
+          "h": "560px"
+        },
+        {
+          "src": "./selected/부산시민공원 지원/D5-8.jpg",
+          "caption": {
+            "en": "Final visualization 3",
+            "ko": "최종 시각화 3"
+          },
+          "h": "560px"
+        }
+      ],
+      "sections": [
+        {
+          "type": "hero",
+          "label": {
+            "en": "Professional Project",
+            "ko": "실무 프로젝트"
+          },
+          "image": "./selected/부산시민공원 지원/ai-render-15849332.jpg",
+          "summary": {
+            "en": "Compact visualization-support project focused on camera, atmosphere, vegetation, lighting, and final image quality.",
+            "ko": "제안 시 필요한 이미지 시각화 지원 프로젝트"
+          },
+          "positioning": {
+            "en": "D5 visualization support / final image production.",
+            "ko": ""
+          },
+          "metrics": [
+            {
+              "label": {
+                "en": "Output",
+                "ko": "결과물"
+              },
+              "value": {
+                "en": "3 refined views",
+                "ko": "개선 뷰 3점"
+              }
+            },
+            {
+              "label": {
+                "en": "Phase",
+                "ko": "단계"
+              },
+              "value": {
+                "en": "Visualization",
+                "ko": "시각화"
+              }
+            }
+          ]
+        },
+        {
+          "type": "spec-table",
+          "rows": [
+            {
+              "label": {
+                "en": "Location",
+                "ko": "위치"
+              },
+              "value": {
+                "en": "Busan Citizens Park area",
+                "ko": "부산시민공원 일대"
+              }
+            },
+            {
+              "label": {
+                "en": "Programme",
+                "ko": "프로그램"
+              },
+              "value": {
+                "en": "Public space visualization",
+                "ko": "공공공간 시각화"
+              }
+            },
+            {
+              "label": {
+                "en": "Phase",
+                "ko": "단계"
+              },
+              "value": {
+                "en": "Visualization support",
+                "ko": "시각화 지원"
+              }
+            },
+            {
+              "label": {
+                "en": "Period",
+                "ko": "기간"
+              },
+              "value": "2024"
+            },
+            {
+              "label": {
+                "en": "Team",
+                "ko": "팀"
+              },
+              "value": {
+                "en": "Individual / support work",
+                "ko": "개인 / 지원 작업"
+              }
+            },
+            {
+              "label": {
+                "en": "Role",
+                "ko": "역할"
+              },
+              "value": {
+                "en": "3D setup, D5 rendering, image post-production",
+                "ko": "3D 셋업, D5 렌더링, 이미지 후보정"
+              }
+            },
+            {
+              "label": {
+                "en": "Image Set",
+                "ko": "이미지 세트"
+              },
+              "value": {
+                "en": "3 final JPG views",
+                "ko": "최종 JPG 뷰 3점"
+              }
+            },
+            {
+              "label": {
+                "en": "Deliverables",
+                "ko": "결과물"
+              },
+              "value": {
+                "en": "D5 render images and post-produced visualization cuts",
+                "ko": "D5 렌더 이미지 및 후보정 시각화 컷"
+              }
+            }
+          ]
+        },
+        {
+          "type": "contribution-table",
+          "title": {
+            "en": "My Contribution",
+            "ko": "본인 기여"
+          },
+          "body": [],
+          "columns": [
+            "구분",
+            "작업 내용"
+          ],
+          "rows": [
+            [
+              "3D 모델링",
+              "SketchUp 주상복합 단지 모델링"
+            ],
+            [
+              "D5 렌더링",
+              "조명·재질·분위기 렌더링 (D5 Render)"
+            ],
+            [
+              "후보정",
+              "렌더 이미지 PSD 후보정"
+            ],
+            [
+              "보고서",
+              "보고서 목업 작업"
+            ]
+          ],
+          "feedback": "짧은 지원 기간 안에 모델링부터 D5 렌더·후보정·보고서 목업까지 시각화 파이프라인을 빠르게 돌리며, 카메라·조명·분위기 등 이미지 완성도를 단시간에 끌어올리는 작업 효율을 익혔다."
+        },
+        {
+          "type": "image-grid",
+          "title": {
+            "en": "Final Views",
+            "ko": "최종 뷰"
+          },
+          "body": [
+            {
+              "en": "Three final visualization images are shown large without forcing extra empty sections.",
+              "ko": "세 개의 최종 시각화 이미지를 불필요한 빈 섹션 없이 크게 보여준다."
+            }
+          ],
+          "layout": "company-gallery",
+          "images": [
+            {
+              "src": "./selected/부산시민공원 지원/ai-render-15849332.jpg",
+              "alt": {
+                "en": "Busan Citizens Park refined visualization 1",
+                "ko": "부산시민공원 개선 렌더 이미지 1"
+              },
+              "caption": {
+                "en": "Refined park visualization 1",
+                "ko": "개선 렌더 이미지 1"
+              },
+              "span": 12,
+              "height": "540px"
+            },
+            {
+              "src": "./selected/부산시민공원 지원/ai-render-15849496.jpg",
+              "alt": {
+                "en": "Busan Citizens Park refined visualization 2",
+                "ko": "부산시민공원 개선 렌더 이미지 2"
+              },
+              "caption": {
+                "en": "Refined park visualization 2",
+                "ko": "개선 렌더 이미지 2"
+              },
+              "span": 6,
+              "height": "240px"
+            },
+            {
+              "src": "./selected/부산시민공원 지원/D5-8.jpg",
+              "alt": {
+                "en": "Busan Citizens Park visualization 3",
+                "ko": "부산시민공원 렌더 이미지 3"
+              },
+              "caption": {
+                "en": "Final visualization 3",
+                "ko": "최종 렌더 이미지 3"
+              },
+              "span": 6,
+              "height": "240px"
+            }
+          ]
+        },
+        {
+          "type": "next-projects",
+          "title": {
+            "en": "Next",
+            "ko": "다음"
+          },
+          "items": [
+            {
+              "en": "Continue to the next professional project and compare image scale, labels, and contribution table consistency.",
+              "ko": "다음 실무 프로젝트로 이어지며 이미지 스케일, 라벨, 기여 표의 일관성을 비교한다."
+            }
+          ]
+        }
+      ]
+    },
+    "student_thesis": {
+      "category": {
+        "en": "Student Project",
+        "ko": "학생 프로젝트"
+      },
+      "title": "非主流\n한강에 비주류를 형성하다",
+      "year": "2023",
+      "team": "개인",
+      "role": "도시 리서치 - 마스터플랜 - 건축 설계 - 시각화",
+      "phase": "졸업설계",
+      "meta": [
+        {
+          "label": "프로그램",
+          "value": "도시 재개발 (주거 - 문화 - 업무 - 학교 - 공원)"
+        },
+        {
+          "label": "위치",
+          "value": "서울 압구정 / 한강 수변"
+        },
+        {
+          "label": "도구",
+          "value": "AutoCAD - SketchUp - D5 Render - Photoshop - Illustrator"
+        }
+      ],
+      "description": [
+        {
+          "en": "A graduation design project that proposes a new urban identity for the Apgujeong waterfront by introducing alternative flows, programmes, and public spaces along the Han River.",
+          "ko": "한강변을 따라 대안적인 흐름, 프로그램, 공공 공간을 도입해 압구정 수변에 새로운 도시 정체성을 제안하는 프로젝트"
+        },
+        {
+          "en": "The project reorganizes the redevelopment site into housing, culture, office, school, and park zones, then connects them through open ground conditions and layered public movement.",
+          "ko": "재개발 대지를 주거, 문화, 업무, 학교, 공원 영역으로 재구성하고, 열린 지면 조건과 중층적인 공공 동선으로 이들을 연결합니다."
+        },
+        {
+          "en": "Instead of treating the apartment block as an isolated object, the proposal imagines a waterfront urban structure where mainstream and non-mainstream activities can coexist.",
+          "ko": "아파트 블록을 고립된 오브제로 다루는 대신, 주류와 비주류 활동이 공존하는 수변 도시 구조를 상상합니다."
+        }
+      ],
+      "steps": [
+        {
+          "phase": {
+            "en": "Research",
+            "ko": "리서치"
+          },
+          "content": {
+            "en": "<strong>Urban and waterfront context analysis.</strong> Studied the redevelopment site, Han River access, surrounding blocks, and programme opportunities.",
+            "ko": "<strong>도시 및 수변 맥락 분석.</strong> 재개발 대지, 한강 접근, 주변 블록, 프로그램 가능성을 연구했습니다."
+          }
+        },
+        {
+          "phase": {
+            "en": "Planning",
+            "ko": "계획"
+          },
+          "content": {
+            "en": "<strong>Master plan and programme organization.</strong> Defined housing, culture, office, school, and park areas as connected urban layers.",
+            "ko": "<strong>마스터플랜과 프로그램 조직.</strong> 주거, 문화, 업무, 학교, 공원 영역을 연결된 도시 레이어로 정의했습니다."
+          }
+        },
+        {
+          "phase": {
+            "en": "Visualization",
+            "ko": "시각화"
+          },
+          "content": {
+            "en": "<strong>Boards, drawings, and atmospheric images.</strong> Produced master plan drawings, sections, diagrams, and presentation images for the final graduation submission.",
+            "ko": "<strong>패널, 도면, 분위기 이미지.</strong> 최종 졸업 제출을 위한 마스터플랜 도면, 단면, 다이어그램, 발표 이미지를 제작했습니다."
+          }
+        }
+      ],
+      "sections": [
+        {
+          "type": "hero",
+          "image": {
+            "src": "./selected/student/졸전/0603조감도.jpg",
+            "caption": {
+              "en": "Aerial view / main image",
+              "ko": "대표 조감도"
+            }
+          },
+          "summary": {
+            "en": "A graduation thesis that reimagines the Apgujeong Han River edge as a layered urban field where housing, culture, work, education, and public landscape coexist.",
+            "ko": "압구정 한강변을 주거, 문화, 업무, 교육, 공공 조경이 중첩되는 도시적 장으로 다시 상상한 졸업설계 프로젝트입니다."
+          },
+          "positioning": {
+            "en": "The project is positioned as a student thesis prototype because it combines urban scale, architectural drawings, visual atmosphere, and a clear personal argument.",
+            "ko": "이 프로젝트는 도시 스케일, 건축 도면, 공간 이미지, 개인적 문제의식을 함께 보여줄 수 있어 학생 프로젝트 템플릿의 기준으로 삼습니다."
+          }
+        },
+        {
+          "type": "spec-table",
+          "rows": [
+            {
+              "label": {
+                "en": "Type",
+                "ko": "유형"
+              },
+              "value": {
+                "en": "Graduation thesis / urban architecture",
+                "ko": "졸업설계 / 도시건축"
+              }
+            },
+            {
+              "label": {
+                "en": "Focus",
+                "ko": "핵심"
+              },
+              "value": {
+                "en": "Han River edge, redevelopment, public urban flow",
+                "ko": "한강변, 재개발, 공공 도시 흐름"
+              }
+            },
+            {
+              "label": {
+                "en": "Output",
+                "ko": "결과물"
+              },
+              "value": {
+                "en": "Master plan, section, diagrams, renderings, boards",
+                "ko": "마스터플랜, 단면, 다이어그램, 렌더링, 패널"
+              }
+            },
+            {
+              "label": {
+                "en": "Role",
+                "ko": "역할"
+              },
+              "value": {
+                "en": "Individual research, design, drawings, visualization",
+                "ko": "개인 리서치, 설계, 도면, 시각화"
+              }
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "title": {
+            "ko": "프로젝트 개요",
+            "en": "Project Brief"
+          },
+          "body": [
+            {
+              "en": "The project starts from the condition of Apgujeong as a highly visible but socially narrow waterfront district.",
+              "ko": "프로젝트는 압구정이 한강변이라는 강한 장소성을 갖지만, 사회적으로는 좁고 단일한 이미지로 소비되는 지역이라는 문제의식에서 출발합니다."
+            },
+            {
+              "en": "By inserting programmes that do not usually belong to the mainstream image of the area, the thesis proposes a more open and layered urban condition along the Han River.",
+              "ko": "기존의 주류적 이미지에 잘 포함되지 않는 프로그램과 흐름을 삽입해, 한강변을 더 열려 있고 중층적인 도시 조건으로 바꾸는 방안을 제안합니다."
+            }
+          ],
+          "images": [
+            {
+              "src": "./selected/student/졸전/앞면.jpg",
+              "caption": {
+                "en": "Front presentation board",
+                "ko": ""
+              },
+              "span": 12,
+              "fit": "natural"
+            }
+          ]
+        },
+        {
+          "type": "diagram",
+          "title": {
+            "ko": "대지 & 컨셉",
+            "en": "Site & Concept"
+          },
+          "body": [
+            {
+              "en": "The site is treated as an urban edge rather than a single plot. The Han River, existing residential blocks, infrastructure, and public access points become the starting conditions.",
+              "ko": "대지를 하나의 필지가 아니라 도시와 한강이 만나는 경계로 설정했습니다. 한강, 기존 주거 블록, 기반시설, 공공 접근 지점이 설계의 출발 조건이 됩니다."
+            },
+            {
+              "en": "This block should make the transition from map to strategy clear: where the site is, what problem exists, and why the proposal needs a new public structure.",
+              "ko": "잃어버렸던 한강과 자연을 다시 도시에게 돌려주는 컨셉 제안. 최대한 단지를 여는 배치와, 자연을 모티브로 한 입면 설계를 제안. 한강변에 있는 만큼, 기존의 획일적인 입면이 아닌, 상징성이 있는 디자인설계"
+            }
+          ],
+          "images": [
+            {
+              "src": "./selected/student/졸전/naver_map.jpg",
+              "caption": {
+                "en": "Site context map",
+                "ko": "대지 주변 맥락"
+              },
+              "h": "170px"
+            },
+            {
+              "src": "./selected/student/졸전/대지 1-100.jpg",
+              "caption": {
+                "en": "Site model / site study",
+                "ko": "대지 스터디"
+              },
+              "h": "170px"
+            }
+          ],
+          "layout": "twoup-equal"
+        },
+        {
+          "type": "image-sequence",
+          "images": [
+            {
+              "src": "./selected/student/졸전/배치도.jpg",
+              "caption": {
+                "en": "Site plan",
+                "ko": "배치도"
+              },
+              "span": 12
+            },
+            {
+              "src": "./selected/student/졸전/이건하-05.jpg",
+              "caption": {
+                "en": "Apartment isometric diagram and floor plan",
+                "ko": "아파트 아이소메트릭 다이어그램과 평면도"
+              },
+              "span": 12,
+              "fit": "natural"
+            },
+            {
+              "src": "./selected/student/졸전/단면 늘리기.jpg",
+              "caption": {
+                "en": "Extended section study",
+                "ko": "근린생화시설 및 문화시설 단면"
+              },
+              "span": 12
+            },
+            {
+              "src": "./selected/student/졸전/디테일샷-1.jpg",
+              "caption": {
+                "en": "Detail view 1",
+                "ko": "수변쪽 아파트 디테일 뷰"
+              },
+              "span": 4
+            },
+            {
+              "src": "./selected/student/졸전/디테일샷-2.jpg",
+              "caption": {
+                "en": "Detail view 2",
+                "ko": "도로쪽 아파트와 근린생활시설 디테일 뷰"
+              },
+              "span": 4
+            },
+            {
+              "src": "./selected/student/졸전/디테일샷-3.jpg",
+              "caption": {
+                "en": "Detail view 3",
+                "ko": "한강을 단지 안으로 끌어들여 어우러지는 단지 뷰"
+              },
+              "span": 4
+            }
+          ]
+        }
+      ],
+      "title_i18n": {
+        "ko": "非主流\n한강에 비주류를 형성하다",
+        "en": "The Non-Mainstream\nForming Alternative Flows Along the Han River"
+      }
+    },
+    "student_4_1": {
+      "category": {
+        "en": "Student Project",
+        "ko": "학생 프로젝트 / 도시 재개발"
+      },
+      "title": "Urban Connection",
+      "title_i18n": {
+        "ko": "Urban Connection\n15분 도시 캠퍼스",
+        "en": "Urban Connection\n15-Minute City Campus"
+      },
+      "year": "2022",
+      "team": "2인",
+      "role": "도시 분석 · 콘셉트 전략 · 평면 전개 · 시각화",
+      "phase": "4학년 1학기 스튜디오",
+      "cover": "./selected/student/4-1/메인샷 리터치 3.jpg",
+      "meta": [
+        {
+          "label": "프로그램",
+          "value": "주거 · 커뮤니티 · 교육 · 문화 복합 단지 제안"
+        },
+        {
+          "label": "콘셉트",
+          "value": "15분 도시 · 도시 연결 · 확장된 코트"
+        },
+        {
+          "label": "도구",
+          "value": "AutoCAD · Rhino · Photoshop · Illustrator"
+        }
+      ],
+      "description": [
+        {
+          "en": "A compact urban design project that translates the 15-minute city into a connected neighborhood campus.",
+          "ko": "15분 도시를 연결된 근린 캠퍼스로 옮긴 간결한 도시설계 프로젝트입니다."
+        },
+        {
+          "en": "The project uses open courts, pedestrian links, and mixed programs to connect everyday public life with learning, culture, and residence.",
+          "ko": "열린 코트, 보행 연결, 복합 프로그램을 활용해 일상의 공공 생활을 학습, 문화, 주거와 연결합니다."
+        }
+      ],
+      "steps": [
+        {
+          "phase": {
+            "en": "Concept",
+            "ko": "콘셉트"
+          },
+          "content": {
+            "en": "<strong>15-minute city framework.</strong> Studied everyday walking distance, mixed-use access, and open-space continuity as the starting logic.",
+            "ko": "<strong>15분 도시 프레임워크.</strong> 일상 보행 거리, 복합용도 접근, 오픈스페이스 연속성을 출발 논리로 연구했습니다."
+          }
+        },
+        {
+          "phase": {
+            "en": "Design",
+            "ko": "설계"
+          },
+          "content": {
+            "en": "<strong>Urban connection and court system.</strong> Organized pedestrian flows, program clusters, and courts into one continuous public ground.",
+            "ko": "<strong>도시 연결과 코트 시스템.</strong> 보행 흐름, 프로그램 클러스터, 코트를 하나의 연속된 공공 지면으로 조직했습니다."
+          }
+        },
+        {
+          "phase": {
+            "en": "Presentation",
+            "ko": "프레젠테이션"
+          },
+          "content": {
+            "en": "<strong>Drawings and visual communication.</strong> Produced diagrams, plan, section, and atmospheric views for the final studio submission.",
+            "ko": "<strong>도면과 비주얼 커뮤니케이션.</strong> 최종 스튜디오 제출을 위한 다이어그램, 평면, 단면, 분위기 뷰를 제작했습니다."
+          }
+        }
+      ],
+      "sections": [
+        {
+          "type": "hero",
+          "image": {
+            "src": "./selected/student/4-1/메인샷 리터치 3.jpg",
+            "caption": {
+              "ko": "도시 조직과 열린 코트가 연결되는 전체 조감",
+              "en": "Aerial view of the connected urban campus and open courts"
+            }
+          },
+          "summary": {
+            "ko": "기존 철도부지로 단절된 도시를 자연스러운  레벨 극복으로 다시 도시를 연결하는 프로젝트.  15분 도시 개념을 바탕으로, 복합용도 단지 설계",
+            "en": "A 4th-year studio project that connects neighborhood life, pedestrian movement, mixed programs, and open spaces into a compact urban campus."
+          },
+          "positioning": {
+            "ko": "작은 프로젝트에서도 템플릿이 과해지지 않도록, 설명은 압축하고 이미지와 다이어그램이 설계 논리를 직접 말하게 구성한다.",
+            "en": "For a smaller student project, the page stays compact: text is reduced, while diagrams and drawings carry the design argument."
+          }
+        },
+        {
+          "type": "spec-table",
+          "rows": [
+            {
+              "label": {
+                "en": "Type",
+                "ko": "유형"
+              },
+              "value": {
+                "en": "Student studio / urban mixed-use proposal",
+                "ko": "학생 스튜디오 / 도시 복합용도 제안"
+              }
+            },
+            {
+              "label": {
+                "en": "Site Logic",
+                "ko": "대지 논리"
+              },
+              "value": {
+                "en": "Station influence area + commercial street + neighborhood open space",
+                "ko": "역세권 영향권 + 상업가로 + 근린 오픈스페이스"
+              }
+            },
+            {
+              "label": {
+                "en": "Main Strategy",
+                "ko": "핵심 전략"
+              },
+              "value": {
+                "en": "Program clusters connected by an expanded court system",
+                "ko": "확장된 코트 시스템으로 연결된 프로그램 클러스터"
+              }
+            },
+            {
+              "label": {
+                "en": "Output",
+                "ko": "결과물"
+              },
+              "value": {
+                "en": "Concept diagrams, plan, section, exterior views, and process diagrams",
+                "ko": "콘셉트 다이어그램, 평면, 단면, 외관 뷰, 프로세스 다이어그램"
+              }
+            }
+          ]
+        },
+        {
+          "type": "diagram",
+          "title": {
+            "ko": "도시 전략",
+            "en": "Urban Strategy"
+          },
+          "body": [
+            {
+              "ko": "혼합용도, 이웃 단위의 오픈스페이스, 불균형한 교통 흐름을 주요 문제로 보고, 이를 연결된 보행 시스템과 확장된 코트로 전환했다.",
+              "en": "The proposal reframes mixed use, neighborhood open space, and uneven movement into a connected pedestrian system and an expanded court structure."
+            }
+          ],
+          "images": [
+            {
+              "src": "./selected/student/4-1/15분 도시 이론.jpg",
+              "caption": {
+                "ko": "15분 도시 이론",
+                "en": "15-minute city theory"
+              },
+              "span": 12,
+              "fit": "natural"
+            },
+            {
+              "src": "./selected/student/4-1/평면 조닝 다이어그램.jpg",
+              "caption": {
+                "ko": "평면 조닝 다이어그램",
+                "en": "Plan zoning diagram"
+              },
+              "span": 12,
+              "fit": "natural"
+            }
+          ]
+        },
+        {
+          "type": "diagram",
+          "title": {
+            "ko": "평면과 단면",
+            "en": "Plan And Section"
+          },
+          "body": [
+            {
+              "ko": "프로그램은 하나의 거대한 매스가 아니라 여러 작은 동으로 분산되고, 그 사이의 외부 공간이 보행과 활동의 주 무대가 된다.",
+              "en": "Programs are distributed into smaller volumes instead of one large mass, allowing the outdoor spaces between them to become the main ground for movement and activity."
+            }
+          ],
+          "images": [
+            {
+              "src": "./selected/student/4-1/floorplan.jpg",
+              "caption": {
+                "ko": "전체 평면과 프로그램 배치",
+                "en": "Overall floor plan and program distribution"
+              },
+              "span": 12,
+              "fit": "natural"
+            },
+            {
+              "src": "./selected/student/4-1/단면.jpg",
+              "caption": {
+                "ko": "단면을 통한 레벨과 코트 관계 검토",
+                "en": "Section study of levels and court relationships"
+              },
+              "span": 12,
+              "fit": "natural"
+            },
+            {
+              "src": "./selected/student/4-1/사이트3d위.jpg",
+              "caption": {
+                "ko": "사이트 3D 다이어그램",
+                "en": "Site 3D diagram"
+              },
+              "span": 12,
+              "fit": "natural"
+            }
+          ]
+        },
+        {
+          "type": "image-grid",
+          "title": {
+            "ko": "공간적 장면",
+            "en": "Spatial Moments"
+          },
+          "body": [],
+          "images": [
+            {
+              "src": "./selected/student/4-1/에듀 리터치 최종최종.jpg",
+              "caption": {
+                "ko": "단지들을 이어주는 주 보행공간",
+                "en": "Education program and outdoor space"
+              },
+              "span": 12,
+              "fit": "natural"
+            },
+            {
+              "src": "./selected/student/4-1/상업가로 세부 최종최종.jpg",
+              "caption": {
+                "ko": "상업가로로 자연스럽게 단차를 극복하는 공간",
+                "en": "Commercial street and pedestrian flow"
+              },
+              "span": 12,
+              "fit": "natural"
+            },
+            {
+              "src": "./selected/student/4-1/전면 세부 리터치 최종최종.jpg",
+              "caption": {
+                "ko": "전면부와 도시 접점",
+                "en": "Front edge and urban interface"
+              },
+              "span": 12,
+              "fit": "natural"
+            }
+          ]
+        }
+      ]
+    },
+    "student_3_2": {
+      "category": {
+        "en": "Student Project",
+        "ko": "학생 프로젝트 / 주거"
+      },
+      "title": "Reveal, Rebuild Layers\n커뮤니티 하우징",
+      "title_i18n": {
+        "ko": "Reveal, Rebuild Layers\n커뮤니티 하우징",
+        "en": "Reveal, Rebuild Layers\nCommunity Housing"
+      },
+      "year": "2021",
+      "team": "2인",
+      "role": "Co-design · modeling · drawings · presentation images",
+      "phase": "3학년 2학기 스튜디오",
+      "cover": "./selected/student/3-2/최범용, 이건하-대표 이미지.jpg",
+      "meta": [
+        {
+          "label": "프로그램",
+          "value": "캠퍼스타운의 공동주거"
+        },
+        {
+          "label": "컨셉",
+          "value": "다양한 레이어를 통해 단차 극복 및 도시에게 오픈공간 제공"
+        },
+        {
+          "label": "도구",
+          "value": "AutoCAD · Rhino · Photoshop · Illustrator"
+        }
+      ],
+      "description": [
+        {
+          "en": "A third-year studio project exploring housing as a layered community structure rather than a closed residential object.",
+          "ko": "주거를 닫힌 주거 오브제가 아니라 중층적인 커뮤니티 구조로 탐구한 3학년 스튜디오 프로젝트입니다."
+        },
+        {
+          "en": "The proposal connects residential units, shared bridges, and collective spaces through sectional relationships.",
+          "ko": "주거 단위, 공유 브리지, 집합 공간을 단면적 관계로 연결합니다."
+        }
+      ],
+      "steps": [],
+      "sections": [
+        {
+          "type": "hero",
+          "image": {
+            "src": "./selected/student/3-2/최범용, 이건하-대표 이미지.jpg",
+            "caption": {
+              "ko": "대표 이미지",
+              "en": "Main project image"
+            }
+          },
+          "summary": {
+            "ko": "주거와 커뮤니티 공간을 다양한 레이어로 연결해, 거주자의 일상과 공용 프로그램이 겹쳐지는 커뮤니티 하우징 프로젝트.",
+            "en": "A community housing project that connects residential life and shared programmes through layered sectional relationships."
+          },
+          "positioning": {
+            "ko": "",
+            "en": "The page focuses on section and sequential presentation images to show how housing and communal space are connected."
+          }
+        },
+        {
+          "type": "spec-table",
+          "rows": [
+            {
+              "label": {
+                "en": "Type",
+                "ko": "유형"
+              },
+              "value": {
+                "en": "Student studio / community housing",
+                "ko": "학생 스튜디오 / 커뮤니티 하우징"
+              }
+            },
+            {
+              "label": {
+                "en": "Main Strategy",
+                "ko": "핵심 전략"
+              },
+              "value": {
+                "en": "Layered circulation, shared bridges, and collective interior/exterior spaces",
+                "ko": "중층적 동선, 공유 브리지, 집합적 내·외부 공간"
+              }
+            },
+            {
+              "label": {
+                "en": "Key Drawing",
+                "ko": "핵심 도면"
+              },
+              "value": {
+                "en": "Long section and entrance-section study",
+                "ko": "긴 단면과 입단면 스터디"
+              }
+            },
+            {
+              "label": {
+                "en": "Output",
+                "ko": "결과물"
+              },
+              "value": {
+                "en": "Main image, section drawing, community view, presentation boards",
+                "ko": "대표 이미지, 단면 도면, 커뮤니티 뷰, 발표 패널"
+              }
+            }
+          ]
+        },
+        {
+          "type": "diagram",
+          "title": {
+            "ko": "커뮤니티 레이어",
+            "en": "Community Layers"
+          },
+          "body": [
+            {
+              "ko": "주거 단위와 공용 공간을 분리된 요소가 아니라 서로 드러나고 연결되는 층위로 구성했다.",
+              "en": "The project treats housing units and shared spaces as visible, connected layers rather than separate parts."
+            }
+          ],
+          "images": [
+            {
+              "src": "./selected/student/3-2/입단면.jpg",
+              "caption": {
+                "ko": "입단면",
+                "en": "Entrance-section drawing"
+              },
+              "span": 12
+            }
+          ]
+        },
+        {
+          "type": "image-grid",
+          "title": {
+            "ko": "공유 공간",
+            "en": "Shared Space"
+          },
+          "body": [
+            {
+              "ko": "커뮤니티 공간은 동선 사이에 배치되어 거주자의 이동, 머무름, 만남을 조직한다.",
+              "en": "Shared spaces are placed along circulation paths to organize movement, pause, and encounter."
+            }
+          ],
+          "images": [
+            {
+              "src": "./selected/student/3-2/커뮤니티 사진.jpg",
+              "caption": {
+                "ko": "커뮤니티 공간 이미지",
+                "en": "Community space view"
+              },
+              "span": 12
+            }
+          ]
+        },
+        {
+          "type": "image-sequence",
+          "images": [
+            {
+              "src": "./selected/student/3-2/최범용, 이건하-02.jpg",
+              "caption": "사이트 분석",
+              "span": 12
+            },
+            {
+              "src": "./selected/student/3-2/최범용, 이건하-03.jpg",
+              "caption": "프로그램 제안",
+              "span": 12
+            },
+            {
+              "src": "./selected/student/3-2/최범용, 이건하-04.jpg",
+              "caption": "컨셉 다이어그램",
+              "span": 12
+            },
+            {
+              "src": "./selected/student/3-2/최범용, 이건하-05.jpg",
+              "caption": "매스 & 파사드 디자인 프로세스",
+              "span": 12
+            },
+            {
+              "src": "./selected/student/3-2/최범용, 이건하-06.jpg",
+              "caption": "조닝 다이어그램",
+              "span": 12
+            },
+            {
+              "src": "./selected/student/3-2/최범용, 이건하-07.jpg",
+              "caption": "유닛 다이어그램",
+              "span": 12
+            }
+          ]
+        }
+      ]
+    },
+    "student_4_2": {
+      "category": {
+        "en": "Student Project",
+        "ko": "학생 프로젝트 / 주거"
+      },
+      "title": "Shared Roof Housing\n복합 주거와 공유 프로그램",
+      "title_i18n": {
+        "ko": "Shared Roof Housing\n복합 주거와 공유 프로그램",
+        "en": "Shared Roof Housing\nMixed-Use Living"
+      },
+      "year": "2022",
+      "team": "개인",
+      "role": "Site research · concept design · drawings · visualization",
+      "phase": "4학년 2학기 스튜디오",
+      "cover": "./selected/student/4-2/Gemini_Generated_Image_z7b3hwz7b3hwz7b3 (1).jpg",
+      "meta": [
+        {
+          "label": "프로그램",
+          "value": "복합용도 주거 · 커뮤니티 공간 · 옥상 온실"
+        },
+        {
+          "label": "콘셉트",
+          "value": "구도심과 신도심이 만나는 접점에서 버퍼 공간으로써의 복합주거 공간"
+        },
+        {
+          "label": "도구",
+          "value": "AutoCAD · Rhino · Photoshop · Illustrator"
+        }
+      ],
+      "description": [
+        {
+          "en": "A fourth-year studio project that connects housing, shared programmes, and everyday urban activity through a rooftop greenhouse and internal voids.",
+          "ko": "옥상 온실과 내부 보이드를 통해 주거, 공유 프로그램, 일상의 도시 활동을 연결한 4학년 스튜디오 프로젝트입니다."
+        },
+        {
+          "en": "Plans, diagrams, sections, and renderings describe a mixed-use residential structure where communal life becomes part of the circulation sequence.",
+          "ko": "평면, 다이어그램, 단면, 렌더링으로 공동의 생활이 동선 시퀀스의 일부가 되는 복합용도 주거 구조를 설명합니다."
+        }
+      ],
+      "steps": [],
+      "sections": [
+        {
+          "type": "hero",
+          "image": {
+            "src": "./selected/student/4-2/Gemini_Generated_Image_z7b3hwz7b3hwz7b3 (1).jpg",
+            "caption": {
+              "ko": "단면 컨셉 스케치",
+              "en": "Section concept sketch"
+            }
+          },
+          "summary": {
+            "ko": "공유된 하나의 지붕 아래, 도시의 다른 그레인이 만나는 복합 주거.",
+            "en": "Mixed-use housing where two urban grains meet beneath a shared roof."
+          },
+          "positioning": {
+            "ko": "도면과 다이어그램으로 프로그램 조직을 설명하고, 평면 시퀀스로 공간의 위계를 보여준다.",
+            "en": "Diagrams explain the programme organization, while the plan sequence reveals the spatial hierarchy."
+          }
+        },
+        {
+          "type": "spec-table",
+          "rows": [
+            {
+              "label": {
+                "en": "Type",
+                "ko": "유형"
+              },
+              "value": {
+                "en": "Student studio / mixed-use housing",
+                "ko": "학생 스튜디오 / 복합용도 주거"
+              }
+            },
+            {
+              "label": {
+                "en": "Main Strategy",
+                "ko": "핵심 전략"
+              },
+              "value": {
+                "en": "Rooftop greenhouse, shared void, and connected residential layers",
+                "ko": "옥상 온실, 공유 보이드, 연결된 주거 레이어"
+              }
+            },
+            {
+              "label": {
+                "en": "Key Spaces",
+                "ko": "핵심 공간"
+              },
+              "value": {
+                "en": "Event hall, rooftop greenhouse, book cafe, retail, residential units",
+                "ko": "이벤트홀, 옥상 온실, 북카페, 상업, 주거 단위"
+              }
+            },
+            {
+              "label": {
+                "en": "Output",
+                "ko": "결과물"
+              },
+              "value": {
+                "en": "Concept diagrams, plans, sections, and renderings",
+                "ko": "콘셉트 다이어그램, 평면, 단면, 렌더링"
+              }
+            }
+          ]
+        },
+        {
+          "type": "diagram",
+          "title": {
+            "ko": "대지 & 콘셉트",
+            "en": "Site & Concept"
+          },
+          "body": [
+            {
+              "ko": "도시 그레인의 차이를 읽고, 매스와 공용 프로그램이 주거와 도시 사이를 매개하도록 구성했다.",
+              "en": "The project reads the difference between urban grains and uses massing and shared programmes to mediate between housing and the city."
+            }
+          ],
+          "layout": "site-concept-board",
+          "images": [
+            {
+              "src": "./selected/student/4-2/사이트 다이어그램.jpg",
+              "caption": {
+                "ko": "사이트 다이어그램",
+                "en": "Site diagram"
+              },
+              "span": 7,
+              "h": "620px"
+            },
+            {
+              "src": "./selected/student/4-2/매스 프로세스 다이어그램.jpg",
+              "caption": {
+                "ko": "매스 프로세스",
+                "en": "Mass process"
+              },
+              "span": 5,
+              "h": "620px"
+            }
+          ]
+        },
+        {
+          "type": "diagram",
+          "title": {
+            "ko": "프로그램 & 유닛",
+            "en": "Program & Unit"
+          },
+          "body": [
+            {
+              "ko": "공용 프로그램과 유닛 타입은 층별 위계에 맞춰 짝지어지고, 주거와 도시 활동이 단면적으로 연결된다.",
+              "en": "Shared programmes and unit types are paired by floor hierarchy, connecting housing and urban activity in section."
+            }
+          ],
+          "layout": "program-unit-board",
+          "images": [
+            {
+              "src": "./selected/student/4-2/프로그램 다이어그램.jpg",
+              "caption": {
+                "ko": "프로그램 관계 다이어그램",
+                "en": "Programme relationship diagram"
+              },
+              "span": 7,
+              "h": "400px"
+            },
+            {
+              "src": "./selected/student/4-2/주거 다이어그램_white.jpg",
+              "caption": {
+                "ko": "유닛 타입 다이어그램",
+                "en": "Unit type diagram"
+              },
+              "span": 5,
+              "h": "400px"
+            }
+          ]
+        },
+        {
+          "type": "diagram",
+          "title": {
+            "ko": "평면 시퀀스",
+            "en": "Plan Sequence"
+          },
+          "body": [
+            {
+              "ko": "평면은 이 프로젝트의 핵심이다. 곡선형 보이드가 외부 동선을 끌어들이고, 층별 프로그램과 주거 유닛이 그 주변으로 조직된다.",
+              "en": "The plans are the core of the project. A curved void draws exterior movement inward, while programmes and residential units are organized around it by level."
+            }
+          ],
+          "layout": "plan-sequence",
+          "images": [
+            {
+              "src": "./selected/student/4-2/g1_1.jpg",
+              "caption": {
+                "ko": "배치 및 1층 평면",
+                "en": "Site and ground floor plan"
+              },
+              "span": 12,
+              "h": "760px"
+            },
+            {
+              "src": "./selected/student/4-2/2_1.jpg",
+              "caption": {
+                "ko": "2층 평면",
+                "en": "Second floor plan"
+              },
+              "span": 12,
+              "h": "760px"
+            },
+            {
+              "src": "./selected/student/4-2/4_1.jpg",
+              "caption": {
+                "ko": "4층 평면",
+                "en": "Fourth floor plan"
+              },
+              "span": 12,
+              "h": "760px"
+            },
+            {
+              "src": "./selected/student/4-2/7_1.jpg",
+              "caption": {
+                "ko": "7층 평면",
+                "en": "Seventh floor plan"
+              },
+              "span": 12,
+              "h": "760px"
+            }
+          ]
+        },
+        {
+          "type": "diagram",
+          "title": {
+            "ko": "구조 & 단면",
+            "en": "Structure & Section"
+          },
+          "body": [
+            {
+              "ko": "트러스, 스틸 와이어, 구조벽, 기둥의 4-layer 시스템이 1층 곡선 보이드의 무주 공간과 옥상 공유 공간을 가능하게 한다.",
+              "en": "A four-layer system of truss, steel wire, structural walls, and columns enables the column-free curved void at ground level and the shared roof space."
+            }
+          ],
+          "layout": "structure-section",
+          "images": [
+            {
+              "src": "./selected/student/4-2/단면2.jpg",
+              "caption": {
+                "ko": "메인 단면",
+                "en": "Main section"
+              },
+              "span": 8,
+              "h": "560px"
+            },
+            {
+              "src": "./selected/student/4-2/구조 다이어그램.jpg",
+              "caption": {
+                "ko": "구조 분해 다이어그램",
+                "en": "Structural exploded diagram"
+              },
+              "span": 4,
+              "h": "560px",
+              "role": "structure"
+            }
+          ]
+        },
+        {
+          "type": "image-grid",
+          "title": {
+            "ko": "공간적 장면",
+            "en": "Spatial Moments"
+          },
+          "body": [
+            {
+              "ko": "옥상온실과 이벤트홀은 공유 생활이 가장 분명하게 드러나는 장면이다.",
+              "en": "The rooftop greenhouse and event hall are the clearest moments of shared life."
+            }
+          ],
+          "layout": "spatial-feature",
+          "images": [
+            {
+              "src": "./selected/student/4-2/옥상온실.jpg",
+              "caption": {
+                "ko": "옥상온실",
+                "en": "Rooftop greenhouse"
+              },
+              "span": 6
+            },
+            {
+              "src": "./selected/student/4-2/이벤트홀.jpg",
+              "caption": {
+                "ko": "이벤트홀",
+                "en": "Event hall"
+              },
+              "span": 6
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "lang": "ko"
+}
